@@ -13,6 +13,8 @@ build/
 .next/
 coverage/
 
-# Secrets (examples stay tracked)
-.env
-!.env.example
+# Oversized derived databases and app runtime SQLite (rebuild from data/gold/raw)
+data/gold/sqlite/
+data/*.sqlite
+data/*.sqlite-shm
+data/*.sqlite-wal

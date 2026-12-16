@@ -1,6 +1,7 @@
 # Domain — business logic core
 
-Status: preparing (no product code yet; scaffolded at bootstrap).
+Status: scaffolded — framework-free RBAC matrix (admin/analyst/viewer), shared
+API/session contracts, TradingView instrument catalog, and Bun tests.
 
 Owns the business logic: entities, rules, invariants, and
 use-cases/services, plus the ports (interfaces) the backend adapters

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 176 48" role="img" aria-labelledby="corbi-logo-title">
+  <title id="corbi-logo-title">Corbi</title>
+  <g>
+    <rect x="2" y="26" width="6" height="14" rx="1.75" fill="#2962FF"/>
+    <rect x="9" y="21" width="1.5" height="4" rx="0.75" fill="#2962FF"/>
+    <rect x="12" y="15" width="6" height="23" rx="1.75" fill="#2962FF"/>
+    <rect x="19" y="10" width="1.5" height="4" rx="0.75" fill="#2962FF"/>
+    <rect x="22" y="8" width="6" height="30" rx="1.75" fill="#2962FF"/>
+  </g>
+  <text x="40" y="34" font-family="'Clash Display', 'Satoshi', system-ui, sans-serif" font-size="32" font-weight="600" letter-spacing="-0.5" fill="#131722">Corbi</text>
+</svg>

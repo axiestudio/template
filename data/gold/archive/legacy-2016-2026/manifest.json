@@ -1,0 +1,70 @@
+{
+  "provider": "Databento",
+  "api_base": "https://hist.databento.com/v0",
+  "dataset": "GLBX.MDP3",
+  "symbol": "GC.v.0",
+  "stype_in": "continuous",
+  "notes": "COMEX gold futures, volume-rolled front-month continuous contract (unadjusted), USD per troy ounce. 15m bars resampled from 1m bars in UTC. Historical OHLCV only; no live feed.",
+  "downloaded_at": "2026-12-16T16:52:15.125Z",
+  "estimated_cost_usd": 2.266778,
+  "requests": [
+    {
+      "schema": "ohlcv-1d",
+      "start": "2016-12-16T00:00:00.000Z",
+      "end": "2026-12-16T00:00:00Z",
+      "requested_cost_usd": 0.362669,
+      "bars": 3109,
+      "raw_file": "raw/gc_v0_ohlcv-1d.csv"
+    },
+    {
+      "schema": "ohlcv-1h",
+      "start": "2016-12-16T08:50:16.000Z",
+      "end": "2026-12-16T08:50:16Z",
+      "requested_cost_usd": 0.615009,
+      "bars": 59057,
+      "raw_file": "raw/gc_v0_ohlcv-1h.csv"
+    },
+    {
+      "schema": "ohlcv-1m",
+      "start": "2025-12-16T08:50:16.000Z",
+      "end": "2026-12-16T08:50:16Z",
+      "requested_cost_usd": 1.289099,
+      "bars": 351032,
+      "raw_file": "raw/gc_v0_ohlcv-1m.csv"
+    }
+  ],
+  "files": [
+    {
+      "file": "gc_v0_ohlcv_1d.csv",
+      "rows": 3109,
+      "bytes": 197745,
+      "firstTs": 1481846400,
+      "lastTs": 1797292800,
+      "sha256": "36edbcbb2caa1e4e0b19dd2ee0079604adc886981e558b0a0609a18877d7f9f4"
+    },
+    {
+      "file": "gc_v0_ohlcv_1h.csv",
+      "rows": 59057,
+      "bytes": 3673449,
+      "firstTs": 1481878800,
+      "lastTs": 1797408000,
+      "sha256": "503b6320412a127f5a146423feea313b4de563629f2e10e45b4f5c562c8f1f54"
+    },
+    {
+      "file": "gc_v0_ohlcv_1m.csv",
+      "rows": 351032,
+      "bytes": 21156547,
+      "firstTs": 1765875060,
+      "lastTs": 1797411000,
+      "sha256": "78fc087c049326afbd26e9105027aa3cc12659c613a7643064f752e07743ca9e"
+    },
+    {
+      "file": "gc_v0_ohlcv_15m.csv",
+      "rows": 23610,
+      "bytes": 1452632,
+      "firstTs": 1765874700,
+      "lastTs": 1797410700,
+      "sha256": "f9cebc97a0045e0b53e1d0da0ef9b11b2cfa8004a5564f7375dff96e54197a74"
+    }
+  ]
+}

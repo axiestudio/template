@@ -1,14 +1,15 @@
-# AGENTS.md — Corbi (template repo, preparing)
+# AGENTS.md — Corbi (trading dashboard)
 
 Read this first, every session. It is the top of the cascading prompt:
 it routes you to the right skill/tool before you touch anything.
 
 ## Cascading prompt (follow in order)
 
-1. **This file** — rules, routing, and the fresh-repo bootstrap below.
-2. **Decide fresh or not.** If the FRESH-REPO BOOTSTRAP section exists
-   *and* the repo is still fresh (criteria in that section), run the
-   bootstrap first. Otherwise go straight to step 3.
+1. **This file** — rules, routing, and repository state.
+2. **Memory** — read `.agents/memory/MEMORY.md` (hot index) and the topic
+   file(s) the task touches (`user.md`, `project.md`, `gold-data.md`, …).
+   Protocol: `.agents/memory/README.md`. Update memory at the end of every
+   substantive session.
 3. **Staff-engineer skill** (`@staff-engineer`) for every substantive
    request: create/reuse `docs/<YYYY-MM-DD>-<focus>/` with `request.md`
    (verbatim prompt), `spec.md` (filled before implementation), and
@@ -28,47 +29,18 @@ it routes you to the right skill/tool before you touch anything.
    verification output per milestone; update the board. No evidence,
    no `done-verified`.
 
-## FRESH-REPO BOOTSTRAP — ONLY WHILE FRESH (delete this whole section when graduated)
-
-This repo is a **fresh template**: the app will be built here, then
-this setup reused for another project. It is fresh while **all** hold:
-`app/frontend/`, `app/backend/`, and `app/domain/` contain no product
-code (layer READMEs only), there is no `docs/brand/brand-kit.md`, and
-`README.md` says "preparing".
-
-While fresh, before any implementation:
-
-1. Load the **staff-engineer** skill and open the founding initiative
-   folder under `docs/<YYYY-MM-DD>-<focus>/` (request verbatim, spec,
-   progress) — this is the starting prompt of the cascade.
-2. Run the **corbi-ui brand intake (Step 0)** and ask the user:
-   logo (files/variants), colors (hexes or reference brand), fonts
-   (heading + body, or permission to pick from fontshare.com), tone.
-   Record answers in `docs/brand/brand-kit.md` (template in the
-   `corbi-ui` skill). Do not invent brand values silently.
-3. Research: pipeline report + browser-tool passes over top demos;
-   fill compare/contrast tables in the initiative spec.
-4. Scaffold the app (`app/frontend/` presentation, `app/backend/`
-   transport, `app/domain/` business logic) per the spec.
-
-**Graduation (remove the bootstrap):** once the app is scaffolded and
-the brand kit is filled, delete this entire section from `AGENTS.md`,
-update `README.md` status, and log graduation in the founding
-initiative's `progress/`. A bootstrapped repo must not keep asking
-founding questions.
-
-<!-- END FRESH-REPO BOOTSTRAP -->
-
 ## Skill routing
 
 | Situation | Skill |
 | --- | --- |
 | Any substantive request / feature / bug / refactor | `staff-engineer` first |
+| Remembering project facts across sessions | `.agents/memory/` protocol (`MEMORY.md` first, update at session end) |
 | Creating a new skill | `skill-creator` |
 | Choosing patterns users already know | `jakobs-law` |
 | Any UI, brand, color, font, typography, or layout work | `corbi-ui` (brand gate before pixels) |
 | Interaction behavior over time (loading, feedback, onboarding, motion, errors) | `ui-behavior` (Laws of UX evidence classes) |
 | Any diagram in Markdown | `mermaid` (proper Mermaid, anti-slop) |
+| Logo, icon, or vector asset work | `svg` (viewBox geometry, brand-kit colors, checklist) |
 
 Custom skills only — never install external skill packs into this repo.
 
@@ -80,6 +52,8 @@ Custom skills only — never install external skill packs into this repo.
 | Lint gate (centralized) | `docs/lint-policy.md` + `tools/oxlint/` + `tools/check-structure.mjs`. `npm run check` is THE repo gate — do not restate or override it piecemeal |
 | `tools/browser/` | agent-browser wrapper. `headless` = Obscura (or `--engine chrome` headless), `headed` = Chrome. Doctor: `node tools/browser/bin/corbi-browser.mjs check --strict`; commands: `snapshot`, `text`, `outline`, `screenshot`, `pdf`, `run -- …`, `close`, `cleanup`. RULE: reuse the one canonical session/tab — navigate it, never respawn per command; idle timeout + `cleanup` sweep staleness; missing pieces install only via `install` after asking the user |
 | `tools/rename/` | Rebrand `corbi` → new project name across `.agents/` (dry-run default, `--yes` to apply, swap `--from`/`--to` to reverse). Template-reuse step |
+| `.agents/memory/` | Persistent markdown memory: `MEMORY.md` (read first), `user.md`, `project.md`, `gold-data.md`, `log.md` (append-only), `README.md` (protocol) |
+| `tools/gold/` | Gold data platform CLI (`backfill`, `sync`, `derive`, `export`, `status`, `verify`); data in `data/gold/`; run `npm run gold -- <cmd>` |
 
 ## Standing rules (non-negotiable)
 
@@ -88,6 +62,10 @@ Custom skills only — never install external skill packs into this repo.
   main agent integrates and re-verifies.
 - **No git commands** — only if the user explicitly allows *and*
   commands it in that request. No exceptions, no "just status".
+- **Keep memory current.** After substantive work: append a dated entry to
+  `.agents/memory/log.md`, update the topic file(s), refresh
+  `.agents/memory/MEMORY.md` if hot facts changed. Never store secrets there
+  (name the env var, not the value).
 - **Ultra-organized, always.** Everything in its named home: skills
   in `.agents/skills/`, initiatives in `docs/<date>-<focus>/`
   (archived to `docs/archive/` at finalize), tools in `tools/`,

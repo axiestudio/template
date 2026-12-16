@@ -2,12 +2,23 @@
   "name": "corbi",
   "private": true,
   "type": "module",
+  "workspaces": [
+    "app/domain",
+    "app/backend",
+    "app/frontend"
+  ],
   "scripts": {
     "lint": "oxlint",
     "lint:fix": "oxlint --fix",
     "test:lint": "node --test \"tools/oxlint/tests/*.test.mjs\"",
     "check:structure": "node tools/check-structure.mjs",
-    "check": "npm run check:structure && npm run lint && npm run test:lint"
+    "check": "npm run check:structure && npm run lint && npm run test:lint",
+    "dev:backend": "bun --env-file=.env --hot app/backend/src/index.ts",
+    "dev:frontend": "bun run --filter @corbi/frontend dev",
+    "build:frontend": "bun run --filter @corbi/frontend build",
+    "test:domain": "bun test app/domain/src",
+    "test:backend": "bun test app/backend/src",
+    "gold": "bun --env-file=.env tools/gold/bin/gold.mjs"
   },
   "devDependencies": {
     "oxlint": "^1.98.0"

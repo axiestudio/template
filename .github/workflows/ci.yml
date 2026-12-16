@@ -15,9 +15,14 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-          cache: npm
-      - run: npm ci
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - run: bun install --frozen-lockfile
       - run: npm run check
+      - run: bun run test:domain
+      - run: bun run test:backend
+      - run: bun run build:frontend
       - run: npm --prefix tools test
       - run: npm --prefix tools/browser test
       - run: npm --prefix tools/rename test

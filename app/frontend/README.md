@@ -1,6 +1,8 @@
 # Frontend — presentation only
 
-Status: preparing (no product code yet; scaffolded at bootstrap).
+Status: scaffolded — React 19 + TanStack Router/Query + Vite 8 + Tailwind v4
+frontend with shadcn/Stealth UI components, BetterAuth login, and the
+TradingView/lightweight-charts dashboard.
 
 Owns everything the user sees and touches: routes, pages, components
 (shadcn/ui base + Stealth UI for complex pieces — see

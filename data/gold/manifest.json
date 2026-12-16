@@ -1,0 +1,101 @@
+{
+  "provider": "Databento",
+  "dataset": "GLBX.MDP3",
+  "symbol": "GC.v.0",
+  "stype_in": "continuous",
+  "notes": "COMEX gold futures, volume-rolled front-month continuous contract (unadjusted), USD per troy ounce. Base tiers: gold_1m (full history) and gold_1s (recent). Derived timeframes aggregate gold_1m in UTC buckets. Sub-minute exports come from gold_1s.",
+  "base_tiers": [
+    {
+      "tier": "1m",
+      "schema": "ohlcv-1m",
+      "table": "gold_1m",
+      "start": null
+    },
+    {
+      "tier": "1s",
+      "schema": "ohlcv-1s",
+      "table": "gold_1s",
+      "start": "2024-10-01T00:00:00.000Z"
+    }
+  ],
+  "coverage": {
+    "1s": {
+      "rows": 17653447,
+      "first": "2024-10-01T00:00:00.000Z",
+      "last": "2026-12-16T09:40:00.000Z",
+      "kind": "base",
+      "seconds": 1,
+      "table": "gold_1s"
+    },
+    "1m": {
+      "rows": 5732522,
+      "first": "2010-06-07T00:00:00.000Z",
+      "last": "2026-12-16T09:40:00.000Z",
+      "kind": "base",
+      "seconds": 60,
+      "table": "gold_1m"
+    },
+    "5m": {
+      "rows": 1165923,
+      "first": "2010-06-07T00:00:00.000Z",
+      "last": "2026-12-16T09:40:00.000Z",
+      "kind": "derived",
+      "seconds": 300,
+      "table": "gold_5m"
+    },
+    "15m": {
+      "rows": 389937,
+      "first": "2010-06-07T00:00:00.000Z",
+      "last": "2026-12-16T09:30:00.000Z",
+      "kind": "derived",
+      "seconds": 900,
+      "table": "gold_15m"
+    },
+    "1h": {
+      "rows": 98679,
+      "first": "2010-06-07T00:00:00.000Z",
+      "last": "2026-12-16T09:00:00.000Z",
+      "kind": "derived",
+      "seconds": 3600,
+      "table": "gold_1h"
+    },
+    "4h": {
+      "rows": 26347,
+      "first": "2010-06-07T00:00:00.000Z",
+      "last": "2026-12-16T08:00:00.000Z",
+      "kind": "derived",
+      "seconds": 14400,
+      "table": "gold_4h"
+    },
+    "1d": {
+      "rows": 5131,
+      "first": "2010-06-07T00:00:00.000Z",
+      "last": "2026-12-16T00:00:00.000Z",
+      "kind": "derived",
+      "seconds": 86400,
+      "table": "gold_1d"
+    },
+    "1w": {
+      "rows": 863,
+      "first": "2010-06-07T00:00:00.000Z",
+      "last": "2026-12-14T00:00:00.000Z",
+      "kind": "derived",
+      "seconds": 604800,
+      "table": "gold_1w"
+    }
+  },
+  "ingest": {
+    "chunks": 226,
+    "rows": 23042191
+  },
+  "costs": {
+    "tracked_spend_usd": 85.423374,
+    "ledger_entries": 230
+  },
+  "meta": {
+    "dataset": "GLBX.MDP3",
+    "stype_in": "continuous",
+    "symbol": "GC.v.0"
+  },
+  "updated_at": "2026-12-16T17:40:28.747Z"
+}

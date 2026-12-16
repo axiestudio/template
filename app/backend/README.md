@@ -1,6 +1,7 @@
 # Backend — transport only
 
-Status: preparing (no product code yet; scaffolded at bootstrap).
+Status: scaffolded — Hono 5 on Bun with BetterAuth 1.7 RBAC (env-seeded admin,
+login-only, no sign-up), SQLite persistence, and guarded REST endpoints.
 
 Owns the API boundary: routes/controllers, request validation at the
 edge, authentication/authorization checks, and calling into the

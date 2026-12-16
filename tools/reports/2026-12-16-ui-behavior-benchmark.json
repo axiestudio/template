@@ -1,68 +1,20 @@
 {
-  "generatedAt": "2026-12-16T14:04:46.571Z",
+  "generatedAt": "2026-12-16T15:12:44.256Z",
   "law": "Laws of UX — https://lawsofux.com/",
   "method": [
-    "Source: curated; limit: 3; candidates: grafana/grafana, metabase/metabase, apache/superset.",
+    "Source: curated; limit: 10; candidates: grafana/grafana, metabase/metabase, apache/superset, getredash/redash, elastic/kibana, marmelab/react-admin, refinedev/refine, appsmithorg/appsmith, budibase/budibase, ToolJet/ToolJet.",
     "Per repo: repo metadata, recursive tree, root + nested manifests, README, and up to 28 behavior-prioritized UI source files fetched raw and cached under tools/.cache/github.",
     "Detectors read dependency manifests, UI path names, and fetched source content. Every behavior finding cites a dependency, path, or source match."
   ],
   "errors": [],
-  "sampleSize": 3,
+  "sampleSize": 10,
   "defaults": [
-    {
-      "id": "card-containers",
-      "law": "law-of-common-region",
-      "lawTitle": "Law of Common Region",
-      "name": "Bounded card / panel containers group related content",
-      "count": 3,
-      "pct": 100
-    },
-    {
-      "id": "destructive-confirm",
-      "law": "mental-model",
-      "lawTitle": "Mental Model",
-      "name": "Confirmation dialog for destructive actions",
-      "count": 3,
-      "pct": 100
-    },
-    {
-      "id": "debounced-autosave",
-      "law": "parkinsons-law",
-      "lawTitle": "Parkinson's Law",
-      "name": "Debounced inputs or autosave to absorb effort",
-      "count": 3,
-      "pct": 100
-    },
     {
       "id": "design-tokens",
       "law": "aesthetic-usability-effect",
       "lawTitle": "Aesthetic-Usability Effect",
       "name": "Design token / theme system",
-      "count": 3,
-      "pct": 100
-    },
-    {
-      "id": "focus-management",
-      "law": "selective-attention",
-      "lawTitle": "Selective Attention",
-      "name": "Explicit focus management and visible focus states",
-      "count": 3,
-      "pct": 100
-    },
-    {
-      "id": "form-sections",
-      "law": "chunking",
-      "lawTitle": "Chunking",
-      "name": "Forms chunked into fieldsets / labelled sections",
-      "count": 3,
-      "pct": 100
-    },
-    {
-      "id": "empty-state",
-      "law": "peak-end-rule",
-      "lawTitle": "Peak-End Rule",
-      "name": "Guided empty states with a next action",
-      "count": 3,
+      "count": 10,
       "pct": 100
     },
     {
@@ -70,23 +22,7 @@
       "law": "peak-end-rule",
       "lawTitle": "Peak-End Rule",
       "name": "Inline field-level validation and error messages",
-      "count": 3,
-      "pct": 100
-    },
-    {
-      "id": "keyboard-shortcuts",
-      "law": "jakobs-law",
-      "lawTitle": "Jakob's Law",
-      "name": "Keyboard shortcuts for core actions",
-      "count": 3,
-      "pct": 100
-    },
-    {
-      "id": "overflow-menu",
-      "law": "hicks-law",
-      "lawTitle": "Hick's Law",
-      "name": "Overflow menu for secondary actions",
-      "count": 3,
+      "count": 10,
       "pct": 100
     },
     {
@@ -94,23 +30,7 @@
       "law": "chunking",
       "lawTitle": "Chunking",
       "name": "Pagination or virtualized lists for long data sets",
-      "count": 3,
-      "pct": 100
-    },
-    {
-      "id": "pinned-action-bar",
-      "law": "fittss-law",
-      "lawTitle": "Fitts's Law",
-      "name": "Pinned / footer action bar for primary actions",
-      "count": 3,
-      "pct": 100
-    },
-    {
-      "id": "progressive-disclosure",
-      "law": "choice-overload",
-      "lawTitle": "Choice Overload",
-      "name": "Progressive disclosure (accordion / collapsible / disclosure)",
-      "count": 3,
+      "count": 10,
       "pct": 100
     },
     {
@@ -118,23 +38,7 @@
       "law": "hicks-law",
       "lawTitle": "Hick's Law",
       "name": "Searchable typeahead / combobox selects",
-      "count": 3,
-      "pct": 100
-    },
-    {
-      "id": "status-badges",
-      "law": "von-restorff-effect",
-      "lawTitle": "Von Restorff Effect",
-      "name": "Semantic status badges / pills",
-      "count": 3,
-      "pct": 100
-    },
-    {
-      "id": "skeleton-loading",
-      "law": "doherty-threshold",
-      "lawTitle": "Doherty Threshold",
-      "name": "Skeleton loading placeholders",
-      "count": 3,
+      "count": 10,
       "pct": 100
     },
     {
@@ -142,7 +46,7 @@
       "law": "teslers-law",
       "lawTitle": "Tesler's Law",
       "name": "Smart input widgets (date pickers, sliders, switches, comboboxes)",
-      "count": 3,
+      "count": 10,
       "pct": 100
     },
     {
@@ -150,23 +54,7 @@
       "law": "doherty-threshold",
       "lawTitle": "Doherty Threshold",
       "name": "Spinner / loading / busy indicators for async work",
-      "count": 3,
-      "pct": 100
-    },
-    {
-      "id": "tabbed-content",
-      "law": "millers-law",
-      "lawTitle": "Miller's Law",
-      "name": "Tabs / segmented views to chunk related content",
-      "count": 3,
-      "pct": 100
-    },
-    {
-      "id": "toast-feedback",
-      "law": "peak-end-rule",
-      "lawTitle": "Peak-End Rule",
-      "name": "Toast / snackbar confirmation for action outcomes",
-      "count": 3,
+      "count": 10,
       "pct": 100
     },
     {
@@ -174,7 +62,7 @@
       "law": "working-memory",
       "lawTitle": "Working Memory",
       "name": "Tooltips / help text for unfamiliar controls",
-      "count": 3,
+      "count": 10,
       "pct": 100
     },
     {
@@ -182,60 +70,164 @@
       "law": "choice-overload",
       "lawTitle": "Choice Overload",
       "name": "Visible filter / search controls to narrow options",
-      "count": 3,
+      "count": 10,
       "pct": 100
     },
     {
-      "id": "command-palette",
+      "id": "card-containers",
+      "law": "law-of-common-region",
+      "lawTitle": "Law of Common Region",
+      "name": "Bounded card / panel containers group related content",
+      "count": 9,
+      "pct": 90
+    },
+    {
+      "id": "destructive-confirm",
+      "law": "mental-model",
+      "lawTitle": "Mental Model",
+      "name": "Confirmation dialog for destructive actions",
+      "count": 9,
+      "pct": 90
+    },
+    {
+      "id": "empty-state",
+      "law": "peak-end-rule",
+      "lawTitle": "Peak-End Rule",
+      "name": "Guided empty states with a next action",
+      "count": 9,
+      "pct": 90
+    },
+    {
+      "id": "keyboard-shortcuts",
+      "law": "jakobs-law",
+      "lawTitle": "Jakob's Law",
+      "name": "Keyboard shortcuts for core actions",
+      "count": 9,
+      "pct": 90
+    },
+    {
+      "id": "overflow-menu",
       "law": "hicks-law",
       "lawTitle": "Hick's Law",
-      "name": "Command palette / quick switcher",
-      "count": 2,
-      "pct": 67
+      "name": "Overflow menu for secondary actions",
+      "count": 9,
+      "pct": 90
     },
     {
-      "id": "motion-transitions",
+      "id": "status-badges",
+      "law": "von-restorff-effect",
+      "lawTitle": "Von Restorff Effect",
+      "name": "Semantic status badges / pills",
+      "count": 9,
+      "pct": 90
+    },
+    {
+      "id": "skeleton-loading",
       "law": "doherty-threshold",
       "lawTitle": "Doherty Threshold",
-      "name": "Motion / easing transitions with reduced-motion awareness",
-      "count": 2,
-      "pct": 67
+      "name": "Skeleton loading placeholders",
+      "count": 9,
+      "pct": 90
     },
     {
-      "id": "multi-step-wizard",
-      "law": "goal-gradient-effect",
-      "lawTitle": "Goal-Gradient Effect",
-      "name": "Multi-step wizard with visible step progress",
-      "count": 2,
-      "pct": 67
+      "id": "tabbed-content",
+      "law": "millers-law",
+      "lawTitle": "Miller's Law",
+      "name": "Tabs / segmented views to chunk related content",
+      "count": 9,
+      "pct": 90
+    },
+    {
+      "id": "focus-management",
+      "law": "selective-attention",
+      "lawTitle": "Selective Attention",
+      "name": "Explicit focus management and visible focus states",
+      "count": 8,
+      "pct": 80
     },
     {
       "id": "onboarding-checklist",
       "law": "zeigarnik-effect",
       "lawTitle": "Zeigarnik Effect",
       "name": "Onboarding checklist / product tour for unfinished setup",
-      "count": 2,
-      "pct": 67
+      "count": 8,
+      "pct": 80
+    },
+    {
+      "id": "progressive-disclosure",
+      "law": "choice-overload",
+      "lawTitle": "Choice Overload",
+      "name": "Progressive disclosure (accordion / collapsible / disclosure)",
+      "count": 8,
+      "pct": 80
+    },
+    {
+      "id": "debounced-autosave",
+      "law": "parkinsons-law",
+      "lawTitle": "Parkinson's Law",
+      "name": "Debounced inputs or autosave to absorb effort",
+      "count": 7,
+      "pct": 70
+    },
+    {
+      "id": "multi-step-wizard",
+      "law": "goal-gradient-effect",
+      "lawTitle": "Goal-Gradient Effect",
+      "name": "Multi-step wizard with visible step progress",
+      "count": 7,
+      "pct": 70
+    },
+    {
+      "id": "toast-feedback",
+      "law": "peak-end-rule",
+      "lawTitle": "Peak-End Rule",
+      "name": "Toast / snackbar confirmation for action outcomes",
+      "count": 7,
+      "pct": 70
+    },
+    {
+      "id": "form-sections",
+      "law": "chunking",
+      "lawTitle": "Chunking",
+      "name": "Forms chunked into fieldsets / labelled sections",
+      "count": 6,
+      "pct": 60
+    },
+    {
+      "id": "pinned-action-bar",
+      "law": "fittss-law",
+      "lawTitle": "Fitts's Law",
+      "name": "Pinned / footer action bar for primary actions",
+      "count": 6,
+      "pct": 60
     },
     {
       "id": "progress-to-goal",
       "law": "zeigarnik-effect",
       "lawTitle": "Zeigarnik Effect",
       "name": "Progress bars / rings toward completion",
-      "count": 2,
-      "pct": 67
+      "count": 6,
+      "pct": 60
     },
     {
-      "id": "undo-action",
-      "law": "peak-end-rule",
-      "lawTitle": "Peak-End Rule",
-      "name": "Undo affordance for reversible actions",
-      "count": 2,
-      "pct": 67
+      "id": "command-palette",
+      "law": "hicks-law",
+      "lawTitle": "Hick's Law",
+      "name": "Command palette / quick switcher",
+      "count": 5,
+      "pct": 50
+    },
+    {
+      "id": "motion-transitions",
+      "law": "doherty-threshold",
+      "lawTitle": "Doherty Threshold",
+      "name": "Motion / easing transitions with reduced-motion awareness",
+      "count": 5,
+      "pct": 50
     }
   ],
   "aggregate": {
-    "total": 3,
+    "total": 10,
     "byLaw": [
       {
         "slug": "aesthetic-usability-effect",
@@ -247,7 +239,7 @@
             "id": "design-tokens",
             "law": "aesthetic-usability-effect",
             "name": "Design token / theme system",
-            "count": 3,
+            "count": 10,
             "examples": [
               {
                 "slug": "grafana/grafana",
@@ -263,6 +255,41 @@
                 "slug": "apache/superset",
                 "evidence": "superset-frontend/packages/superset-core/src/theme/GlobalStyles.tsx",
                 "kind": "path"
+              },
+              {
+                "slug": "getredash/redash",
+                "evidence": "client/app/assets/less/inc/variables.less",
+                "kind": "path"
+              },
+              {
+                "slug": "elastic/kibana",
+                "evidence": "packages/kbn-rspack-optimizer/src/loaders/theme_loader.ts",
+                "kind": "path"
+              },
+              {
+                "slug": "marmelab/react-admin",
+                "evidence": "packages/ra-ui-materialui/src/theme/ThemeProvider.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "refinedev/refine",
+                "evidence": "documentation/src/theme/Admonition/index.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "appsmithorg/appsmith",
+                "evidence": "app/client/packages/design-system/ads-old/jest.config.js",
+                "kind": "path"
+              },
+              {
+                "slug": "Budibase/budibase",
+                "evidence": "packages/builder/src/pages/builder/workspace/[workspaceId]/data/datasource/[datasourceId]/_components/panels/Variables/ViewDynamicVariables.svelte",
+                "kind": "path"
+              },
+              {
+                "slug": "ToolJet/ToolJet",
+                "evidence": "frontend/src/AppBuilder/LeftSidebar/Variables/VariableConfigurationPanel.tsx",
+                "kind": "path"
               }
             ],
             "pct": 100
@@ -276,34 +303,10 @@
         "summary": "People get overwhelmed when presented with a large number of options, often called paradox of choice.",
         "items": [
           {
-            "id": "progressive-disclosure",
-            "law": "choice-overload",
-            "name": "Progressive disclosure (accordion / collapsible / disclosure)",
-            "count": 3,
-            "examples": [
-              {
-                "slug": "grafana/grafana",
-                "evidence": "packages/grafana-ui/src/components/Segment/useExpandableLabel.tsx",
-                "kind": "path"
-              },
-              {
-                "slug": "metabase/metabase",
-                "evidence": "frontend/src/metabase/common/components/AccordionList/AccordionList.module.css",
-                "kind": "path"
-              },
-              {
-                "slug": "apache/superset",
-                "evidence": "superset-frontend/src/components/Modal/CollapsibleModalSection.tsx",
-                "kind": "path"
-              }
-            ],
-            "pct": 100
-          },
-          {
             "id": "visible-filter-controls",
             "law": "choice-overload",
             "name": "Visible filter / search controls to narrow options",
-            "count": 3,
+            "count": 10,
             "examples": [
               {
                 "slug": "grafana/grafana",
@@ -319,9 +322,107 @@
                 "slug": "apache/superset",
                 "evidence": "superset-frontend/plugins/plugin-chart-ag-grid-table/src/AgGridTable/components/Filter.tsx",
                 "kind": "path"
+              },
+              {
+                "slug": "getredash/redash",
+                "evidence": "client/app/components/Filters.jsx",
+                "kind": "path"
+              },
+              {
+                "slug": "elastic/kibana",
+                "evidence": "src/core/packages/root/browser-internal/src/filters/ebt_span_filter.mock.ts",
+                "kind": "path"
+              },
+              {
+                "slug": "marmelab/react-admin",
+                "evidence": "packages/ra-ui-materialui/src/list/filter/AddSavedQueryDialog.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "refinedev/refine",
+                "evidence": "documentation/src/refine-theme/icons/filter.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "appsmithorg/appsmith",
+                "evidence": "app/client/src/pages/Templates/TemplatesLayoutWithFilters.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "Budibase/budibase",
+                "evidence": "packages/builder/src/components/design/settings/controls/FilterConfiguration/EditFilterPopover.svelte",
+                "kind": "path"
+              },
+              {
+                "slug": "ToolJet/ToolJet",
+                "evidence": "frontend/src/AppBuilder/Widgets/NewTable/_components/Header/_components/Filter/Filter.jsx",
+                "kind": "path"
               }
             ],
             "pct": 100
+          },
+          {
+            "id": "progressive-disclosure",
+            "law": "choice-overload",
+            "name": "Progressive disclosure (accordion / collapsible / disclosure)",
+            "count": 8,
+            "examples": [
+              {
+                "slug": "grafana/grafana",
+                "evidence": "packages/grafana-ui/src/components/Segment/useExpandableLabel.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "metabase/metabase",
+                "evidence": "frontend/src/metabase/common/components/AccordionList/AccordionList.module.css",
+                "kind": "path"
+              },
+              {
+                "slug": "apache/superset",
+                "evidence": "superset-frontend/src/components/Modal/CollapsibleModalSection.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "elastic/kibana",
+                "evidence": "src/core/packages/chrome/browser-components/src/classic/collapsible_nav.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "refinedev/refine",
+                "evidence": "dep: @radix-ui/react-accordion",
+                "kind": "dependency"
+              },
+              {
+                "slug": "appsmithorg/appsmith",
+                "evidence": "app/client/packages/design-system/ads/src/Collapsible/Collapsible.constants.ts",
+                "kind": "path"
+              },
+              {
+                "slug": "Budibase/budibase",
+                "evidence": "packages/bbui/src/Accordion/Accordion.svelte",
+                "kind": "path"
+              },
+              {
+                "slug": "ToolJet/ToolJet",
+                "evidence": "dep: @radix-ui/react-collapsible",
+                "kind": "dependency"
+              }
+            ],
+            "pct": 80
+          },
+          {
+            "id": "presets-templates",
+            "law": "choice-overload",
+            "name": "Presets / templates to avoid blank-page choice",
+            "count": 1,
+            "examples": [
+              {
+                "slug": "refinedev/refine",
+                "evidence": "documentation/src/refine-theme/templates-filter-button.tsx -> Templates",
+                "kind": "source"
+              }
+            ],
+            "pct": 10
           }
         ]
       },
@@ -332,34 +433,10 @@
         "summary": "Individual pieces of an information set are broken down and grouped into meaningful wholes.",
         "items": [
           {
-            "id": "form-sections",
-            "law": "chunking",
-            "name": "Forms chunked into fieldsets / labelled sections",
-            "count": 3,
-            "examples": [
-              {
-                "slug": "grafana/grafana",
-                "evidence": "packages/grafana-ui/src/components/Forms/FieldSet.tsx",
-                "kind": "path"
-              },
-              {
-                "slug": "metabase/metabase",
-                "evidence": "enterprise/frontend/src/metabase-enterprise/ai-controls/pages/MetabotUsageLimitsPage/GeneralLimitsSettingsSection.module.css",
-                "kind": "path"
-              },
-              {
-                "slug": "apache/superset",
-                "evidence": "superset-frontend/src/components/Datasource/components/Fieldset/index.tsx",
-                "kind": "path"
-              }
-            ],
-            "pct": 100
-          },
-          {
             "id": "pagination-virtualization",
             "law": "chunking",
             "name": "Pagination or virtualized lists for long data sets",
-            "count": 3,
+            "count": 10,
             "examples": [
               {
                 "slug": "grafana/grafana",
@@ -375,9 +452,83 @@
                 "slug": "apache/superset",
                 "evidence": "dep: react-window",
                 "kind": "dependency"
+              },
+              {
+                "slug": "getredash/redash",
+                "evidence": "dep: react-virtualized",
+                "kind": "dependency"
+              },
+              {
+                "slug": "elastic/kibana",
+                "evidence": "dep: @tanstack/react-table",
+                "kind": "dependency"
+              },
+              {
+                "slug": "marmelab/react-admin",
+                "evidence": "packages/ra-core/codemods/__testfixtures__/replace-Datagrid-DataTable-Basic.input.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "refinedev/refine",
+                "evidence": "dep: @tanstack/react-table",
+                "kind": "dependency"
+              },
+              {
+                "slug": "appsmithorg/appsmith",
+                "evidence": "dep: react-window",
+                "kind": "dependency"
+              },
+              {
+                "slug": "Budibase/budibase",
+                "evidence": "packages/bbui/src/Pagination/Pagination.svelte",
+                "kind": "path"
+              },
+              {
+                "slug": "ToolJet/ToolJet",
+                "evidence": "dep: @tanstack/react-table",
+                "kind": "dependency"
               }
             ],
             "pct": 100
+          },
+          {
+            "id": "form-sections",
+            "law": "chunking",
+            "name": "Forms chunked into fieldsets / labelled sections",
+            "count": 6,
+            "examples": [
+              {
+                "slug": "grafana/grafana",
+                "evidence": "packages/grafana-ui/src/components/Forms/FieldSet.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "metabase/metabase",
+                "evidence": "enterprise/frontend/src/metabase-enterprise/ai-controls/pages/MetabotUsageLimitsPage/GeneralLimitsSettingsSection.module.css",
+                "kind": "path"
+              },
+              {
+                "slug": "apache/superset",
+                "evidence": "superset-frontend/src/components/Datasource/components/Fieldset/index.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "marmelab/react-admin",
+                "evidence": "packages/ra-core/src/form/groups/FormGroupContext.ts",
+                "kind": "path"
+              },
+              {
+                "slug": "appsmithorg/appsmith",
+                "evidence": "app/client/packages/design-system/ads-old/src/FormGroup/index.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "Budibase/budibase",
+                "evidence": "packages/builder/src/components/design/settings/controls/FieldConfiguration/FieldSetting.svelte",
+                "kind": "path"
+              }
+            ],
+            "pct": 60
           }
         ]
       },
@@ -388,34 +539,10 @@
         "summary": "Productivity soars when a computer and its users interact at a pace (<400ms) that ensures neither waits on the other.",
         "items": [
           {
-            "id": "skeleton-loading",
-            "law": "doherty-threshold",
-            "name": "Skeleton loading placeholders",
-            "count": 3,
-            "examples": [
-              {
-                "slug": "grafana/grafana",
-                "evidence": "dep: react-loading-skeleton",
-                "kind": "dependency"
-              },
-              {
-                "slug": "metabase/metabase",
-                "evidence": "frontend/src/metabase/common/collections/components/CompactPinnedItemCard/CompactPinnedItemCardSkeleton.tsx",
-                "kind": "path"
-              },
-              {
-                "slug": "apache/superset",
-                "evidence": "superset-frontend/packages/superset-ui-core/src/components/Skeleton/index.tsx",
-                "kind": "path"
-              }
-            ],
-            "pct": 100
-          },
-          {
             "id": "loading-indicator",
             "law": "doherty-threshold",
             "name": "Spinner / loading / busy indicators for async work",
-            "count": 3,
+            "count": 10,
             "examples": [
               {
                 "slug": "grafana/grafana",
@@ -431,15 +558,104 @@
                 "slug": "apache/superset",
                 "evidence": "superset-frontend/packages/superset-ui-core/src/components/Loading/index.tsx",
                 "kind": "path"
+              },
+              {
+                "slug": "getredash/redash",
+                "evidence": "client/app/assets/less/redash/loading-indicator.less",
+                "kind": "path"
+              },
+              {
+                "slug": "elastic/kibana",
+                "evidence": "src/core/packages/chrome/app-header/src/app_header/app_header_loading.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "marmelab/react-admin",
+                "evidence": "packages/ra-core/src/dataProvider/useLoading.ts",
+                "kind": "path"
+              },
+              {
+                "slug": "refinedev/refine",
+                "evidence": "documentation/src/refine-theme/spinner.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "appsmithorg/appsmith",
+                "evidence": "app/client/packages/design-system/ads/src/Spinner/Spinner.constants.ts",
+                "kind": "path"
+              },
+              {
+                "slug": "Budibase/budibase",
+                "evidence": "packages/builder/src/components/common/Spinner.svelte",
+                "kind": "path"
+              },
+              {
+                "slug": "ToolJet/ToolJet",
+                "evidence": "frontend/assets/images/icons/widgets/spinner.jsx",
+                "kind": "path"
               }
             ],
             "pct": 100
           },
           {
+            "id": "skeleton-loading",
+            "law": "doherty-threshold",
+            "name": "Skeleton loading placeholders",
+            "count": 9,
+            "examples": [
+              {
+                "slug": "grafana/grafana",
+                "evidence": "dep: react-loading-skeleton",
+                "kind": "dependency"
+              },
+              {
+                "slug": "metabase/metabase",
+                "evidence": "frontend/src/metabase/common/collections/components/CompactPinnedItemCard/CompactPinnedItemCardSkeleton.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "apache/superset",
+                "evidence": "superset-frontend/packages/superset-ui-core/src/components/Skeleton/index.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "getredash/redash",
+                "evidence": "client/app/components/items-list/components/ItemsTable.jsx -> Skeleton",
+                "kind": "source"
+              },
+              {
+                "slug": "elastic/kibana",
+                "evidence": "src/platform/kbn-ui/app-header/src/app_header_skeleton.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "refinedev/refine",
+                "evidence": "packages/refine-ui/registry/new-york/ui/skeleton.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "appsmithorg/appsmith",
+                "evidence": "app/client/src/components/utils/Skeleton.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "Budibase/budibase",
+                "evidence": "packages/frontend-core/src/components/ClientAppSkeleton.svelte",
+                "kind": "path"
+              },
+              {
+                "slug": "ToolJet/ToolJet",
+                "evidence": "dep: react-loading-skeleton",
+                "kind": "dependency"
+              }
+            ],
+            "pct": 90
+          },
+          {
             "id": "motion-transitions",
             "law": "doherty-threshold",
             "name": "Motion / easing transitions with reduced-motion awareness",
-            "count": 2,
+            "count": 5,
             "examples": [
               {
                 "slug": "grafana/grafana",
@@ -450,9 +666,43 @@
                 "slug": "metabase/metabase",
                 "evidence": "dep: react-transition-group",
                 "kind": "dependency"
+              },
+              {
+                "slug": "marmelab/react-admin",
+                "evidence": "dep: react-transition-group",
+                "kind": "dependency"
+              },
+              {
+                "slug": "refinedev/refine",
+                "evidence": "dep: framer-motion",
+                "kind": "dependency"
+              },
+              {
+                "slug": "appsmithorg/appsmith",
+                "evidence": "dep: react-spring",
+                "kind": "dependency"
               }
             ],
-            "pct": 67
+            "pct": 50
+          },
+          {
+            "id": "optimistic-ui",
+            "law": "doherty-threshold",
+            "name": "Optimistic or deferred UI updates",
+            "count": 2,
+            "examples": [
+              {
+                "slug": "elastic/kibana",
+                "evidence": "dep: @tanstack/react-query",
+                "kind": "dependency"
+              },
+              {
+                "slug": "marmelab/react-admin",
+                "evidence": "dep: @tanstack/react-query",
+                "kind": "dependency"
+              }
+            ],
+            "pct": 20
           }
         ]
       },
@@ -466,7 +716,7 @@
             "id": "pinned-action-bar",
             "law": "fittss-law",
             "name": "Pinned / footer action bar for primary actions",
-            "count": 3,
+            "count": 6,
             "examples": [
               {
                 "slug": "grafana/grafana",
@@ -482,9 +732,38 @@
                 "slug": "apache/superset",
                 "evidence": "superset-frontend/src/dashboard/components/nativeFilters/ConfigModal/ModalFooter.tsx",
                 "kind": "path"
+              },
+              {
+                "slug": "elastic/kibana",
+                "evidence": "src/platform/packages/shared/shared-ux/file/file_picker/impl/src/components/modal_footer.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "appsmithorg/appsmith",
+                "evidence": "app/client/packages/design-system/widgets/src/components/Modal/src/ModalFooter.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "ToolJet/ToolJet",
+                "evidence": "frontend/src/_ui/Drawer/DrawerFooter/index.jsx",
+                "kind": "path"
               }
             ],
-            "pct": 100
+            "pct": 60
+          },
+          {
+            "id": "touch-sized-controls",
+            "law": "fittss-law",
+            "name": "Comfortable hit areas for interactive controls",
+            "count": 1,
+            "examples": [
+              {
+                "slug": "refinedev/refine",
+                "evidence": "documentation/src/refine-theme/doc-search-button.tsx -> w-10",
+                "kind": "source"
+              }
+            ],
+            "pct": 10
           }
         ]
       },
@@ -498,7 +777,7 @@
             "id": "multi-step-wizard",
             "law": "goal-gradient-effect",
             "name": "Multi-step wizard with visible step progress",
-            "count": 2,
+            "count": 7,
             "examples": [
               {
                 "slug": "grafana/grafana",
@@ -509,9 +788,34 @@
                 "slug": "metabase/metabase",
                 "evidence": "frontend/src/embedding-sdk-bundle/components/private/util/MultiStepPopover/MultiStepPopover.tsx",
                 "kind": "path"
+              },
+              {
+                "slug": "elastic/kibana",
+                "evidence": "src/platform/packages/shared/kbn-search-connectors/components/decorative_horizontal_stepper/decorative_horizontal_stepper.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "refinedev/refine",
+                "evidence": "documentation/src/components/landing/icons/wizards-icon.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "appsmithorg/appsmith",
+                "evidence": "app/client/src/components/propertyControls/ZoneStepperControl.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "Budibase/budibase",
+                "evidence": "packages/bbui/src/Form/Core/Stepper.svelte",
+                "kind": "path"
+              },
+              {
+                "slug": "ToolJet/ToolJet",
+                "evidence": "packs/shadcn/src/components/Stepper.tsx",
+                "kind": "path"
               }
             ],
-            "pct": 67
+            "pct": 70
           }
         ]
       },
@@ -522,34 +826,10 @@
         "summary": "The time it takes to make a decision increases with the number and complexity of choices.",
         "items": [
           {
-            "id": "overflow-menu",
-            "law": "hicks-law",
-            "name": "Overflow menu for secondary actions",
-            "count": 3,
-            "examples": [
-              {
-                "slug": "grafana/grafana",
-                "evidence": "packages/grafana-flamegraph/src/FlameGraph/FlameGraphContextMenu.tsx",
-                "kind": "path"
-              },
-              {
-                "slug": "metabase/metabase",
-                "evidence": "enterprise/frontend/src/metabase-enterprise/data-apps/data-studio/components/DataAppMoreMenu/DataAppMoreMenu.tsx",
-                "kind": "path"
-              },
-              {
-                "slug": "apache/superset",
-                "evidence": "superset-frontend/packages/superset-ui-chart-controls/src/components/Dropdown.tsx",
-                "kind": "path"
-              }
-            ],
-            "pct": 100
-          },
-          {
             "id": "typeahead-select",
             "law": "hicks-law",
             "name": "Searchable typeahead / combobox selects",
-            "count": 3,
+            "count": 10,
             "examples": [
               {
                 "slug": "grafana/grafana",
@@ -565,15 +845,104 @@
                 "slug": "apache/superset",
                 "evidence": "superset-frontend/packages/superset-ui-core/src/components/AutoComplete/index.tsx",
                 "kind": "path"
+              },
+              {
+                "slug": "getredash/redash",
+                "evidence": "client/app/components/queries/QueryEditor/AutocompleteToggle.jsx",
+                "kind": "path"
+              },
+              {
+                "slug": "elastic/kibana",
+                "evidence": "src/platform/packages/shared/esql/kbn-esql-language/src/commands/definitions/utils/autocomplete/expressions/comma_decision_engine.ts",
+                "kind": "path"
+              },
+              {
+                "slug": "marmelab/react-admin",
+                "evidence": "packages/ra-core/src/test-ui/AutocompleteArrayInput.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "refinedev/refine",
+                "evidence": "dep: @radix-ui/react-select",
+                "kind": "dependency"
+              },
+              {
+                "slug": "appsmithorg/appsmith",
+                "evidence": "app/client/packages/design-system/widgets/src/components/ComboBox/index.ts",
+                "kind": "path"
+              },
+              {
+                "slug": "Budibase/budibase",
+                "evidence": "packages/bbui/src/Form/Combobox.svelte",
+                "kind": "path"
+              },
+              {
+                "slug": "ToolJet/ToolJet",
+                "evidence": "dep: react-select",
+                "kind": "dependency"
               }
             ],
             "pct": 100
           },
           {
+            "id": "overflow-menu",
+            "law": "hicks-law",
+            "name": "Overflow menu for secondary actions",
+            "count": 9,
+            "examples": [
+              {
+                "slug": "grafana/grafana",
+                "evidence": "packages/grafana-flamegraph/src/FlameGraph/FlameGraphContextMenu.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "metabase/metabase",
+                "evidence": "enterprise/frontend/src/metabase-enterprise/data-apps/data-studio/components/DataAppMoreMenu/DataAppMoreMenu.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "apache/superset",
+                "evidence": "superset-frontend/packages/superset-ui-chart-controls/src/components/Dropdown.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "getredash/redash",
+                "evidence": "client/app/assets/less/inc/dropdown.less",
+                "kind": "path"
+              },
+              {
+                "slug": "elastic/kibana",
+                "evidence": "src/platform/packages/private/kbn-esql-editor/src/editor_menu/overflow_menu.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "refinedev/refine",
+                "evidence": "documentation/src/refine-theme/doc-version-dropdown.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "appsmithorg/appsmith",
+                "evidence": "app/client/packages/design-system/ads-old/src/Dropdown/index.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "Budibase/budibase",
+                "evidence": "packages/bbui/src/Actions/positionDropdown.ts",
+                "kind": "path"
+              },
+              {
+                "slug": "ToolJet/ToolJet",
+                "evidence": "frontend/assets/images/icons/widgets/dropdown.jsx",
+                "kind": "path"
+              }
+            ],
+            "pct": 90
+          },
+          {
             "id": "command-palette",
             "law": "hicks-law",
             "name": "Command palette / quick switcher",
-            "count": 2,
+            "count": 5,
             "examples": [
               {
                 "slug": "grafana/grafana",
@@ -584,9 +953,24 @@
                 "slug": "metabase/metabase",
                 "evidence": "dep: kbar",
                 "kind": "dependency"
+              },
+              {
+                "slug": "refinedev/refine",
+                "evidence": "dep: cmdk",
+                "kind": "dependency"
+              },
+              {
+                "slug": "Budibase/budibase",
+                "evidence": "packages/builder/src/components/commandPalette/CommandPalette.svelte",
+                "kind": "path"
+              },
+              {
+                "slug": "ToolJet/ToolJet",
+                "evidence": "dep: cmdk",
+                "kind": "dependency"
               }
             ],
-            "pct": 67
+            "pct": 50
           }
         ]
       },
@@ -600,7 +984,7 @@
             "id": "keyboard-shortcuts",
             "law": "jakobs-law",
             "name": "Keyboard shortcuts for core actions",
-            "count": 3,
+            "count": 9,
             "examples": [
               {
                 "slug": "grafana/grafana",
@@ -616,9 +1000,39 @@
                 "slug": "apache/superset",
                 "evidence": "dep: mousetrap",
                 "kind": "dependency"
+              },
+              {
+                "slug": "getredash/redash",
+                "evidence": "dep: mousetrap",
+                "kind": "dependency"
+              },
+              {
+                "slug": "elastic/kibana",
+                "evidence": "src/platform/packages/private/kbn-esql-editor/src/editor_footer/keyboard_shortcuts.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "marmelab/react-admin",
+                "evidence": "dep: react-hotkeys-hook",
+                "kind": "dependency"
+              },
+              {
+                "slug": "appsmithorg/appsmith",
+                "evidence": "app/client/src/components/editorComponents/CodeEditor/utils/keyboardShortcutConstants.ts",
+                "kind": "path"
+              },
+              {
+                "slug": "Budibase/budibase",
+                "evidence": "packages/frontend-core/src/components/grid/layout/KeyboardShortcut.svelte",
+                "kind": "path"
+              },
+              {
+                "slug": "ToolJet/ToolJet",
+                "evidence": "dep: react-hotkeys-hook",
+                "kind": "dependency"
               }
             ],
-            "pct": 100
+            "pct": 90
           },
           {
             "id": "url-synced-state",
@@ -632,7 +1046,7 @@
                 "kind": "source"
               }
             ],
-            "pct": 33
+            "pct": 10
           }
         ]
       },
@@ -646,7 +1060,7 @@
             "id": "card-containers",
             "law": "law-of-common-region",
             "name": "Bounded card / panel containers group related content",
-            "count": 3,
+            "count": 9,
             "examples": [
               {
                 "slug": "grafana/grafana",
@@ -662,9 +1076,98 @@
                 "slug": "apache/superset",
                 "evidence": "superset-frontend/packages/superset-ui-core/src/components/Card/index.tsx",
                 "kind": "path"
+              },
+              {
+                "slug": "getredash/redash",
+                "evidence": "client/app/components/dashboards/dashboard-widget/Widget.jsx",
+                "kind": "path"
+              },
+              {
+                "slug": "elastic/kibana",
+                "evidence": "src/platform/packages/shared/shared-ux/card/no_data/impl/index.ts",
+                "kind": "path"
+              },
+              {
+                "slug": "refinedev/refine",
+                "evidence": "documentation/src/components/integrations/card/index.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "appsmithorg/appsmith",
+                "evidence": "app/client/generators/widget/index.js",
+                "kind": "path"
+              },
+              {
+                "slug": "Budibase/budibase",
+                "evidence": "packages/client/src/components/app/deprecated/Card.svelte",
+                "kind": "path"
+              },
+              {
+                "slug": "ToolJet/ToolJet",
+                "evidence": "frontend/assets/images/icons/widgets/accordion.jsx",
+                "kind": "path"
               }
             ],
-            "pct": 100
+            "pct": 90
+          }
+        ]
+      },
+      {
+        "slug": "law-of-pragnanz",
+        "title": "Law of Prägnanz",
+        "url": "https://lawsofux.com/law-of-pr%C3%A4gnanz/",
+        "summary": "People perceive ambiguous or complex images in the simplest form possible, requiring the least cognitive effort.",
+        "items": [
+          {
+            "id": "icon-system",
+            "law": "law-of-pragnanz",
+            "name": "Consistent icon-system dependency",
+            "count": 4,
+            "examples": [
+              {
+                "slug": "getredash/redash",
+                "evidence": "dep: @ant-design/icons",
+                "kind": "dependency"
+              },
+              {
+                "slug": "refinedev/refine",
+                "evidence": "dep: lucide-react",
+                "kind": "dependency"
+              },
+              {
+                "slug": "appsmithorg/appsmith",
+                "evidence": "dep: @blueprintjs/icons",
+                "kind": "dependency"
+              },
+              {
+                "slug": "ToolJet/ToolJet",
+                "evidence": "dep: lucide-react",
+                "kind": "dependency"
+              }
+            ],
+            "pct": 40
+          }
+        ]
+      },
+      {
+        "slug": "law-of-similarity",
+        "title": "Law of Similarity",
+        "url": "https://lawsofux.com/law-of-similarity/",
+        "summary": "Elements that look similar are perceived as a complete picture, shape, or group even when separated.",
+        "items": [
+          {
+            "id": "shared-component-variants",
+            "law": "law-of-similarity",
+            "name": "Shared component variants (cva / styled / variants)",
+            "count": 1,
+            "examples": [
+              {
+                "slug": "refinedev/refine",
+                "evidence": "packages/refine-ui/registry/new-york/ui/navigation-menu.tsx -> cva(",
+                "kind": "source"
+              }
+            ],
+            "pct": 10
           }
         ]
       },
@@ -678,7 +1181,7 @@
             "id": "destructive-confirm",
             "law": "mental-model",
             "name": "Confirmation dialog for destructive actions",
-            "count": 3,
+            "count": 9,
             "examples": [
               {
                 "slug": "grafana/grafana",
@@ -694,9 +1197,39 @@
                 "slug": "apache/superset",
                 "evidence": "superset-frontend/packages/superset-ui-core/src/components/ConfirmModal/index.tsx",
                 "kind": "path"
+              },
+              {
+                "slug": "elastic/kibana",
+                "evidence": "src/core/packages/application/browser-internal/src/navigation_confirm.ts",
+                "kind": "path"
+              },
+              {
+                "slug": "marmelab/react-admin",
+                "evidence": "packages/ra-core/src/controller/button/useDeleteWithConfirmController.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "refinedev/refine",
+                "evidence": "packages/refine-ui/registry/new-york/ui/alert-dialog.tsx -> AlertDialog",
+                "kind": "source"
+              },
+              {
+                "slug": "appsmithorg/appsmith",
+                "evidence": "app/client/src/components/formControls/SwitchWithConfirmationControl.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "Budibase/budibase",
+                "evidence": "packages/builder/src/components/backend/modals/DeleteDataConfirmationModal.svelte",
+                "kind": "path"
+              },
+              {
+                "slug": "ToolJet/ToolJet",
+                "evidence": "frontend/src/AppBuilder/AppCanvas/DeleteWidgetConfirmation.jsx",
+                "kind": "path"
               }
             ],
-            "pct": 100
+            "pct": 90
           }
         ]
       },
@@ -710,7 +1243,7 @@
             "id": "tabbed-content",
             "law": "millers-law",
             "name": "Tabs / segmented views to chunk related content",
-            "count": 3,
+            "count": 9,
             "examples": [
               {
                 "slug": "grafana/grafana",
@@ -726,9 +1259,61 @@
                 "slug": "apache/superset",
                 "evidence": "superset-frontend/packages/superset-ui-core/src/components/Tabs/Tabs.tsx",
                 "kind": "path"
+              },
+              {
+                "slug": "elastic/kibana",
+                "evidence": "src/platform/packages/shared/as-code/discover-schema/src/schemas/tab.ts",
+                "kind": "path"
+              },
+              {
+                "slug": "marmelab/react-admin",
+                "evidence": "packages/ra-ui-materialui/src/detail/Tab.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "refinedev/refine",
+                "evidence": "documentation/src/theme/Tabs/index.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "appsmithorg/appsmith",
+                "evidence": "dep: react-tabs",
+                "kind": "dependency"
+              },
+              {
+                "slug": "Budibase/budibase",
+                "evidence": "packages/bbui/src/Tabs/Tab.svelte",
+                "kind": "path"
+              },
+              {
+                "slug": "ToolJet/ToolJet",
+                "evidence": "frontend/assets/images/icons/widgets/tabs.jsx",
+                "kind": "path"
               }
             ],
-            "pct": 100
+            "pct": 90
+          }
+        ]
+      },
+      {
+        "slug": "pareto-principle",
+        "title": "Pareto Principle",
+        "url": "https://lawsofux.com/pareto-principle/",
+        "summary": "Roughly 80% of effects come from 20% of causes.",
+        "items": [
+          {
+            "id": "quick-actions",
+            "law": "pareto-principle",
+            "name": "Quick actions for the most-used operations",
+            "count": 1,
+            "examples": [
+              {
+                "slug": "appsmithorg/appsmith",
+                "evidence": "app/client/src/git/components/QuickActions/BranchButton.tsx",
+                "kind": "path"
+              }
+            ],
+            "pct": 10
           }
         ]
       },
@@ -742,7 +1327,7 @@
             "id": "debounced-autosave",
             "law": "parkinsons-law",
             "name": "Debounced inputs or autosave to absorb effort",
-            "count": 3,
+            "count": 7,
             "examples": [
               {
                 "slug": "grafana/grafana",
@@ -758,9 +1343,29 @@
                 "slug": "apache/superset",
                 "evidence": "superset-frontend/src/explore/components/controls/FilterControl/AdhocFilterEditPopoverSimpleTabContent/useAdvancedDataTypes.ts -> debounce",
                 "kind": "source"
+              },
+              {
+                "slug": "getredash/redash",
+                "evidence": "dep: use-debounce",
+                "kind": "dependency"
+              },
+              {
+                "slug": "refinedev/refine",
+                "evidence": "packages/devtools/src/components/selectable-elements.tsx -> debounce",
+                "kind": "source"
+              },
+              {
+                "slug": "appsmithorg/appsmith",
+                "evidence": "app/client/src/widgets/TableWidgetV2/component/header/actions/filter/CascadeFields.tsx -> debounce",
+                "kind": "source"
+              },
+              {
+                "slug": "ToolJet/ToolJet",
+                "evidence": "frontend/src/AppBuilder/RightSideBar/PageSettingsTab/PageMenu/Tree/SortableTree.js -> debounce",
+                "kind": "source"
               }
             ],
-            "pct": 100
+            "pct": 70
           }
         ]
       },
@@ -771,34 +1376,10 @@
         "summary": "People judge an experience largely by its peak and its end, not the sum of every moment.",
         "items": [
           {
-            "id": "empty-state",
-            "law": "peak-end-rule",
-            "name": "Guided empty states with a next action",
-            "count": 3,
-            "examples": [
-              {
-                "slug": "grafana/grafana",
-                "evidence": "packages/grafana-ui/src/components/EmptyState/EmptyState.tsx",
-                "kind": "path"
-              },
-              {
-                "slug": "metabase/metabase",
-                "evidence": "enterprise/frontend/src/embedding-sdk-ee/metabot/MetabotQuestionEmptyState.tsx",
-                "kind": "path"
-              },
-              {
-                "slug": "apache/superset",
-                "evidence": "superset-frontend/packages/superset-ui-core/src/chart/components/NoResultsComponent.tsx",
-                "kind": "path"
-              }
-            ],
-            "pct": 100
-          },
-          {
             "id": "inline-validation",
             "law": "peak-end-rule",
             "name": "Inline field-level validation and error messages",
-            "count": 3,
+            "count": 10,
             "examples": [
               {
                 "slug": "grafana/grafana",
@@ -814,15 +1395,104 @@
                 "slug": "apache/superset",
                 "evidence": "superset-frontend/src/components/Modal/ModalFormField.tsx",
                 "kind": "path"
+              },
+              {
+                "slug": "getredash/redash",
+                "evidence": "client/app/components/dynamic-form/DynamicFormField.jsx",
+                "kind": "path"
+              },
+              {
+                "slug": "elastic/kibana",
+                "evidence": "src/platform/packages/shared/kbn-config-schema/src/errors/validation_error.ts",
+                "kind": "path"
+              },
+              {
+                "slug": "marmelab/react-admin",
+                "evidence": "packages/ra-core/src/form/validation/ValidationError.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "refinedev/refine",
+                "evidence": "packages/nestjsx-crud/src/utils/transformErrorMessages.ts",
+                "kind": "path"
+              },
+              {
+                "slug": "appsmithorg/appsmith",
+                "evidence": "app/client/packages/design-system/ads-old/src/FieldError/index.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "Budibase/budibase",
+                "evidence": "packages/builder/src/components/design/settings/controls/FormFieldSelect.svelte",
+                "kind": "path"
+              },
+              {
+                "slug": "ToolJet/ToolJet",
+                "evidence": "frontend/src/AppBuilder/RightSideBar/Inspector/Components/Form/_components/FormField.jsx",
+                "kind": "path"
               }
             ],
             "pct": 100
           },
           {
+            "id": "empty-state",
+            "law": "peak-end-rule",
+            "name": "Guided empty states with a next action",
+            "count": 9,
+            "examples": [
+              {
+                "slug": "grafana/grafana",
+                "evidence": "packages/grafana-ui/src/components/EmptyState/EmptyState.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "metabase/metabase",
+                "evidence": "enterprise/frontend/src/embedding-sdk-ee/metabot/MetabotQuestionEmptyState.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "apache/superset",
+                "evidence": "superset-frontend/packages/superset-ui-core/src/chart/components/NoResultsComponent.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "getredash/redash",
+                "evidence": "client/app/components/empty-state/EmptyState.jsx",
+                "kind": "path"
+              },
+              {
+                "slug": "elastic/kibana",
+                "evidence": "src/platform/packages/shared/content-management/content_list/kbn-content-list/src/empty_state/content_list_empty_state.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "marmelab/react-admin",
+                "evidence": "packages/ra-ui-materialui/src/list/ListNoResults.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "appsmithorg/appsmith",
+                "evidence": "app/client/packages/design-system/ads/src/Templates/EntityExplorer/EmptyState/EmptyState.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "Budibase/budibase",
+                "evidence": "packages/builder/src/components/backend/RoleEditor/EmptyStateNode.svelte",
+                "kind": "path"
+              },
+              {
+                "slug": "ToolJet/ToolJet",
+                "evidence": "frontend/src/AppBuilder/LeftSidebar/Dependencies/EmptyState.tsx",
+                "kind": "path"
+              }
+            ],
+            "pct": 90
+          },
+          {
             "id": "toast-feedback",
             "law": "peak-end-rule",
             "name": "Toast / snackbar confirmation for action outcomes",
-            "count": 3,
+            "count": 7,
             "examples": [
               {
                 "slug": "grafana/grafana",
@@ -838,9 +1508,29 @@
                 "slug": "apache/superset",
                 "evidence": "superset-frontend/src/components/MessageToasts/Toast.tsx",
                 "kind": "path"
+              },
+              {
+                "slug": "elastic/kibana",
+                "evidence": "packages/kbn-eslint-plugin-kbn-ui/rules/prefer_toast_action_props.cases.ts",
+                "kind": "path"
+              },
+              {
+                "slug": "refinedev/refine",
+                "evidence": "dep: sonner",
+                "kind": "dependency"
+              },
+              {
+                "slug": "appsmithorg/appsmith",
+                "evidence": "app/client/packages/design-system/ads/src/Toast/Toast.constants.ts",
+                "kind": "path"
+              },
+              {
+                "slug": "ToolJet/ToolJet",
+                "evidence": "dep: sonner",
+                "kind": "dependency"
               }
             ],
-            "pct": 100
+            "pct": 70
           },
           {
             "id": "undo-action",
@@ -859,7 +1549,7 @@
                 "kind": "dependency"
               }
             ],
-            "pct": 67
+            "pct": 20
           }
         ]
       },
@@ -873,15 +1563,20 @@
             "id": "input-normalization",
             "law": "postels-law",
             "name": "Lenient input normalization (trim / case-insensitive / parsing)",
-            "count": 1,
+            "count": 2,
             "examples": [
               {
                 "slug": "apache/superset",
                 "evidence": "superset-frontend/src/features/databases/DatabaseModal/DatabaseConnectionForm/EmbeddedCredentialsField.tsx -> .trim()",
                 "kind": "source"
+              },
+              {
+                "slug": "appsmithorg/appsmith",
+                "evidence": "app/client/src/components/formControls/DropDownControl/NoSearchCommandFound.tsx -> .toLowerCase()",
+                "kind": "source"
               }
             ],
-            "pct": 33
+            "pct": 20
           }
         ]
       },
@@ -895,7 +1590,7 @@
             "id": "focus-management",
             "law": "selective-attention",
             "name": "Explicit focus management and visible focus states",
-            "count": 3,
+            "count": 8,
             "examples": [
               {
                 "slug": "grafana/grafana",
@@ -911,9 +1606,34 @@
                 "slug": "apache/superset",
                 "evidence": "superset-frontend/src/explore/components/controls/FilterControl/AdhocFilterEditPopoverSimpleTabContent/index.tsx -> autoFocus",
                 "kind": "source"
+              },
+              {
+                "slug": "getredash/redash",
+                "evidence": "client/app/components/SelectItemsDialog.jsx -> autoFocus",
+                "kind": "source"
+              },
+              {
+                "slug": "marmelab/react-admin",
+                "evidence": "packages/ra-ui-materialui/src/list/datatable/ColumnsSelector.tsx -> autoFocus",
+                "kind": "source"
+              },
+              {
+                "slug": "refinedev/refine",
+                "evidence": "packages/refine-ui/registry/new-york/ui/navigation-menu.tsx -> focus-visible",
+                "kind": "source"
+              },
+              {
+                "slug": "appsmithorg/appsmith",
+                "evidence": "dep: focus-trap-react",
+                "kind": "dependency"
+              },
+              {
+                "slug": "ToolJet/ToolJet",
+                "evidence": "dep: focus-trap-react",
+                "kind": "dependency"
               }
             ],
-            "pct": 100
+            "pct": 80
           }
         ]
       },
@@ -927,7 +1647,7 @@
             "id": "smart-input-widgets",
             "law": "teslers-law",
             "name": "Smart input widgets (date pickers, sliders, switches, comboboxes)",
-            "count": 3,
+            "count": 10,
             "examples": [
               {
                 "slug": "grafana/grafana",
@@ -943,6 +1663,41 @@
                 "slug": "apache/superset",
                 "evidence": "superset-frontend/packages/superset-ui-core/src/components/ColorPicker/index.tsx",
                 "kind": "path"
+              },
+              {
+                "slug": "getredash/redash",
+                "evidence": "client/app/components/dynamic-parameters/DynamicDatePicker.jsx",
+                "kind": "path"
+              },
+              {
+                "slug": "elastic/kibana",
+                "evidence": "dep: react-day-picker",
+                "kind": "dependency"
+              },
+              {
+                "slug": "marmelab/react-admin",
+                "evidence": "packages/ra-ui-materialui/src/button/ToggleThemeButton.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "refinedev/refine",
+                "evidence": "dep: react-day-picker",
+                "kind": "dependency"
+              },
+              {
+                "slug": "appsmithorg/appsmith",
+                "evidence": "app/client/packages/design-system/ads-old/src/RectangularSwitcher/index.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "Budibase/budibase",
+                "evidence": "packages/bbui/src/ColorPicker/ColorPicker.svelte",
+                "kind": "path"
+              },
+              {
+                "slug": "ToolJet/ToolJet",
+                "evidence": "dep: react-datepicker",
+                "kind": "dependency"
               }
             ],
             "pct": 100
@@ -959,7 +1714,7 @@
             "id": "status-badges",
             "law": "von-restorff-effect",
             "name": "Semantic status badges / pills",
-            "count": 3,
+            "count": 9,
             "examples": [
               {
                 "slug": "grafana/grafana",
@@ -975,9 +1730,53 @@
                 "slug": "apache/superset",
                 "evidence": "superset-frontend/packages/superset-ui-core/src/components/Badge/index.tsx",
                 "kind": "path"
+              },
+              {
+                "slug": "elastic/kibana",
+                "evidence": "src/core/packages/apps/browser-internal/src/status/components/status_badge.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "marmelab/react-admin",
+                "evidence": "packages/ra-ui-materialui/src/field/ChipField.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "refinedev/refine",
+                "evidence": "documentation/src/components/badge-tooltip/index.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "appsmithorg/appsmith",
+                "evidence": "app/client/packages/design-system/ads/src/Badge/Badge.styles.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "Budibase/budibase",
+                "evidence": "packages/bbui/src/Badge/Badge.svelte",
+                "kind": "path"
+              },
+              {
+                "slug": "ToolJet/ToolJet",
+                "evidence": "frontend/src/AppBuilder/QueryLibrary/QueryLibraryBadge.jsx",
+                "kind": "path"
               }
             ],
-            "pct": 100
+            "pct": 90
+          },
+          {
+            "id": "primary-cta-variant",
+            "law": "von-restorff-effect",
+            "name": "Distinct primary CTA variant in the component system",
+            "count": 1,
+            "examples": [
+              {
+                "slug": "ToolJet/ToolJet",
+                "evidence": "frontend/src/modules/common/components/BasePromoteReleaseButton/components/PromoteVersionButton/components/PromoteConfirmationModal/PromoteConfirmationModal.jsx -> variant=\"primary\"",
+                "kind": "source"
+              }
+            ],
+            "pct": 10
           }
         ]
       },
@@ -991,7 +1790,7 @@
             "id": "tooltips-help",
             "law": "working-memory",
             "name": "Tooltips / help text for unfamiliar controls",
-            "count": 3,
+            "count": 10,
             "examples": [
               {
                 "slug": "grafana/grafana",
@@ -1007,9 +1806,58 @@
                 "slug": "apache/superset",
                 "evidence": "superset-frontend/packages/superset-core/src/components/Tooltip/index.tsx",
                 "kind": "path"
+              },
+              {
+                "slug": "getredash/redash",
+                "evidence": "client/app/assets/less/inc/tooltips.less",
+                "kind": "path"
+              },
+              {
+                "slug": "elastic/kibana",
+                "evidence": "src/platform/packages/private/kbn-controls-renderer/src/components/control_label_tooltip.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "marmelab/react-admin",
+                "evidence": "packages/ra-ui-materialui/src/button/IconButtonWithTooltip.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "refinedev/refine",
+                "evidence": "dep: @radix-ui/react-tooltip",
+                "kind": "dependency"
+              },
+              {
+                "slug": "appsmithorg/appsmith",
+                "evidence": "app/client/packages/design-system/ads-old/src/Tooltip/index.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "Budibase/budibase",
+                "evidence": "packages/bbui/src/Tooltip/AbsTooltip.svelte",
+                "kind": "path"
+              },
+              {
+                "slug": "ToolJet/ToolJet",
+                "evidence": "dep: @radix-ui/react-tooltip",
+                "kind": "dependency"
               }
             ],
             "pct": 100
+          },
+          {
+            "id": "persisted-preferences",
+            "law": "working-memory",
+            "name": "Persisted UI preferences (local/session storage)",
+            "count": 1,
+            "examples": [
+              {
+                "slug": "ToolJet/ToolJet",
+                "evidence": "frontend/src/modules/common/components/UsersTable/components/UsersActionMenu.jsx -> localStorage",
+                "kind": "source"
+              }
+            ],
+            "pct": 10
           }
         ]
       },
@@ -1023,7 +1871,7 @@
             "id": "onboarding-checklist",
             "law": "zeigarnik-effect",
             "name": "Onboarding checklist / product tour for unfinished setup",
-            "count": 2,
+            "count": 8,
             "examples": [
               {
                 "slug": "grafana/grafana",
@@ -1034,15 +1882,45 @@
                 "slug": "metabase/metabase",
                 "evidence": "enterprise/frontend/src/metabase-enterprise/tenants/components/CreateTenantsOnboardingStep/CreateTenantsOnboardingStep.module.css",
                 "kind": "path"
+              },
+              {
+                "slug": "getredash/redash",
+                "evidence": "website/src/react/components/SectionGetStarted.jsx",
+                "kind": "path"
+              },
+              {
+                "slug": "elastic/kibana",
+                "evidence": "src/platform/packages/shared/deeplinks/observability/locators/observability_onboarding.ts",
+                "kind": "path"
+              },
+              {
+                "slug": "refinedev/refine",
+                "evidence": "documentation/src/components/checklist-item/index.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "appsmithorg/appsmith",
+                "evidence": "app/client/src/actions/onboardingActions.ts",
+                "kind": "path"
+              },
+              {
+                "slug": "Budibase/budibase",
+                "evidence": "packages/builder/src/pages/builder/get-started/_components/ExampleApp.svelte",
+                "kind": "path"
+              },
+              {
+                "slug": "ToolJet/ToolJet",
+                "evidence": "dep: driver.js",
+                "kind": "dependency"
               }
             ],
-            "pct": 67
+            "pct": 80
           },
           {
             "id": "progress-to-goal",
             "law": "zeigarnik-effect",
             "name": "Progress bars / rings toward completion",
-            "count": 2,
+            "count": 6,
             "examples": [
               {
                 "slug": "metabase/metabase",
@@ -1053,9 +1931,29 @@
                 "slug": "apache/superset",
                 "evidence": "superset-frontend/packages/superset-ui-core/src/components/Progress/index.tsx",
                 "kind": "path"
+              },
+              {
+                "slug": "getredash/redash",
+                "evidence": "client/app/assets/less/inc/progress-bar.less",
+                "kind": "path"
+              },
+              {
+                "slug": "elastic/kibana",
+                "evidence": "src/core/packages/saved-objects/migration-server-internal/src/model/progress.ts",
+                "kind": "path"
+              },
+              {
+                "slug": "refinedev/refine",
+                "evidence": "packages/refine-ui/registry/new-york/ui/progress.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "ToolJet/ToolJet",
+                "evidence": "packs/shadcn/src/components/Progress.tsx",
+                "kind": "path"
               }
             ],
-            "pct": 67
+            "pct": 60
           }
         ]
       }
@@ -1090,20 +1988,6 @@
         "detectorCount": 0
       },
       {
-        "slug": "law-of-pragnanz",
-        "title": "Law of Prägnanz",
-        "url": "https://lawsofux.com/law-of-pr%C3%A4gnanz/",
-        "behavior": "Prefer simple, recognizable iconography and uncluttered forms.",
-        "detectorCount": 1
-      },
-      {
-        "slug": "law-of-similarity",
-        "title": "Law of Similarity",
-        "url": "https://lawsofux.com/law-of-similarity/",
-        "behavior": "Shared component variants keep similar actions visually and behaviorally alike.",
-        "detectorCount": 1
-      },
-      {
         "slug": "law-of-uniform-connectedness",
         "title": "Law of Uniform Connectedness",
         "url": "https://lawsofux.com/law-of-uniform-connectedness/",
@@ -1122,13 +2006,6 @@
         "title": "Paradox of the Active User",
         "url": "https://lawsofux.com/paradox-of-the-active-user/",
         "behavior": "Support immediate use: skippable onboarding, sensible starting points, no manual walls.",
-        "detectorCount": 1
-      },
-      {
-        "slug": "pareto-principle",
-        "title": "Pareto Principle",
-        "url": "https://lawsofux.com/pareto-principle/",
-        "behavior": "Surface the most-used actions, filters, and views as quick actions.",
         "detectorCount": 1
       },
       {
@@ -3225,6 +4102,3399 @@
         "stats": {
           "sourceFilesAnalyzed": 28,
           "behaviorSourcePaths": 2644,
+          "filesRequested": 28,
+          "filesFetched": 28
+        }
+      }
+    },
+    {
+      "repo": {
+        "slug": "getredash/redash",
+        "name": "redash",
+        "description": "Make Your Company Data Driven. Connect to any data source, easily visualize, dashboard and share your data.",
+        "stars": 28924,
+        "forks": 4658,
+        "license": "BSD-2-Clause",
+        "language": "TypeScript",
+        "homepage": "http://redash.io/",
+        "topics": [
+          "analytics",
+          "athena",
+          "bi",
+          "bigquery",
+          "business-intelligence",
+          "dashboard",
+          "databricks",
+          "hacktoberfest",
+          "javascript",
+          "mariadb",
+          "mysql",
+          "postgresql",
+          "python",
+          "redash",
+          "redshift",
+          "snowflake",
+          "spark",
+          "spark-sql",
+          "visualization"
+        ],
+        "pushedAt": "2026-12-06T01:23:02Z",
+        "htmlUrl": "https://github.com/getredash/redash",
+        "why": [
+          "curated:BI dashboards"
+        ],
+        "synthetic": false
+      },
+      "tree": {
+        "fileCount": 1976,
+        "truncated": false
+      },
+      "ui": {
+        "frameworks": [
+          {
+            "name": "React",
+            "evidence": "react"
+          },
+          {
+            "name": "TypeScript",
+            "evidence": "client/tsconfig.json"
+          },
+          {
+            "name": "Django",
+            "evidence": "manage.py"
+          }
+        ],
+        "uiLibraries": [
+          {
+            "name": "Ant Design",
+            "evidence": "antd"
+          },
+          {
+            "name": "Bootstrap",
+            "evidence": "bootstrap"
+          }
+        ],
+        "charts": [
+          {
+            "name": "D3.js",
+            "evidence": "dep: d3"
+          },
+          {
+            "name": "Plotly",
+            "evidence": "dep: plotly.js"
+          }
+        ],
+        "styling": [
+          {
+            "name": "Sass/SCSS",
+            "evidence": "website/src/styles/scss/_components/_alert.scss"
+          }
+        ],
+        "dataFetching": [
+          {
+            "name": "Axios (HTTP client)",
+            "evidence": "dep: axios"
+          }
+        ],
+        "forms": [],
+        "languages": [
+          {
+            "name": "Python",
+            "evidence": "manage.py"
+          }
+        ],
+        "layoutHints": [
+          {
+            "name": "Left sidebar navigation",
+            "evidence": "client/app/components/groups/DetailsPageSidebar.jsx"
+          },
+          {
+            "name": "Top bar / header shell",
+            "evidence": "client/app/components/ApplicationArea/ApplicationLayout/DesktopNavbar.jsx"
+          },
+          {
+            "name": "Dashboard route / page",
+            "evidence": "client/app/components/dashboards/dashboard-widget/index.js"
+          },
+          {
+            "name": "Settings pages",
+            "evidence": "client/app/pages/settings/components/AuthSettings/index.jsx"
+          },
+          {
+            "name": "Auth pages (login/signup)",
+            "evidence": "client/app/pages/settings/components/AuthSettings/index.jsx"
+          }
+        ],
+        "extensionMix": {
+          "yaml": 10,
+          "coveragerc": 1,
+          "dockerignore": 1,
+          "editorconfig": 1,
+          "md": 61,
+          "yml": 9,
+          "gitignore": 4,
+          "npmrc": 1,
+          "nvmrc": 1,
+          "borders": 1,
+          "json": 17,
+          "babelrc": 2,
+          "css": 7,
+          "eot": 6,
+          "svg": 16,
+          "ttf": 6,
+          "woff": 6,
+          "png": 302,
+          "less": 147,
+          "txt": 7,
+          "jsx": 207,
+          "js": 128,
+          "tsx": 118,
+          "ts": 100,
+          "gitkeep": 1,
+          "html": 20,
+          "snap": 16,
+          "sh": 1,
+          "py": 309,
+          "ini": 2,
+          "mako": 1,
+          "toml": 1,
+          "pem": 1,
+          "crt": 1,
+          "lock": 1,
+          "mjs": 8,
+          "csv": 1,
+          "jpg": 21,
+          "jpeg": 1,
+          "mp4": 1,
+          "ogv": 1,
+          "webm": 1,
+          "ico": 1,
+          "astro": 20,
+          "scss": 35,
+          "jsonc": 1,
+          "conf": 1
+        }
+      },
+      "api": {
+        "styles": [
+          {
+            "name": "REST",
+            "evidence": "redash/handlers/__init__.py"
+          }
+        ],
+        "auth": [],
+        "realtime": [],
+        "contracts": [],
+        "validation": [],
+        "endpointHints": [
+          "redash/handlers/__init__.py",
+          "redash/handlers/admin.py",
+          "redash/handlers/alerts.py",
+          "redash/handlers/api.py",
+          "redash/handlers/authentication.py"
+        ]
+      },
+      "org": {
+        "score": 93,
+        "breakdown": {
+          "layout": {
+            "score": 16,
+            "max": 20,
+            "evidence": [
+              "viz-lib/src/components/ColorPicker/Input.tsx",
+              "client/app/components/AceEditorInput.jsx",
+              "max depth 9",
+              "package.json"
+            ]
+          },
+          "tooling": {
+            "score": 18,
+            "max": 20,
+            "evidence": [
+              "pnpm-lock.yaml",
+              "pnpm-workspace.yaml",
+              ".editorconfig",
+              "client/e2e/tsconfig.json"
+            ]
+          },
+          "quality": {
+            "score": 25,
+            "max": 25,
+            "evidence": [
+              "230 test files",
+              "client/app/__tests__/mocks.js",
+              "dep: @playwright/test",
+              "6 workflows, e.g. .github/workflows/ci.yml"
+            ]
+          },
+          "docs": {
+            "score": 19,
+            "max": 20,
+            "evidence": [
+              "README.md",
+              "README 4450 chars",
+              "6 README headings",
+              "docs/README.md",
+              "CONTRIBUTING.md",
+              "CHANGELOG.md",
+              "SECURITY.md"
+            ]
+          },
+          "hygiene": {
+            "score": 15,
+            "max": 15,
+            "evidence": [
+              "LICENSE",
+              ".gitignore",
+              ".github/ISSUE_TEMPLATE/---bug_report.md",
+              "homepage: http://redash.io/",
+              "topics: analytics, athena, bi, bigquery, business-intelligence"
+            ]
+          }
+        },
+        "signals": [
+          "Monorepo (pnpm workspace)",
+          "Package manager: pnpm",
+          "Tests present (10+ files)",
+          "Highly organized (score ≥75)"
+        ],
+        "topLevel": [
+          ".ci",
+          ".github",
+          ".oss-scanner",
+          "bin",
+          "client",
+          "docs",
+          "migrations",
+          "redash",
+          "scripts",
+          "setup",
+          "tests",
+          "viz-lib",
+          "website"
+        ],
+        "maxDepth": 9,
+        "fileCount": 1976,
+        "packageManager": "pnpm",
+        "monorepo": {
+          "name": "pnpm workspace",
+          "evidence": "pnpm-workspace.yaml"
+        },
+        "ci": {
+          "workflows": 6,
+          "examples": [
+            ".github/workflows/ci.yml",
+            ".github/workflows/periodic-snapshot.yml",
+            ".github/workflows/preview-image.yml"
+          ]
+        },
+        "tests": {
+          "testFiles": 230,
+          "hasTestDir": true,
+          "runner": "@playwright/test"
+        },
+        "docs": {
+          "readme": "README.md",
+          "readmeChars": 4450,
+          "readmeHeadings": 6
+        }
+      },
+      "behavior": {
+        "behaviors": [
+          {
+            "id": "typeahead-select",
+            "law": "hicks-law",
+            "name": "Searchable typeahead / combobox selects",
+            "evidence": "client/app/components/queries/QueryEditor/AutocompleteToggle.jsx",
+            "kind": "path"
+          },
+          {
+            "id": "overflow-menu",
+            "law": "hicks-law",
+            "name": "Overflow menu for secondary actions",
+            "evidence": "client/app/assets/less/inc/dropdown.less",
+            "kind": "path"
+          },
+          {
+            "id": "visible-filter-controls",
+            "law": "choice-overload",
+            "name": "Visible filter / search controls to narrow options",
+            "evidence": "client/app/components/Filters.jsx",
+            "kind": "path"
+          },
+          {
+            "id": "keyboard-shortcuts",
+            "law": "jakobs-law",
+            "name": "Keyboard shortcuts for core actions",
+            "evidence": "dep: mousetrap",
+            "kind": "dependency"
+          },
+          {
+            "id": "skeleton-loading",
+            "law": "doherty-threshold",
+            "name": "Skeleton loading placeholders",
+            "evidence": "client/app/components/items-list/components/ItemsTable.jsx -> Skeleton",
+            "kind": "source"
+          },
+          {
+            "id": "loading-indicator",
+            "law": "doherty-threshold",
+            "name": "Spinner / loading / busy indicators for async work",
+            "evidence": "client/app/assets/less/redash/loading-indicator.less",
+            "kind": "path"
+          },
+          {
+            "id": "pagination-virtualization",
+            "law": "chunking",
+            "name": "Pagination or virtualized lists for long data sets",
+            "evidence": "dep: react-virtualized",
+            "kind": "dependency"
+          },
+          {
+            "id": "empty-state",
+            "law": "peak-end-rule",
+            "name": "Guided empty states with a next action",
+            "evidence": "client/app/components/empty-state/EmptyState.jsx",
+            "kind": "path"
+          },
+          {
+            "id": "inline-validation",
+            "law": "peak-end-rule",
+            "name": "Inline field-level validation and error messages",
+            "evidence": "client/app/components/dynamic-form/DynamicFormField.jsx",
+            "kind": "path"
+          },
+          {
+            "id": "onboarding-checklist",
+            "law": "zeigarnik-effect",
+            "name": "Onboarding checklist / product tour for unfinished setup",
+            "evidence": "website/src/react/components/SectionGetStarted.jsx",
+            "kind": "path"
+          },
+          {
+            "id": "progress-to-goal",
+            "law": "zeigarnik-effect",
+            "name": "Progress bars / rings toward completion",
+            "evidence": "client/app/assets/less/inc/progress-bar.less",
+            "kind": "path"
+          },
+          {
+            "id": "smart-input-widgets",
+            "law": "teslers-law",
+            "name": "Smart input widgets (date pickers, sliders, switches, comboboxes)",
+            "evidence": "client/app/components/dynamic-parameters/DynamicDatePicker.jsx",
+            "kind": "path"
+          },
+          {
+            "id": "debounced-autosave",
+            "law": "parkinsons-law",
+            "name": "Debounced inputs or autosave to absorb effort",
+            "evidence": "dep: use-debounce",
+            "kind": "dependency"
+          },
+          {
+            "id": "tooltips-help",
+            "law": "working-memory",
+            "name": "Tooltips / help text for unfamiliar controls",
+            "evidence": "client/app/assets/less/inc/tooltips.less",
+            "kind": "path"
+          },
+          {
+            "id": "focus-management",
+            "law": "selective-attention",
+            "name": "Explicit focus management and visible focus states",
+            "evidence": "client/app/components/SelectItemsDialog.jsx -> autoFocus",
+            "kind": "source"
+          },
+          {
+            "id": "design-tokens",
+            "law": "aesthetic-usability-effect",
+            "name": "Design token / theme system",
+            "evidence": "client/app/assets/less/inc/variables.less",
+            "kind": "path"
+          },
+          {
+            "id": "icon-system",
+            "law": "law-of-pragnanz",
+            "name": "Consistent icon-system dependency",
+            "evidence": "dep: @ant-design/icons",
+            "kind": "dependency"
+          },
+          {
+            "id": "card-containers",
+            "law": "law-of-common-region",
+            "name": "Bounded card / panel containers group related content",
+            "evidence": "client/app/components/dashboards/dashboard-widget/Widget.jsx",
+            "kind": "path"
+          }
+        ],
+        "stats": {
+          "sourceFilesAnalyzed": 28,
+          "behaviorSourcePaths": 698,
+          "filesRequested": 28,
+          "filesFetched": 28
+        }
+      }
+    },
+    {
+      "repo": {
+        "slug": "elastic/kibana",
+        "name": "kibana",
+        "description": "Your window into all of your data",
+        "stars": 21428,
+        "forks": 8673,
+        "license": "NOASSERTION",
+        "language": "TypeScript",
+        "homepage": "https://www.elastic.co/products/kibana",
+        "topics": [
+          "dashboards",
+          "elasticsearch",
+          "hacktoberfest",
+          "kibana",
+          "metrics",
+          "observability",
+          "visualizations"
+        ],
+        "pushedAt": "2026-12-16T15:12:15Z",
+        "htmlUrl": "https://github.com/elastic/kibana",
+        "why": [
+          "curated:observability / analytics dashboards (very large monorepo)"
+        ],
+        "synthetic": false
+      },
+      "tree": {
+        "fileCount": 43361,
+        "truncated": true
+      },
+      "ui": {
+        "frameworks": [
+          {
+            "name": "React",
+            "evidence": "react"
+          },
+          {
+            "name": "TypeScript",
+            "evidence": ".buildkite/tsconfig.json"
+          }
+        ],
+        "uiLibraries": [],
+        "charts": [
+          {
+            "name": "D3.js",
+            "evidence": "dep: d3"
+          }
+        ],
+        "styling": [
+          {
+            "name": "styled-components",
+            "evidence": "dep: styled-components"
+          },
+          {
+            "name": "Emotion",
+            "evidence": "@emotion/cache"
+          },
+          {
+            "name": "Sass/SCSS",
+            "evidence": "src/core/packages/core/public/index.scss"
+          }
+        ],
+        "dataFetching": [
+          {
+            "name": "TanStack Query",
+            "evidence": "dep: @tanstack/react-query"
+          },
+          {
+            "name": "Redux Toolkit",
+            "evidence": "dep: @reduxjs/toolkit"
+          },
+          {
+            "name": "Axios (HTTP client)",
+            "evidence": "dep: axios"
+          }
+        ],
+        "forms": [
+          {
+            "name": "React Hook Form",
+            "evidence": "dep: react-hook-form"
+          },
+          {
+            "name": "Formik",
+            "evidence": "dep: formik"
+          },
+          {
+            "name": "Zod (schema validation)",
+            "evidence": "dep: zod"
+          }
+        ],
+        "languages": [],
+        "layoutHints": [
+          {
+            "name": "Left sidebar navigation",
+            "evidence": "src/core/packages/chrome/browser-components/src/sidebar/sidebar.tsx"
+          },
+          {
+            "name": "Top bar / header shell",
+            "evidence": "src/core/packages/apps/browser-internal/src/status/components/version_header.tsx"
+          },
+          {
+            "name": "Dashboard route / page",
+            "evidence": "src/platform/packages/private/dashboard/dashboard-navigation-options-common/index.ts"
+          },
+          {
+            "name": "Settings pages",
+            "evidence": "packages/kbn-check-kibana-settings-cli/index.ts"
+          },
+          {
+            "name": "Auth pages (login/signup)",
+            "evidence": "src/core/packages/security/common/src/authentication/index.ts"
+          }
+        ],
+        "extensionMix": {
+          "mjs": 56,
+          "md": 1165,
+          "yaml": 326,
+          "sh": 322,
+          "js": 2223,
+          "json": 3760,
+          "browserslistrc": 1,
+          "npmrc": 1,
+          "yml": 1442,
+          "cjs": 6,
+          "ts": 24127,
+          "snap": 228,
+          "txt": 22,
+          "cycodeignore": 1,
+          "template": 1,
+          "cnf": 3,
+          "editorconfig": 1,
+          "eslintignore": 1,
+          "gitattributes": 1,
+          "gitignore": 17,
+          "qll": 2,
+          "qhelp": 4,
+          "ql": 5,
+          "expected": 3,
+          "qlref": 3,
+          "qls": 1,
+          "toml": 1,
+          "nvmrc": 1,
+          "mts": 34,
+          "puppeteerrc": 1,
+          "stylelintrc": 1,
+          "mdx": 207,
+          "options": 2,
+          "png": 158,
+          "gif": 1,
+          "jsonc": 1074,
+          "gitkeep": 2,
+          "xml": 6,
+          "html": 1,
+          "ejs": 32,
+          "tsx": 4981,
+          "empty": 2,
+          "dockerfile": 1,
+          "jpg": 1,
+          "zip": 29,
+          "ico": 2,
+          "svg": 268,
+          "woff2": 22,
+          "ttf": 10,
+          "css": 7,
+          "scss": 8,
+          "gz": 17,
+          "ndjson": 13,
+          "bar": 1,
+          "bat": 7,
+          "gitempty": 1,
+          "service": 1,
+          "conf": 1,
+          "example": 1,
+          "peggy": 4,
+          "graphql": 3,
+          "p12": 14,
+          "npmignore": 2,
+          "crt": 17,
+          "key": 11,
+          "pfx": 1,
+          "g4": 2,
+          "interp": 2,
+          "tokens": 2,
+          "handlebars": 9,
+          "patch": 1,
+          "hjson": 1,
+          "pbf": 1,
+          "asciidoc": 2,
+          "webp": 66,
+          "cfg": 1,
+          "py": 3,
+          "gn": 1,
+          "pl": 2,
+          "csv": 3,
+          "text": 3
+        }
+      },
+      "api": {
+        "styles": [
+          {
+            "name": "REST",
+            "evidence": "packages/kbn-plugin-generator/template/classic/server/routes/index.ts.ejs"
+          },
+          {
+            "name": "GraphQL",
+            "evidence": "src/platform/packages/shared/kbn-connector-specs/src/specs/cato/vendor_api/snapshots/cato.graphql"
+          }
+        ],
+        "auth": [
+          {
+            "name": "Stateless JWT (jsonwebtoken / jose)",
+            "evidence": "dep: jsonwebtoken"
+          }
+        ],
+        "realtime": [
+          {
+            "name": "WebSocket (Socket.IO)",
+            "evidence": "src/core/packages/elasticsearch/client-server-internal/src/get_agents_sockets_stats.ts"
+          }
+        ],
+        "contracts": [
+          {
+            "name": "OpenAPI / Swagger",
+            "evidence": ".buildkite/scripts/steps/openapi_bundling/final_merge.sh"
+          }
+        ],
+        "validation": [
+          {
+            "name": "Zod",
+            "evidence": "dep: zod"
+          },
+          {
+            "name": "Joi",
+            "evidence": "dep: joi"
+          }
+        ],
+        "endpointHints": [
+          "src/core/packages/capabilities/server-internal/src/routes/index.ts",
+          "src/core/packages/capabilities/server-internal/src/routes/resolve_capabilities.ts",
+          "src/core/packages/core/server/integration_tests/saved_objects/routes/routes_test_utils.ts",
+          "src/core/packages/core/test/scout/api/playwright.config.ts",
+          "src/core/packages/core/test/scout_user_storage/api/playwright.config.ts"
+        ]
+      },
+      "org": {
+        "score": 95,
+        "breakdown": {
+          "layout": {
+            "score": 18,
+            "max": 20,
+            "evidence": [
+              "packages/kbn-api-contracts/src/allowlist/load_allowlist.test.ts",
+              "packages/kbn-api-contracts/README.md",
+              ".agents/skills/accessibility/references/components/button_links.md",
+              "package.json"
+            ]
+          },
+          "tooling": {
+            "score": 17,
+            "max": 20,
+            "evidence": [
+              ".buildkite/package-lock.json",
+              "pnpm-workspace.yaml",
+              ".agents/skills/accessibility/references/eslint.md",
+              ".buildkite/tsconfig.json",
+              "src/platform/packages/private/kbn-health-gateway-server/scripts/.env.example"
+            ]
+          },
+          "quality": {
+            "score": 25,
+            "max": 25,
+            "evidence": [
+              "8168 test files",
+              ".buildkite/scripts/steps/test/annotate_llm_smoke_judgements.sh",
+              "dep: @playwright/test",
+              "73 workflows, e.g. .github/workflows/add-fleet-issues-to-ingest-project.yml"
+            ]
+          },
+          "docs": {
+            "score": 20,
+            "max": 20,
+            "evidence": [
+              "README.md",
+              "README 4161 chars",
+              "8 README headings",
+              "docs/CHANGELOG.asciidoc",
+              "CONTRIBUTING.md",
+              "docs/CHANGELOG.asciidoc",
+              "CODE_OF_CONDUCT.md",
+              "SECURITY.md"
+            ]
+          },
+          "hygiene": {
+            "score": 15,
+            "max": 15,
+            "evidence": [
+              ".buildkite/scripts/steps/checks/licenses.sh",
+              ".gitignore",
+              ".github/ISSUE_TEMPLATE.md",
+              "homepage: https://www.elastic.co/products/kibana",
+              "topics: dashboards, elasticsearch, hacktoberfest, kibana, metrics"
+            ]
+          }
+        },
+        "signals": [
+          "Monorepo (pnpm workspace)",
+          "Package manager: npm",
+          "Tests present (10+ files)",
+          "Highly organized (score ≥75)"
+        ],
+        "topLevel": [
+          ".agents",
+          ".buildkite",
+          ".claude",
+          ".codex",
+          ".cursor",
+          ".devcontainer",
+          ".github",
+          ".libra",
+          ".moon",
+          ".oxlint",
+          ".river",
+          "config",
+          "dev_docs",
+          "docs",
+          "docs-dev",
+          "examples",
+          "legacy_rfcs",
+          "licenses",
+          "oas_docs",
+          "packages",
+          "plugins",
+          "scripts",
+          "src",
+          "typings",
+          "x-pack"
+        ],
+        "maxDepth": 21,
+        "fileCount": 43361,
+        "packageManager": "npm",
+        "monorepo": {
+          "name": "pnpm workspace",
+          "evidence": "pnpm-workspace.yaml"
+        },
+        "ci": {
+          "workflows": 73,
+          "examples": [
+            ".github/workflows/add-fleet-issues-to-ingest-project.yml",
+            ".github/workflows/add-rna-closes-label.yml",
+            ".github/workflows/add-to-apm-project.yml"
+          ]
+        },
+        "tests": {
+          "testFiles": 8168,
+          "hasTestDir": true,
+          "runner": "@playwright/test"
+        },
+        "docs": {
+          "readme": "README.md",
+          "readmeChars": 4161,
+          "readmeHeadings": 8
+        }
+      },
+      "behavior": {
+        "behaviors": [
+          {
+            "id": "typeahead-select",
+            "law": "hicks-law",
+            "name": "Searchable typeahead / combobox selects",
+            "evidence": "src/platform/packages/shared/esql/kbn-esql-language/src/commands/definitions/utils/autocomplete/expressions/comma_decision_engine.ts",
+            "kind": "path"
+          },
+          {
+            "id": "overflow-menu",
+            "law": "hicks-law",
+            "name": "Overflow menu for secondary actions",
+            "evidence": "src/platform/packages/private/kbn-esql-editor/src/editor_menu/overflow_menu.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "progressive-disclosure",
+            "law": "choice-overload",
+            "name": "Progressive disclosure (accordion / collapsible / disclosure)",
+            "evidence": "src/core/packages/chrome/browser-components/src/classic/collapsible_nav.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "visible-filter-controls",
+            "law": "choice-overload",
+            "name": "Visible filter / search controls to narrow options",
+            "evidence": "src/core/packages/root/browser-internal/src/filters/ebt_span_filter.mock.ts",
+            "kind": "path"
+          },
+          {
+            "id": "keyboard-shortcuts",
+            "law": "jakobs-law",
+            "name": "Keyboard shortcuts for core actions",
+            "evidence": "src/platform/packages/private/kbn-esql-editor/src/editor_footer/keyboard_shortcuts.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "skeleton-loading",
+            "law": "doherty-threshold",
+            "name": "Skeleton loading placeholders",
+            "evidence": "src/platform/kbn-ui/app-header/src/app_header_skeleton.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "loading-indicator",
+            "law": "doherty-threshold",
+            "name": "Spinner / loading / busy indicators for async work",
+            "evidence": "src/core/packages/chrome/app-header/src/app_header/app_header_loading.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "optimistic-ui",
+            "law": "doherty-threshold",
+            "name": "Optimistic or deferred UI updates",
+            "evidence": "dep: @tanstack/react-query",
+            "kind": "dependency"
+          },
+          {
+            "id": "tabbed-content",
+            "law": "millers-law",
+            "name": "Tabs / segmented views to chunk related content",
+            "evidence": "src/platform/packages/shared/as-code/discover-schema/src/schemas/tab.ts",
+            "kind": "path"
+          },
+          {
+            "id": "pagination-virtualization",
+            "law": "chunking",
+            "name": "Pagination or virtualized lists for long data sets",
+            "evidence": "dep: @tanstack/react-table",
+            "kind": "dependency"
+          },
+          {
+            "id": "pinned-action-bar",
+            "law": "fittss-law",
+            "name": "Pinned / footer action bar for primary actions",
+            "evidence": "src/platform/packages/shared/shared-ux/file/file_picker/impl/src/components/modal_footer.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "toast-feedback",
+            "law": "peak-end-rule",
+            "name": "Toast / snackbar confirmation for action outcomes",
+            "evidence": "packages/kbn-eslint-plugin-kbn-ui/rules/prefer_toast_action_props.cases.ts",
+            "kind": "path"
+          },
+          {
+            "id": "empty-state",
+            "law": "peak-end-rule",
+            "name": "Guided empty states with a next action",
+            "evidence": "src/platform/packages/shared/content-management/content_list/kbn-content-list/src/empty_state/content_list_empty_state.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "inline-validation",
+            "law": "peak-end-rule",
+            "name": "Inline field-level validation and error messages",
+            "evidence": "src/platform/packages/shared/kbn-config-schema/src/errors/validation_error.ts",
+            "kind": "path"
+          },
+          {
+            "id": "onboarding-checklist",
+            "law": "zeigarnik-effect",
+            "name": "Onboarding checklist / product tour for unfinished setup",
+            "evidence": "src/platform/packages/shared/deeplinks/observability/locators/observability_onboarding.ts",
+            "kind": "path"
+          },
+          {
+            "id": "progress-to-goal",
+            "law": "zeigarnik-effect",
+            "name": "Progress bars / rings toward completion",
+            "evidence": "src/core/packages/saved-objects/migration-server-internal/src/model/progress.ts",
+            "kind": "path"
+          },
+          {
+            "id": "multi-step-wizard",
+            "law": "goal-gradient-effect",
+            "name": "Multi-step wizard with visible step progress",
+            "evidence": "src/platform/packages/shared/kbn-search-connectors/components/decorative_horizontal_stepper/decorative_horizontal_stepper.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "status-badges",
+            "law": "von-restorff-effect",
+            "name": "Semantic status badges / pills",
+            "evidence": "src/core/packages/apps/browser-internal/src/status/components/status_badge.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "smart-input-widgets",
+            "law": "teslers-law",
+            "name": "Smart input widgets (date pickers, sliders, switches, comboboxes)",
+            "evidence": "dep: react-day-picker",
+            "kind": "dependency"
+          },
+          {
+            "id": "destructive-confirm",
+            "law": "mental-model",
+            "name": "Confirmation dialog for destructive actions",
+            "evidence": "src/core/packages/application/browser-internal/src/navigation_confirm.ts",
+            "kind": "path"
+          },
+          {
+            "id": "tooltips-help",
+            "law": "working-memory",
+            "name": "Tooltips / help text for unfamiliar controls",
+            "evidence": "src/platform/packages/private/kbn-controls-renderer/src/components/control_label_tooltip.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "design-tokens",
+            "law": "aesthetic-usability-effect",
+            "name": "Design token / theme system",
+            "evidence": "packages/kbn-rspack-optimizer/src/loaders/theme_loader.ts",
+            "kind": "path"
+          },
+          {
+            "id": "card-containers",
+            "law": "law-of-common-region",
+            "name": "Bounded card / panel containers group related content",
+            "evidence": "src/platform/packages/shared/shared-ux/card/no_data/impl/index.ts",
+            "kind": "path"
+          }
+        ],
+        "stats": {
+          "sourceFilesAnalyzed": 28,
+          "behaviorSourcePaths": 21327,
+          "filesRequested": 28,
+          "filesFetched": 28
+        }
+      }
+    },
+    {
+      "repo": {
+        "slug": "marmelab/react-admin",
+        "name": "react-admin",
+        "description": "A frontend Framework for single-page applications on top of REST/GraphQL APIs, using TypeScript, React and Material Design",
+        "stars": 27030,
+        "forks": 5486,
+        "license": "MIT",
+        "language": "TypeScript",
+        "homepage": "http://marmelab.com/react-admin",
+        "topics": [
+          "admin",
+          "admin-dashboard",
+          "admin-on-rest",
+          "admin-ui",
+          "frontend-framework",
+          "graphql",
+          "material-ui",
+          "react",
+          "react-admin",
+          "reactjs",
+          "rest",
+          "single-page-app"
+        ],
+        "pushedAt": "2026-12-16T09:55:19Z",
+        "htmlUrl": "https://github.com/marmelab/react-admin",
+        "why": [
+          "curated:admin framework"
+        ],
+        "synthetic": false
+      },
+      "tree": {
+        "fileCount": 3231,
+        "truncated": false
+      },
+      "ui": {
+        "frameworks": [
+          {
+            "name": "React",
+            "evidence": "react"
+          },
+          {
+            "name": "TypeScript",
+            "evidence": "cypress/tsconfig.json"
+          }
+        ],
+        "uiLibraries": [
+          {
+            "name": "Material UI",
+            "evidence": "@mui/material"
+          },
+          {
+            "name": "React Admin",
+            "evidence": "react-admin"
+          }
+        ],
+        "charts": [],
+        "styling": [
+          {
+            "name": "Tailwind CSS",
+            "evidence": "@tailwindcss/vite"
+          },
+          {
+            "name": "Emotion",
+            "evidence": "@emotion/react"
+          }
+        ],
+        "dataFetching": [
+          {
+            "name": "TanStack Query",
+            "evidence": "dep: @tanstack/react-query"
+          }
+        ],
+        "forms": [
+          {
+            "name": "React Hook Form",
+            "evidence": "dep: react-hook-form"
+          },
+          {
+            "name": "Zod (schema validation)",
+            "evidence": "dep: zod"
+          }
+        ],
+        "languages": [],
+        "layoutHints": [
+          {
+            "name": "Left sidebar navigation",
+            "evidence": "packages/ra-ui-materialui/src/layout/Sidebar.tsx"
+          },
+          {
+            "name": "Top bar / header shell",
+            "evidence": "packages/ra-ui-materialui/src/form/FormTabHeader.tsx"
+          },
+          {
+            "name": "Auth pages (login/signup)",
+            "evidence": "packages/ra-core/src/auth/index.ts"
+          }
+        ],
+        "extensionMix": {
+          "md": 42,
+          "template": 1,
+          "yml": 7,
+          "gitignore": 2,
+          "huskyrc": 1,
+          "lintstagedrc": 1,
+          "prettierignore": 1,
+          "js": 17,
+          "ts": 417,
+          "html": 2,
+          "tsx": 918,
+          "cjs": 1,
+          "json": 58,
+          "mjs": 3,
+          "ico": 2,
+          "mp4": 16,
+          "webm": 11,
+          "png": 51,
+          "svg": 35,
+          "webp": 5,
+          "astro": 1,
+          "jpg": 2,
+          "jpeg": 1,
+          "css": 1,
+          "txt": 1,
+          "env": 3,
+          "gif": 1,
+          "csv": 3,
+          "sh": 5,
+          "lock": 1
+        }
+      },
+      "api": {
+        "styles": [
+          {
+            "name": "GraphQL",
+            "evidence": "packages/ra-data-graphql/README.md"
+          }
+        ],
+        "auth": [
+          {
+            "name": "Auth/session layer (path evidence)",
+            "evidence": "packages/ra-core/src/auth/AuthContext.tsx"
+          }
+        ],
+        "realtime": [],
+        "contracts": [],
+        "validation": [
+          {
+            "name": "Zod",
+            "evidence": "dep: zod"
+          },
+          {
+            "name": "Yup",
+            "evidence": "dep: yup"
+          }
+        ],
+        "endpointHints": []
+      },
+      "org": {
+        "score": 97,
+        "breakdown": {
+          "layout": {
+            "score": 20,
+            "max": 20,
+            "evidence": [
+              "docs_headless/src/assets/houston.webp",
+              "packages/create-react-admin/README.md",
+              "docs_headless/src/components/CustomSidebar.astro",
+              "max depth 7",
+              "package.json"
+            ]
+          },
+          "tooling": {
+            "score": 18,
+            "max": 20,
+            "evidence": [
+              "yarn.lock",
+              "lerna.json",
+              ".prettierignore",
+              "cypress/tsconfig.json"
+            ]
+          },
+          "quality": {
+            "score": 25,
+            "max": 25,
+            "evidence": [
+              "297 test files",
+              "packages/ra-core/codemods/__tests__/replace-Admin-history.spec.ts",
+              "dep: eslint-plugin-testing-library",
+              "3 workflows, e.g. .github/workflows/codeql-analysis.yml"
+            ]
+          },
+          "docs": {
+            "score": 19,
+            "max": 20,
+            "evidence": [
+              "README.md",
+              "README 15192 chars",
+              "30 README headings",
+              "docs/404.html",
+              ".github/CONTRIBUTING.md",
+              "CHANGELOG.md",
+              ".github/CODE_OF_CONDUCT.md"
+            ]
+          },
+          "hygiene": {
+            "score": 15,
+            "max": 15,
+            "evidence": [
+              "LICENSE.md",
+              ".gitignore",
+              ".github/ISSUE_TEMPLATE/Bug_report.md",
+              "homepage: http://marmelab.com/react-admin",
+              "topics: admin, admin-dashboard, admin-on-rest, admin-ui, frontend-framework"
+            ]
+          }
+        },
+        "signals": [
+          "Monorepo (Lerna)",
+          "Package manager: yarn",
+          "Tests present (10+ files)",
+          "Highly organized (score ≥75)"
+        ],
+        "topLevel": [
+          ".agents",
+          ".github",
+          ".storybook",
+          ".yarn",
+          "__mocks__",
+          "cypress",
+          "docs",
+          "docs_headless",
+          "examples",
+          "packages",
+          "scripts"
+        ],
+        "maxDepth": 7,
+        "fileCount": 3231,
+        "packageManager": "yarn",
+        "monorepo": {
+          "name": "Lerna",
+          "evidence": "lerna.json"
+        },
+        "ci": {
+          "workflows": 3,
+          "examples": [
+            ".github/workflows/codeql-analysis.yml",
+            ".github/workflows/deploy-doc-headless.yml",
+            ".github/workflows/test.yml"
+          ]
+        },
+        "tests": {
+          "testFiles": 297,
+          "hasTestDir": true,
+          "runner": "eslint-plugin-testing-library"
+        },
+        "docs": {
+          "readme": "README.md",
+          "readmeChars": 15192,
+          "readmeHeadings": 30
+        }
+      },
+      "behavior": {
+        "behaviors": [
+          {
+            "id": "typeahead-select",
+            "law": "hicks-law",
+            "name": "Searchable typeahead / combobox selects",
+            "evidence": "packages/ra-core/src/test-ui/AutocompleteArrayInput.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "visible-filter-controls",
+            "law": "choice-overload",
+            "name": "Visible filter / search controls to narrow options",
+            "evidence": "packages/ra-ui-materialui/src/list/filter/AddSavedQueryDialog.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "keyboard-shortcuts",
+            "law": "jakobs-law",
+            "name": "Keyboard shortcuts for core actions",
+            "evidence": "dep: react-hotkeys-hook",
+            "kind": "dependency"
+          },
+          {
+            "id": "loading-indicator",
+            "law": "doherty-threshold",
+            "name": "Spinner / loading / busy indicators for async work",
+            "evidence": "packages/ra-core/src/dataProvider/useLoading.ts",
+            "kind": "path"
+          },
+          {
+            "id": "optimistic-ui",
+            "law": "doherty-threshold",
+            "name": "Optimistic or deferred UI updates",
+            "evidence": "dep: @tanstack/react-query",
+            "kind": "dependency"
+          },
+          {
+            "id": "motion-transitions",
+            "law": "doherty-threshold",
+            "name": "Motion / easing transitions with reduced-motion awareness",
+            "evidence": "dep: react-transition-group",
+            "kind": "dependency"
+          },
+          {
+            "id": "tabbed-content",
+            "law": "millers-law",
+            "name": "Tabs / segmented views to chunk related content",
+            "evidence": "packages/ra-ui-materialui/src/detail/Tab.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "pagination-virtualization",
+            "law": "chunking",
+            "name": "Pagination or virtualized lists for long data sets",
+            "evidence": "packages/ra-core/codemods/__testfixtures__/replace-Datagrid-DataTable-Basic.input.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "form-sections",
+            "law": "chunking",
+            "name": "Forms chunked into fieldsets / labelled sections",
+            "evidence": "packages/ra-core/src/form/groups/FormGroupContext.ts",
+            "kind": "path"
+          },
+          {
+            "id": "empty-state",
+            "law": "peak-end-rule",
+            "name": "Guided empty states with a next action",
+            "evidence": "packages/ra-ui-materialui/src/list/ListNoResults.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "inline-validation",
+            "law": "peak-end-rule",
+            "name": "Inline field-level validation and error messages",
+            "evidence": "packages/ra-core/src/form/validation/ValidationError.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "status-badges",
+            "law": "von-restorff-effect",
+            "name": "Semantic status badges / pills",
+            "evidence": "packages/ra-ui-materialui/src/field/ChipField.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "smart-input-widgets",
+            "law": "teslers-law",
+            "name": "Smart input widgets (date pickers, sliders, switches, comboboxes)",
+            "evidence": "packages/ra-ui-materialui/src/button/ToggleThemeButton.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "destructive-confirm",
+            "law": "mental-model",
+            "name": "Confirmation dialog for destructive actions",
+            "evidence": "packages/ra-core/src/controller/button/useDeleteWithConfirmController.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "tooltips-help",
+            "law": "working-memory",
+            "name": "Tooltips / help text for unfamiliar controls",
+            "evidence": "packages/ra-ui-materialui/src/button/IconButtonWithTooltip.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "focus-management",
+            "law": "selective-attention",
+            "name": "Explicit focus management and visible focus states",
+            "evidence": "packages/ra-ui-materialui/src/list/datatable/ColumnsSelector.tsx -> autoFocus",
+            "kind": "source"
+          },
+          {
+            "id": "design-tokens",
+            "law": "aesthetic-usability-effect",
+            "name": "Design token / theme system",
+            "evidence": "packages/ra-ui-materialui/src/theme/ThemeProvider.tsx",
+            "kind": "path"
+          }
+        ],
+        "stats": {
+          "sourceFilesAnalyzed": 28,
+          "behaviorSourcePaths": 820,
+          "filesRequested": 28,
+          "filesFetched": 28
+        }
+      }
+    },
+    {
+      "repo": {
+        "slug": "refinedev/refine",
+        "name": "refine",
+        "description": "A React Framework for building  internal tools, admin panels, dashboards & B2B apps with unmatched flexibility.",
+        "stars": 36142,
+        "forks": 3307,
+        "license": "MIT",
+        "language": "TypeScript",
+        "homepage": "https://refine.dev",
+        "topics": [
+          "admin",
+          "admin-ui",
+          "ant-design",
+          "crud",
+          "developer-tools",
+          "frontend-framework",
+          "good-first-issue",
+          "graphql",
+          "hacktoberfest",
+          "headless",
+          "internal-tools",
+          "javascript",
+          "low-code",
+          "nestjs",
+          "nextjs",
+          "open-source-project",
+          "react",
+          "react-framework",
+          "react-hooks",
+          "typescript"
+        ],
+        "pushedAt": "2026-09-10T12:56:35Z",
+        "htmlUrl": "https://github.com/refinedev/refine",
+        "why": [
+          "curated:admin framework"
+        ],
+        "synthetic": false
+      },
+      "tree": {
+        "fileCount": 11521,
+        "truncated": false
+      },
+      "ui": {
+        "frameworks": [
+          {
+            "name": "Next.js",
+            "evidence": "dep: next"
+          },
+          {
+            "name": "React",
+            "evidence": "react"
+          },
+          {
+            "name": "TypeScript",
+            "evidence": "cypress/tsconfig.json"
+          }
+        ],
+        "uiLibraries": [
+          {
+            "name": "shadcn/ui",
+            "evidence": "packages/refine-ui/components.json"
+          },
+          {
+            "name": "Radix UI",
+            "evidence": "@radix-ui/react-accordion"
+          },
+          {
+            "name": "Material UI",
+            "evidence": "@mui/material"
+          },
+          {
+            "name": "Chakra UI",
+            "evidence": "@chakra-ui/react"
+          },
+          {
+            "name": "Refine",
+            "evidence": "@refinedev/core"
+          }
+        ],
+        "charts": [
+          {
+            "name": "Recharts",
+            "evidence": "dep: recharts"
+          }
+        ],
+        "styling": [
+          {
+            "name": "Tailwind CSS",
+            "evidence": "@tailwindcss/postcss"
+          },
+          {
+            "name": "Emotion",
+            "evidence": "@emotion/react"
+          },
+          {
+            "name": "CSS Modules",
+            "evidence": "documentation/src/components/browser-window/styles.module.css"
+          }
+        ],
+        "dataFetching": [],
+        "forms": [
+          {
+            "name": "React Hook Form",
+            "evidence": "dep: react-hook-form"
+          },
+          {
+            "name": "Zod (schema validation)",
+            "evidence": "dep: zod"
+          }
+        ],
+        "languages": [],
+        "layoutHints": [
+          {
+            "name": "Left sidebar navigation",
+            "evidence": "documentation/src/components/banner/banner-sidebar.tsx"
+          },
+          {
+            "name": "Top bar / header shell",
+            "evidence": "documentation/src/refine-theme/blog-header.tsx"
+          },
+          {
+            "name": "Auth pages (login/signup)",
+            "evidence": "documentation/src/components/blog/author-card/index.js"
+          }
+        ],
+        "extensionMix": {
+          "md": 1115,
+          "json": 168,
+          "cursorignore": 1,
+          "dockerignore": 1,
+          "editorconfig": 1,
+          "yml": 14,
+          "js": 85,
+          "gitignore": 5,
+          "npmrc": 7,
+          "nxignore": 1,
+          "prettierignore": 1,
+          "prettierrc": 2,
+          "syncpackrc": 1,
+          "ts": 1222,
+          "helmignore": 1,
+          "yaml": 12,
+          "txt": 2,
+          "tpl": 1,
+          "tsx": 1441,
+          "css": 18,
+          "png": 78,
+          "svg": 234,
+          "ico": 3,
+          "webp": 3,
+          "mov": 1,
+          "webm": 1,
+          "jpg": 1,
+          "gif": 2,
+          "npmignore": 34,
+          "mts": 34,
+          "snap": 5,
+          "template": 7,
+          "hbs": 9,
+          "html": 1,
+          "toml": 3,
+          "mjs": 2,
+          "patch": 2,
+          "gitkeep": 1
+        }
+      },
+      "api": {
+        "styles": [
+          {
+            "name": "GraphQL",
+            "evidence": "documentation/versioned_docs/version-4.xx.xx/data/packages/graphql/index.md"
+          }
+        ],
+        "auth": [
+          {
+            "name": "Auth/session layer (path evidence)",
+            "evidence": "documentation/versioned_docs/version-3.xx.xx/advanced-tutorials/auth/auth0.md"
+          }
+        ],
+        "realtime": [
+          {
+            "name": "WebSocket (Socket.IO)",
+            "evidence": "documentation/blog/2024-08-15-react-web-socket.md"
+          }
+        ],
+        "contracts": [],
+        "validation": [
+          {
+            "name": "Zod",
+            "evidence": "dep: zod"
+          }
+        ],
+        "endpointHints": []
+      },
+      "org": {
+        "score": 94,
+        "breakdown": {
+          "layout": {
+            "score": 20,
+            "max": 20,
+            "evidence": [
+              "documentation/src/assets/examples.tsx",
+              "documentation/docs/data/packages/airtable/index.md",
+              "documentation/docs/authentication/components/auth-page/index.md",
+              "max depth 9",
+              "package.json"
+            ]
+          },
+          "tooling": {
+            "score": 20,
+            "max": 20,
+            "evidence": [
+              "documentation/pnpm-lock.yaml",
+              "pnpm-workspace.yaml",
+              ".editorconfig",
+              "cypress/tsconfig.json",
+              "examples/monorepo-module-federation/apps/host/.env.example"
+            ]
+          },
+          "quality": {
+            "score": 25,
+            "max": 25,
+            "evidence": [
+              "563 test files",
+              "documentation/k8s/refine-documentation/templates/tests/test-connection.yaml",
+              "dep: cypress",
+              "11 workflows, e.g. .github/workflows/build-examples.yml"
+            ]
+          },
+          "docs": {
+            "score": 14,
+            "max": 20,
+            "evidence": [
+              "README.md",
+              "documentation/docs/advanced-tutorials/access-control.md",
+              "CONTRIBUTING.md",
+              "CHANGELOG.md",
+              "CODE_OF_CONDUCT.md",
+              "SECURITY.md"
+            ]
+          },
+          "hygiene": {
+            "score": 15,
+            "max": 15,
+            "evidence": [
+              "LICENSE",
+              ".gitignore",
+              ".github/ISSUE_TEMPLATE/bug_report.yml",
+              "homepage: https://refine.dev",
+              "topics: admin, admin-ui, ant-design, crud, developer-tools"
+            ]
+          }
+        },
+        "signals": [
+          "Monorepo (pnpm workspace)",
+          "Package manager: pnpm",
+          "Tests present (10+ files)",
+          "Highly organized (score ≥75)"
+        ],
+        "topLevel": [
+          ".biome",
+          ".changeset",
+          ".codesandbox",
+          ".github",
+          ".husky",
+          ".vscode",
+          "cypress",
+          "documentation",
+          "examples",
+          "hackathon",
+          "packages",
+          "patches",
+          "scripts",
+          "templates"
+        ],
+        "maxDepth": 9,
+        "fileCount": 11521,
+        "packageManager": "pnpm",
+        "monorepo": {
+          "name": "pnpm workspace",
+          "evidence": "pnpm-workspace.yaml"
+        },
+        "ci": {
+          "workflows": 11,
+          "examples": [
+            ".github/workflows/build-examples.yml",
+            ".github/workflows/calibreapp-image-actions-dispatch.yml",
+            ".github/workflows/calibreapp-image-actions.yml"
+          ]
+        },
+        "tests": {
+          "testFiles": 563,
+          "hasTestDir": true,
+          "runner": "cypress"
+        },
+        "docs": {
+          "readme": "README.md",
+          "readmeChars": 23,
+          "readmeHeadings": 0
+        }
+      },
+      "behavior": {
+        "behaviors": [
+          {
+            "id": "command-palette",
+            "law": "hicks-law",
+            "name": "Command palette / quick switcher",
+            "evidence": "dep: cmdk",
+            "kind": "dependency"
+          },
+          {
+            "id": "typeahead-select",
+            "law": "hicks-law",
+            "name": "Searchable typeahead / combobox selects",
+            "evidence": "dep: @radix-ui/react-select",
+            "kind": "dependency"
+          },
+          {
+            "id": "overflow-menu",
+            "law": "hicks-law",
+            "name": "Overflow menu for secondary actions",
+            "evidence": "documentation/src/refine-theme/doc-version-dropdown.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "progressive-disclosure",
+            "law": "choice-overload",
+            "name": "Progressive disclosure (accordion / collapsible / disclosure)",
+            "evidence": "dep: @radix-ui/react-accordion",
+            "kind": "dependency"
+          },
+          {
+            "id": "visible-filter-controls",
+            "law": "choice-overload",
+            "name": "Visible filter / search controls to narrow options",
+            "evidence": "documentation/src/refine-theme/icons/filter.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "presets-templates",
+            "law": "choice-overload",
+            "name": "Presets / templates to avoid blank-page choice",
+            "evidence": "documentation/src/refine-theme/templates-filter-button.tsx -> Templates",
+            "kind": "source"
+          },
+          {
+            "id": "skeleton-loading",
+            "law": "doherty-threshold",
+            "name": "Skeleton loading placeholders",
+            "evidence": "packages/refine-ui/registry/new-york/ui/skeleton.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "loading-indicator",
+            "law": "doherty-threshold",
+            "name": "Spinner / loading / busy indicators for async work",
+            "evidence": "documentation/src/refine-theme/spinner.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "motion-transitions",
+            "law": "doherty-threshold",
+            "name": "Motion / easing transitions with reduced-motion awareness",
+            "evidence": "dep: framer-motion",
+            "kind": "dependency"
+          },
+          {
+            "id": "tabbed-content",
+            "law": "millers-law",
+            "name": "Tabs / segmented views to chunk related content",
+            "evidence": "documentation/src/theme/Tabs/index.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "pagination-virtualization",
+            "law": "chunking",
+            "name": "Pagination or virtualized lists for long data sets",
+            "evidence": "dep: @tanstack/react-table",
+            "kind": "dependency"
+          },
+          {
+            "id": "touch-sized-controls",
+            "law": "fittss-law",
+            "name": "Comfortable hit areas for interactive controls",
+            "evidence": "documentation/src/refine-theme/doc-search-button.tsx -> w-10",
+            "kind": "source"
+          },
+          {
+            "id": "toast-feedback",
+            "law": "peak-end-rule",
+            "name": "Toast / snackbar confirmation for action outcomes",
+            "evidence": "dep: sonner",
+            "kind": "dependency"
+          },
+          {
+            "id": "inline-validation",
+            "law": "peak-end-rule",
+            "name": "Inline field-level validation and error messages",
+            "evidence": "packages/nestjsx-crud/src/utils/transformErrorMessages.ts",
+            "kind": "path"
+          },
+          {
+            "id": "onboarding-checklist",
+            "law": "zeigarnik-effect",
+            "name": "Onboarding checklist / product tour for unfinished setup",
+            "evidence": "documentation/src/components/checklist-item/index.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "progress-to-goal",
+            "law": "zeigarnik-effect",
+            "name": "Progress bars / rings toward completion",
+            "evidence": "packages/refine-ui/registry/new-york/ui/progress.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "multi-step-wizard",
+            "law": "goal-gradient-effect",
+            "name": "Multi-step wizard with visible step progress",
+            "evidence": "documentation/src/components/landing/icons/wizards-icon.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "status-badges",
+            "law": "von-restorff-effect",
+            "name": "Semantic status badges / pills",
+            "evidence": "documentation/src/components/badge-tooltip/index.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "smart-input-widgets",
+            "law": "teslers-law",
+            "name": "Smart input widgets (date pickers, sliders, switches, comboboxes)",
+            "evidence": "dep: react-day-picker",
+            "kind": "dependency"
+          },
+          {
+            "id": "destructive-confirm",
+            "law": "mental-model",
+            "name": "Confirmation dialog for destructive actions",
+            "evidence": "packages/refine-ui/registry/new-york/ui/alert-dialog.tsx -> AlertDialog",
+            "kind": "source"
+          },
+          {
+            "id": "debounced-autosave",
+            "law": "parkinsons-law",
+            "name": "Debounced inputs or autosave to absorb effort",
+            "evidence": "packages/devtools/src/components/selectable-elements.tsx -> debounce",
+            "kind": "source"
+          },
+          {
+            "id": "tooltips-help",
+            "law": "working-memory",
+            "name": "Tooltips / help text for unfamiliar controls",
+            "evidence": "dep: @radix-ui/react-tooltip",
+            "kind": "dependency"
+          },
+          {
+            "id": "focus-management",
+            "law": "selective-attention",
+            "name": "Explicit focus management and visible focus states",
+            "evidence": "packages/refine-ui/registry/new-york/ui/navigation-menu.tsx -> focus-visible",
+            "kind": "source"
+          },
+          {
+            "id": "design-tokens",
+            "law": "aesthetic-usability-effect",
+            "name": "Design token / theme system",
+            "evidence": "documentation/src/theme/Admonition/index.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "icon-system",
+            "law": "law-of-pragnanz",
+            "name": "Consistent icon-system dependency",
+            "evidence": "dep: lucide-react",
+            "kind": "dependency"
+          },
+          {
+            "id": "card-containers",
+            "law": "law-of-common-region",
+            "name": "Bounded card / panel containers group related content",
+            "evidence": "documentation/src/components/integrations/card/index.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "shared-component-variants",
+            "law": "law-of-similarity",
+            "name": "Shared component variants (cva / styled / variants)",
+            "evidence": "packages/refine-ui/registry/new-york/ui/navigation-menu.tsx -> cva(",
+            "kind": "source"
+          }
+        ],
+        "stats": {
+          "sourceFilesAnalyzed": 28,
+          "behaviorSourcePaths": 1917,
+          "filesRequested": 28,
+          "filesFetched": 28
+        }
+      }
+    },
+    {
+      "repo": {
+        "slug": "appsmithorg/appsmith",
+        "name": "appsmith",
+        "description": "Platform to build admin panels, internal tools, and dashboards. Integrates with 25+ databases and any API.",
+        "stars": 41379,
+        "forks": 4862,
+        "license": "Apache-2.0",
+        "language": "TypeScript",
+        "homepage": "https://www.appsmith.com",
+        "topics": [
+          "admin-dashboard",
+          "admin-panels",
+          "app-builder",
+          "automation",
+          "crud",
+          "custom-internal",
+          "developer-tools",
+          "gui",
+          "gui-application",
+          "hacktoberfest",
+          "internal-tools",
+          "java",
+          "javascript",
+          "low-code",
+          "low-code-framework",
+          "react",
+          "self-hosted",
+          "typescript",
+          "webdevelopment",
+          "workflows"
+        ],
+        "pushedAt": "2026-12-16T12:52:12Z",
+        "htmlUrl": "https://github.com/appsmithorg/appsmith",
+        "why": [
+          "curated:low-code dashboards / internal apps"
+        ],
+        "synthetic": false
+      },
+      "tree": {
+        "fileCount": 14235,
+        "truncated": false
+      },
+      "ui": {
+        "frameworks": [
+          {
+            "name": "React",
+            "evidence": "react"
+          },
+          {
+            "name": "TypeScript",
+            "evidence": "app/client/cypress/tsconfig.json"
+          }
+        ],
+        "uiLibraries": [],
+        "charts": [
+          {
+            "name": "ECharts",
+            "evidence": "dep: echarts"
+          }
+        ],
+        "styling": [
+          {
+            "name": "Tailwind CSS",
+            "evidence": "tailwindcss"
+          },
+          {
+            "name": "styled-components",
+            "evidence": "dep: styled-components"
+          },
+          {
+            "name": "CSS Modules",
+            "evidence": "app/client/packages/design-system/ads-old/src/Tooltip/styles.module.css"
+          }
+        ],
+        "dataFetching": [
+          {
+            "name": "Redux Toolkit",
+            "evidence": "dep: @reduxjs/toolkit"
+          },
+          {
+            "name": "Axios (HTTP client)",
+            "evidence": "dep: axios"
+          }
+        ],
+        "forms": [
+          {
+            "name": "React Hook Form",
+            "evidence": "dep: react-hook-form"
+          },
+          {
+            "name": "Zod (schema validation)",
+            "evidence": "dep: zod"
+          }
+        ],
+        "languages": [
+          {
+            "name": "Python",
+            "evidence": ".github/workflows/scripts/check-workflow-expressions.py"
+          },
+          {
+            "name": "Java",
+            "evidence": "app/server/appsmith-git/src/main/java/com/appsmith/git/configurations/GitServiceConfig.java"
+          }
+        ],
+        "layoutHints": [
+          {
+            "name": "Left sidebar navigation",
+            "evidence": "app/client/packages/design-system/ads/src/Templates/Sidebar/Sidebar.stories.tsx"
+          },
+          {
+            "name": "Top bar / header shell",
+            "evidence": "app/client/packages/design-system/ads/src/Templates/EntityExplorer/ListWithHeader.tsx"
+          },
+          {
+            "name": "Dashboard route / page",
+            "evidence": "app/client/packages/design-system/ads-old/src/DisplayImageUpload/Dashboard.tsx"
+          },
+          {
+            "name": "Settings pages",
+            "evidence": "app/client/src/PluginActionEditor/components/PluginActionSettings/index.tsx"
+          },
+          {
+            "name": "Auth pages (login/signup)",
+            "evidence": "app/client/src/pages/UserAuth/index.tsx"
+          }
+        ],
+        "extensionMix": {
+          "md": 53,
+          "js": 119,
+          "yaml": 42,
+          "mdc": 15,
+          "toml": 1,
+          "editorconfig": 2,
+          "example": 9,
+          "yml": 78,
+          "json": 311,
+          "py": 6,
+          "gitignore": 6,
+          "imgbotconfig": 1,
+          "nojekyll": 1,
+          "babelrc": 1,
+          "dockerignore": 1,
+          "sh": 84,
+          "nvmrc": 1,
+          "prettierignore": 9,
+          "prettierrc": 1,
+          "sentryclirc": 1,
+          "patch": 2,
+          "cjs": 6,
+          "ts": 3404,
+          "sql": 27,
+          "txt": 21,
+          "lock": 2,
+          "png": 257,
+          "template": 2,
+          "hbs": 12,
+          "tsx": 2495,
+          "css": 116,
+          "svg": 2929,
+          "gif": 34,
+          "mjs": 7,
+          "mdx": 57,
+          "woff": 8,
+          "woff2": 77,
+          "eslintignore": 1,
+          "html": 14,
+          "gitkeep": 1,
+          "ico": 2,
+          "jpg": 6,
+          "snap": 2,
+          "xml": 33,
+          "java": 2411,
+          "properties": 31,
+          "inetaddressresolverprovider": 1,
+          "aql": 4,
+          "disabled": 1,
+          "factories": 1,
+          "config": 1,
+          "imports": 1,
+          "mov": 3,
+          "cfg": 2,
+          "dockerfile": 1,
+          "conf": 9,
+          "jsonl": 8,
+          "hurl": 11,
+          "caddyfile": 1,
+          "helmignore": 1,
+          "gotmpl": 1,
+          "tpl": 1,
+          "hcl": 1
+        }
+      },
+      "api": {
+        "styles": [
+          {
+            "name": "REST",
+            "evidence": "app/client/packages/rts/src/controllers/Ast/AstController.ts"
+          },
+          {
+            "name": "GraphQL",
+            "evidence": "dep: graphql"
+          }
+        ],
+        "auth": [],
+        "realtime": [
+          {
+            "name": "WebSocket (Socket.IO)",
+            "evidence": "app/client/cypress/patches/17288-check-socket-open.patch"
+          }
+        ],
+        "contracts": [],
+        "validation": [
+          {
+            "name": "Zod",
+            "evidence": "dep: zod"
+          }
+        ],
+        "endpointHints": [
+          "app/client/packages/rts/src/controllers/Ast/AstController.ts",
+          "app/client/packages/rts/src/controllers/BaseController.ts",
+          "app/client/packages/rts/src/controllers/Dsl/DslController.ts",
+          "app/client/packages/rts/src/controllers/healthCheck/HealthCheckController.ts",
+          "app/client/packages/rts/src/routes/ast_routes.ts"
+        ]
+      },
+      "org": {
+        "score": 91,
+        "breakdown": {
+          "layout": {
+            "score": 16,
+            "max": 20,
+            "evidence": [
+              "app/client/packages/ast/src/actionCreator/index.test.ts",
+              "app/client/packages/ast/.eslintrc.json",
+              "app/client/generators/widget/templates/component/index.js.hbs"
+            ]
+          },
+          "tooling": {
+            "score": 16,
+            "max": 20,
+            "evidence": [
+              "app/client/cypress/scripts/yarn.lock",
+              ".editorconfig",
+              "app/client/cypress/tsconfig.json",
+              ".env.example"
+            ]
+          },
+          "quality": {
+            "score": 25,
+            "max": 25,
+            "evidence": [
+              "735 test files",
+              "app/client/packages/design-system/theming/src/color/tests/DarkModeTheme.test.ts",
+              "dep: @playwright/test",
+              "64 workflows, e.g. .github/workflows/README.md"
+            ]
+          },
+          "docs": {
+            "score": 19,
+            "max": 20,
+            "evidence": [
+              "README.md",
+              "README 54343 chars",
+              "8 README headings",
+              ".github/workflows/docs/integration-tests-command.md",
+              "CONTRIBUTING.md",
+              "CODE_OF_CONDUCT.md",
+              "SECURITY.md"
+            ]
+          },
+          "hygiene": {
+            "score": 15,
+            "max": 15,
+            "evidence": [
+              "LICENSE",
+              ".gitignore",
+              ".github/ISSUE_TEMPLATE/--bug-report.yaml",
+              "homepage: https://www.appsmith.com",
+              "topics: admin-dashboard, admin-panels, app-builder, automation, crud"
+            ]
+          }
+        },
+        "signals": [
+          "Package manager: yarn",
+          "Tests present (10+ files)",
+          "Highly organized (score ≥75)"
+        ],
+        "topLevel": [
+          ".agents",
+          ".cursor",
+          ".github",
+          ".hacktron",
+          "app",
+          "contributions",
+          "deploy",
+          "docs",
+          "scripts",
+          "static"
+        ],
+        "maxDepth": 15,
+        "fileCount": 14235,
+        "packageManager": "yarn",
+        "monorepo": null,
+        "ci": {
+          "workflows": 64,
+          "examples": [
+            ".github/workflows/README.md",
+            ".github/workflows/ad-hoc-docker-image.yml",
+            ".github/workflows/build-chromatic.yml"
+          ]
+        },
+        "tests": {
+          "testFiles": 735,
+          "hasTestDir": true,
+          "runner": "@playwright/test"
+        },
+        "docs": {
+          "readme": "README.md",
+          "readmeChars": 54343,
+          "readmeHeadings": 8
+        }
+      },
+      "behavior": {
+        "behaviors": [
+          {
+            "id": "typeahead-select",
+            "law": "hicks-law",
+            "name": "Searchable typeahead / combobox selects",
+            "evidence": "app/client/packages/design-system/widgets/src/components/ComboBox/index.ts",
+            "kind": "path"
+          },
+          {
+            "id": "overflow-menu",
+            "law": "hicks-law",
+            "name": "Overflow menu for secondary actions",
+            "evidence": "app/client/packages/design-system/ads-old/src/Dropdown/index.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "progressive-disclosure",
+            "law": "choice-overload",
+            "name": "Progressive disclosure (accordion / collapsible / disclosure)",
+            "evidence": "app/client/packages/design-system/ads/src/Collapsible/Collapsible.constants.ts",
+            "kind": "path"
+          },
+          {
+            "id": "visible-filter-controls",
+            "law": "choice-overload",
+            "name": "Visible filter / search controls to narrow options",
+            "evidence": "app/client/src/pages/Templates/TemplatesLayoutWithFilters.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "keyboard-shortcuts",
+            "law": "jakobs-law",
+            "name": "Keyboard shortcuts for core actions",
+            "evidence": "app/client/src/components/editorComponents/CodeEditor/utils/keyboardShortcutConstants.ts",
+            "kind": "path"
+          },
+          {
+            "id": "skeleton-loading",
+            "law": "doherty-threshold",
+            "name": "Skeleton loading placeholders",
+            "evidence": "app/client/src/components/utils/Skeleton.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "loading-indicator",
+            "law": "doherty-threshold",
+            "name": "Spinner / loading / busy indicators for async work",
+            "evidence": "app/client/packages/design-system/ads/src/Spinner/Spinner.constants.ts",
+            "kind": "path"
+          },
+          {
+            "id": "motion-transitions",
+            "law": "doherty-threshold",
+            "name": "Motion / easing transitions with reduced-motion awareness",
+            "evidence": "dep: react-spring",
+            "kind": "dependency"
+          },
+          {
+            "id": "tabbed-content",
+            "law": "millers-law",
+            "name": "Tabs / segmented views to chunk related content",
+            "evidence": "dep: react-tabs",
+            "kind": "dependency"
+          },
+          {
+            "id": "pagination-virtualization",
+            "law": "chunking",
+            "name": "Pagination or virtualized lists for long data sets",
+            "evidence": "dep: react-window",
+            "kind": "dependency"
+          },
+          {
+            "id": "form-sections",
+            "law": "chunking",
+            "name": "Forms chunked into fieldsets / labelled sections",
+            "evidence": "app/client/packages/design-system/ads-old/src/FormGroup/index.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "pinned-action-bar",
+            "law": "fittss-law",
+            "name": "Pinned / footer action bar for primary actions",
+            "evidence": "app/client/packages/design-system/widgets/src/components/Modal/src/ModalFooter.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "toast-feedback",
+            "law": "peak-end-rule",
+            "name": "Toast / snackbar confirmation for action outcomes",
+            "evidence": "app/client/packages/design-system/ads/src/Toast/Toast.constants.ts",
+            "kind": "path"
+          },
+          {
+            "id": "empty-state",
+            "law": "peak-end-rule",
+            "name": "Guided empty states with a next action",
+            "evidence": "app/client/packages/design-system/ads/src/Templates/EntityExplorer/EmptyState/EmptyState.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "inline-validation",
+            "law": "peak-end-rule",
+            "name": "Inline field-level validation and error messages",
+            "evidence": "app/client/packages/design-system/ads-old/src/FieldError/index.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "onboarding-checklist",
+            "law": "zeigarnik-effect",
+            "name": "Onboarding checklist / product tour for unfinished setup",
+            "evidence": "app/client/src/actions/onboardingActions.ts",
+            "kind": "path"
+          },
+          {
+            "id": "multi-step-wizard",
+            "law": "goal-gradient-effect",
+            "name": "Multi-step wizard with visible step progress",
+            "evidence": "app/client/src/components/propertyControls/ZoneStepperControl.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "status-badges",
+            "law": "von-restorff-effect",
+            "name": "Semantic status badges / pills",
+            "evidence": "app/client/packages/design-system/ads/src/Badge/Badge.styles.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "input-normalization",
+            "law": "postels-law",
+            "name": "Lenient input normalization (trim / case-insensitive / parsing)",
+            "evidence": "app/client/src/components/formControls/DropDownControl/NoSearchCommandFound.tsx -> .toLowerCase()",
+            "kind": "source"
+          },
+          {
+            "id": "smart-input-widgets",
+            "law": "teslers-law",
+            "name": "Smart input widgets (date pickers, sliders, switches, comboboxes)",
+            "evidence": "app/client/packages/design-system/ads-old/src/RectangularSwitcher/index.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "destructive-confirm",
+            "law": "mental-model",
+            "name": "Confirmation dialog for destructive actions",
+            "evidence": "app/client/src/components/formControls/SwitchWithConfirmationControl.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "quick-actions",
+            "law": "pareto-principle",
+            "name": "Quick actions for the most-used operations",
+            "evidence": "app/client/src/git/components/QuickActions/BranchButton.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "debounced-autosave",
+            "law": "parkinsons-law",
+            "name": "Debounced inputs or autosave to absorb effort",
+            "evidence": "app/client/src/widgets/TableWidgetV2/component/header/actions/filter/CascadeFields.tsx -> debounce",
+            "kind": "source"
+          },
+          {
+            "id": "tooltips-help",
+            "law": "working-memory",
+            "name": "Tooltips / help text for unfamiliar controls",
+            "evidence": "app/client/packages/design-system/ads-old/src/Tooltip/index.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "focus-management",
+            "law": "selective-attention",
+            "name": "Explicit focus management and visible focus states",
+            "evidence": "dep: focus-trap-react",
+            "kind": "dependency"
+          },
+          {
+            "id": "design-tokens",
+            "law": "aesthetic-usability-effect",
+            "name": "Design token / theme system",
+            "evidence": "app/client/packages/design-system/ads-old/jest.config.js",
+            "kind": "path"
+          },
+          {
+            "id": "icon-system",
+            "law": "law-of-pragnanz",
+            "name": "Consistent icon-system dependency",
+            "evidence": "dep: @blueprintjs/icons",
+            "kind": "dependency"
+          },
+          {
+            "id": "card-containers",
+            "law": "law-of-common-region",
+            "name": "Bounded card / panel containers group related content",
+            "evidence": "app/client/generators/widget/index.js",
+            "kind": "path"
+          }
+        ],
+        "stats": {
+          "sourceFilesAnalyzed": 28,
+          "behaviorSourcePaths": 5197,
+          "filesRequested": 28,
+          "filesFetched": 28
+        }
+      }
+    },
+    {
+      "repo": {
+        "slug": "Budibase/budibase",
+        "name": "budibase",
+        "description": "AI agents, automations and apps that run your operations. Model agnostic.",
+        "stars": 28475,
+        "forks": 2241,
+        "license": "NOASSERTION",
+        "language": "TypeScript",
+        "homepage": "https://budibase.com",
+        "topics": [
+          "ai-agents",
+          "ai-agents-automation",
+          "ai-app-builder-free",
+          "ai-applications",
+          "case-management",
+          "crud-app",
+          "data-apps",
+          "enterprise-solutions",
+          "internal-tools",
+          "it-workflows",
+          "low-code",
+          "no-code-platform",
+          "open-source",
+          "process-automation",
+          "requests",
+          "service-management",
+          "sql-gui",
+          "workflow-apps",
+          "workflow-automation",
+          "workflow-engine"
+        ],
+        "pushedAt": "2026-12-16T15:09:01Z",
+        "htmlUrl": "https://github.com/Budibase/budibase",
+        "why": [
+          "curated:low-code dashboards / internal apps"
+        ],
+        "synthetic": false
+      },
+      "tree": {
+        "fileCount": 4815,
+        "truncated": false
+      },
+      "ui": {
+        "frameworks": [
+          {
+            "name": "Nuxt",
+            "evidence": "packages/builder/nuxt.config.js"
+          },
+          {
+            "name": "Svelte",
+            "evidence": "svelte"
+          },
+          {
+            "name": "TypeScript",
+            "evidence": "packages/backend-core/tsconfig.build.json"
+          }
+        ],
+        "uiLibraries": [],
+        "charts": [
+          {
+            "name": "ApexCharts",
+            "evidence": "dep: apexcharts"
+          }
+        ],
+        "styling": [],
+        "dataFetching": [],
+        "forms": [
+          {
+            "name": "Zod (schema validation)",
+            "evidence": "dep: zod"
+          }
+        ],
+        "languages": [],
+        "layoutHints": [
+          {
+            "name": "Left sidebar navigation",
+            "evidence": "packages/builder/src/components/settings/ModalSideBar.svelte"
+          },
+          {
+            "name": "Top bar / header shell",
+            "evidence": "packages/builder/src/components/automation/SetupPanel/BlockHeader.svelte"
+          },
+          {
+            "name": "Auth pages (login/signup)",
+            "evidence": "packages/backend-core/src/auth/index.ts"
+          }
+        ],
+        "extensionMix": {
+          "md": 46,
+          "yaml": 84,
+          "toml": 1,
+          "dockerignore": 4,
+          "gitattributes": 1,
+          "yml": 29,
+          "json": 75,
+          "gitignore": 16,
+          "nvmrc": 1,
+          "nxignore": 1,
+          "prettierignore": 1,
+          "helmignore": 1,
+          "lock": 3,
+          "gotmpl": 2,
+          "txt": 13,
+          "tpl": 2,
+          "js": 173,
+          "mjs": 9,
+          "ts": 2803,
+          "env": 2,
+          "dev": 1,
+          "ini": 3,
+          "properties": 2,
+          "args": 1,
+          "sh": 63,
+          "node": 2,
+          "conf": 8,
+          "pem": 1,
+          "html": 2,
+          "npmignore": 6,
+          "svelte": 1186,
+          "svx": 2,
+          "svench": 2,
+          "css": 7,
+          "png": 24,
+          "svg": 125,
+          "webp": 1,
+          "woff2": 9,
+          "avif": 8,
+          "ico": 1,
+          "disabled": 4,
+          "yarnrc": 2,
+          "plist": 1,
+          "icns": 1,
+          "sql": 8,
+          "hbs": 8,
+          "gz": 6,
+          "tgz": 1,
+          "gitkeep": 1,
+          "cjs": 1,
+          "keep": 1,
+          "py": 1
+        }
+      },
+      "api": {
+        "styles": [
+          {
+            "name": "REST",
+            "evidence": "packages/client/src/api/api.ts"
+          }
+        ],
+        "auth": [
+          {
+            "name": "Auth/session layer (path evidence)",
+            "evidence": "packages/backend-core/src/auth/auth.ts"
+          }
+        ],
+        "realtime": [
+          {
+            "name": "WebSocket (Socket.IO)",
+            "evidence": "socket.io-client"
+          }
+        ],
+        "contracts": [
+          {
+            "name": "OpenAPI / Swagger",
+            "evidence": "packages/server/specs/openapi.json"
+          }
+        ],
+        "validation": [
+          {
+            "name": "Zod",
+            "evidence": "dep: zod"
+          },
+          {
+            "name": "Yup",
+            "evidence": "dep: yup"
+          }
+        ],
+        "endpointHints": [
+          "packages/client/src/api/api.ts",
+          "packages/client/src/api/index.ts",
+          "packages/client/src/api/patches.ts",
+          "packages/frontend-core/src/api/agentLogs.ts",
+          "packages/frontend-core/src/api/agentRequests.ts"
+        ]
+      },
+      "org": {
+        "score": 95,
+        "breakdown": {
+          "layout": {
+            "score": 18,
+            "max": 20,
+            "evidence": [
+              "examples/microfrontend/src/App.jsx",
+              "packages/backend-core/.gitignore",
+              "packages/builder/src/components/ContextMenu.svelte",
+              "package.json"
+            ]
+          },
+          "tooling": {
+            "score": 18,
+            "max": 20,
+            "evidence": [
+              "scripts/yarn.lock",
+              "nx.json",
+              ".prettierignore",
+              "packages/backend-core/tsconfig.build.json"
+            ]
+          },
+          "quality": {
+            "score": 25,
+            "max": 25,
+            "evidence": [
+              "717 test files",
+              "charts/budibase/templates/tests/test-connection.yaml",
+              "dep: jest",
+              "19 workflows, e.g. .github/workflows/README.md"
+            ]
+          },
+          "docs": {
+            "score": 19,
+            "max": 20,
+            "evidence": [
+              "README.md",
+              "README 8395 chars",
+              "19 README headings",
+              "docs/CODE_OF_CONDUCT.md",
+              ".github/CONTRIBUTING.md",
+              ".github/CODE_OF_CONDUCT.md",
+              "SECURITY.md"
+            ]
+          },
+          "hygiene": {
+            "score": 15,
+            "max": 15,
+            "evidence": [
+              "LICENSE",
+              ".gitignore",
+              ".github/ISSUE_TEMPLATE/bug_report.md",
+              "homepage: https://budibase.com",
+              "topics: ai-agents, ai-agents-automation, ai-app-builder-free, ai-applications, case-management"
+            ]
+          }
+        },
+        "signals": [
+          "Monorepo (Nx)",
+          "Package manager: yarn",
+          "Tests present (10+ files)",
+          "Highly organized (score ≥75)"
+        ],
+        "topLevel": [
+          ".agents",
+          ".codex",
+          ".github",
+          ".husky",
+          ".oss-scanner",
+          ".vscode",
+          "charts",
+          "docs",
+          "eslint-local-rules",
+          "examples",
+          "hosting",
+          "i18n",
+          "packages",
+          "scripts"
+        ],
+        "maxDepth": 14,
+        "fileCount": 4815,
+        "packageManager": "yarn",
+        "monorepo": {
+          "name": "Nx",
+          "evidence": "nx.json"
+        },
+        "ci": {
+          "workflows": 19,
+          "examples": [
+            ".github/workflows/README.md",
+            ".github/workflows/autoupdate-automerge.yml",
+            ".github/workflows/budibase_ci.yml"
+          ]
+        },
+        "tests": {
+          "testFiles": 717,
+          "hasTestDir": true,
+          "runner": "jest"
+        },
+        "docs": {
+          "readme": "README.md",
+          "readmeChars": 8395,
+          "readmeHeadings": 19
+        }
+      },
+      "behavior": {
+        "behaviors": [
+          {
+            "id": "command-palette",
+            "law": "hicks-law",
+            "name": "Command palette / quick switcher",
+            "evidence": "packages/builder/src/components/commandPalette/CommandPalette.svelte",
+            "kind": "path"
+          },
+          {
+            "id": "typeahead-select",
+            "law": "hicks-law",
+            "name": "Searchable typeahead / combobox selects",
+            "evidence": "packages/bbui/src/Form/Combobox.svelte",
+            "kind": "path"
+          },
+          {
+            "id": "overflow-menu",
+            "law": "hicks-law",
+            "name": "Overflow menu for secondary actions",
+            "evidence": "packages/bbui/src/Actions/positionDropdown.ts",
+            "kind": "path"
+          },
+          {
+            "id": "progressive-disclosure",
+            "law": "choice-overload",
+            "name": "Progressive disclosure (accordion / collapsible / disclosure)",
+            "evidence": "packages/bbui/src/Accordion/Accordion.svelte",
+            "kind": "path"
+          },
+          {
+            "id": "visible-filter-controls",
+            "law": "choice-overload",
+            "name": "Visible filter / search controls to narrow options",
+            "evidence": "packages/builder/src/components/design/settings/controls/FilterConfiguration/EditFilterPopover.svelte",
+            "kind": "path"
+          },
+          {
+            "id": "keyboard-shortcuts",
+            "law": "jakobs-law",
+            "name": "Keyboard shortcuts for core actions",
+            "evidence": "packages/frontend-core/src/components/grid/layout/KeyboardShortcut.svelte",
+            "kind": "path"
+          },
+          {
+            "id": "skeleton-loading",
+            "law": "doherty-threshold",
+            "name": "Skeleton loading placeholders",
+            "evidence": "packages/frontend-core/src/components/ClientAppSkeleton.svelte",
+            "kind": "path"
+          },
+          {
+            "id": "loading-indicator",
+            "law": "doherty-threshold",
+            "name": "Spinner / loading / busy indicators for async work",
+            "evidence": "packages/builder/src/components/common/Spinner.svelte",
+            "kind": "path"
+          },
+          {
+            "id": "tabbed-content",
+            "law": "millers-law",
+            "name": "Tabs / segmented views to chunk related content",
+            "evidence": "packages/bbui/src/Tabs/Tab.svelte",
+            "kind": "path"
+          },
+          {
+            "id": "pagination-virtualization",
+            "law": "chunking",
+            "name": "Pagination or virtualized lists for long data sets",
+            "evidence": "packages/bbui/src/Pagination/Pagination.svelte",
+            "kind": "path"
+          },
+          {
+            "id": "form-sections",
+            "law": "chunking",
+            "name": "Forms chunked into fieldsets / labelled sections",
+            "evidence": "packages/builder/src/components/design/settings/controls/FieldConfiguration/FieldSetting.svelte",
+            "kind": "path"
+          },
+          {
+            "id": "empty-state",
+            "law": "peak-end-rule",
+            "name": "Guided empty states with a next action",
+            "evidence": "packages/builder/src/components/backend/RoleEditor/EmptyStateNode.svelte",
+            "kind": "path"
+          },
+          {
+            "id": "inline-validation",
+            "law": "peak-end-rule",
+            "name": "Inline field-level validation and error messages",
+            "evidence": "packages/builder/src/components/design/settings/controls/FormFieldSelect.svelte",
+            "kind": "path"
+          },
+          {
+            "id": "onboarding-checklist",
+            "law": "zeigarnik-effect",
+            "name": "Onboarding checklist / product tour for unfinished setup",
+            "evidence": "packages/builder/src/pages/builder/get-started/_components/ExampleApp.svelte",
+            "kind": "path"
+          },
+          {
+            "id": "multi-step-wizard",
+            "law": "goal-gradient-effect",
+            "name": "Multi-step wizard with visible step progress",
+            "evidence": "packages/bbui/src/Form/Core/Stepper.svelte",
+            "kind": "path"
+          },
+          {
+            "id": "status-badges",
+            "law": "von-restorff-effect",
+            "name": "Semantic status badges / pills",
+            "evidence": "packages/bbui/src/Badge/Badge.svelte",
+            "kind": "path"
+          },
+          {
+            "id": "smart-input-widgets",
+            "law": "teslers-law",
+            "name": "Smart input widgets (date pickers, sliders, switches, comboboxes)",
+            "evidence": "packages/bbui/src/ColorPicker/ColorPicker.svelte",
+            "kind": "path"
+          },
+          {
+            "id": "destructive-confirm",
+            "law": "mental-model",
+            "name": "Confirmation dialog for destructive actions",
+            "evidence": "packages/builder/src/components/backend/modals/DeleteDataConfirmationModal.svelte",
+            "kind": "path"
+          },
+          {
+            "id": "tooltips-help",
+            "law": "working-memory",
+            "name": "Tooltips / help text for unfamiliar controls",
+            "evidence": "packages/bbui/src/Tooltip/AbsTooltip.svelte",
+            "kind": "path"
+          },
+          {
+            "id": "design-tokens",
+            "law": "aesthetic-usability-effect",
+            "name": "Design token / theme system",
+            "evidence": "packages/builder/src/pages/builder/workspace/[workspaceId]/data/datasource/[datasourceId]/_components/panels/Variables/ViewDynamicVariables.svelte",
+            "kind": "path"
+          },
+          {
+            "id": "card-containers",
+            "law": "law-of-common-region",
+            "name": "Bounded card / panel containers group related content",
+            "evidence": "packages/client/src/components/app/deprecated/Card.svelte",
+            "kind": "path"
+          }
+        ],
+        "stats": {
+          "sourceFilesAnalyzed": 28,
+          "behaviorSourcePaths": 3143,
+          "filesRequested": 28,
+          "filesFetched": 28
+        }
+      }
+    },
+    {
+      "repo": {
+        "slug": "ToolJet/ToolJet",
+        "name": "ToolJet",
+        "description": "Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents. Build visually, from a prompt, or from Claude Code, Codex and Cursor over MCP 🚀",
+        "stars": 41390,
+        "forks": 5534,
+        "license": "AGPL-3.0",
+        "language": "HTML",
+        "homepage": "https://tooljet.com",
+        "topics": [
+          "ai-app-builder",
+          "docker",
+          "internal-applications",
+          "internal-project",
+          "internal-tool",
+          "internal-tools",
+          "javascript",
+          "kubernetes",
+          "low-code",
+          "low-code-development-platform",
+          "low-code-framework",
+          "no-code",
+          "nodejs",
+          "reactjs",
+          "self-hosted",
+          "typescript",
+          "web-development-tools",
+          "workflow-automation"
+        ],
+        "pushedAt": "2026-12-16T15:08:30Z",
+        "htmlUrl": "https://github.com/ToolJet/ToolJet",
+        "why": [
+          "curated:low-code dashboards / internal apps"
+        ],
+        "synthetic": false
+      },
+      "tree": {
+        "fileCount": 14443,
+        "truncated": false
+      },
+      "ui": {
+        "frameworks": [
+          {
+            "name": "React",
+            "evidence": "react"
+          },
+          {
+            "name": "TypeScript",
+            "evidence": "cli/test/tsconfig.json"
+          }
+        ],
+        "uiLibraries": [
+          {
+            "name": "shadcn/ui",
+            "evidence": "frontend/src/components/ui/Avatar/avatar.jsx"
+          },
+          {
+            "name": "Radix UI",
+            "evidence": "@radix-ui/colors"
+          },
+          {
+            "name": "Material UI",
+            "evidence": "@mui/material"
+          },
+          {
+            "name": "Bootstrap",
+            "evidence": "bootstrap"
+          }
+        ],
+        "charts": [
+          {
+            "name": "Recharts",
+            "evidence": "dep: recharts"
+          },
+          {
+            "name": "Plotly",
+            "evidence": "dep: react-plotly.js"
+          }
+        ],
+        "styling": [
+          {
+            "name": "Tailwind CSS",
+            "evidence": "@tailwindcss/container-queries"
+          },
+          {
+            "name": "Emotion",
+            "evidence": "@emotion/cache"
+          },
+          {
+            "name": "Sass/SCSS",
+            "evidence": "frontend/.storybook/preview.scss"
+          },
+          {
+            "name": "CSS Modules",
+            "evidence": "frontend/src/_ui/SortableTree/TreeItem.module.css"
+          }
+        ],
+        "dataFetching": [
+          {
+            "name": "Zustand",
+            "evidence": "dep: zustand"
+          },
+          {
+            "name": "Axios (HTTP client)",
+            "evidence": "dep: axios"
+          }
+        ],
+        "forms": [],
+        "languages": [],
+        "layoutHints": [
+          {
+            "name": "Left sidebar navigation",
+            "evidence": "frontend/src/AppBuilder/AppCanvas/Hooks/userRightSidebarMargin.jsx"
+          },
+          {
+            "name": "Top bar / header shell",
+            "evidence": "frontend/src/AppBuilder/AppCanvas/PageCanvasHeader.jsx"
+          },
+          {
+            "name": "Dashboard route / page",
+            "evidence": "frontend/src/modules/dashboard/index.js"
+          },
+          {
+            "name": "Settings pages",
+            "evidence": "frontend/src/AppBuilder/LeftSidebar/GlobalSettings/index.jsx"
+          },
+          {
+            "name": "Auth pages (login/signup)",
+            "evidence": "frontend/src/Oauth/index.js"
+          }
+        ],
+        "extensionMix": {
+          "md": 233,
+          "json": 706,
+          "mjs": 23,
+          "cjs": 8,
+          "sh": 36,
+          "swift": 1,
+          "yaml": 50,
+          "dockerignore": 2,
+          "editorconfig": 1,
+          "example": 6,
+          "gitattributes": 1,
+          "gitconfig": 1,
+          "yml": 48,
+          "js": 1249,
+          "gitignore": 97,
+          "gitmodules": 1,
+          "nvmrc": 1,
+          "prettierignore": 1,
+          "prettierrc": 1,
+          "slugignore": 1,
+          "version": 3,
+          "html": 79,
+          "cmd": 2,
+          "t": 47,
+          "tsx": 192,
+          "css": 40,
+          "ts": 3073,
+          "dockerfile": 17,
+          "nginx": 2,
+          "jsonl": 1,
+          "svg": 397,
+          "conf": 2,
+          "env": 1,
+          "service": 3,
+          "hcl": 2,
+          "lock": 1,
+          "dev": 3,
+          "res": 4,
+          "cfg": 1,
+          "jsx": 1872,
+          "scss": 247,
+          "csv": 170,
+          "woff2": 42,
+          "png": 43,
+          "jpg": 1,
+          "jpeg": 1,
+          "whl": 153,
+          "zip": 19,
+          "tar": 42,
+          "ttf": 38,
+          "a": 1,
+          "wasm": 1,
+          "map": 1,
+          "tsbuildinfo": 1,
+          "wav": 1,
+          "template": 1,
+          "toml": 2,
+          "patch": 1,
+          "ejs": 1,
+          "mdx": 1,
+          "gitkeep": 5,
+          "eslintignore": 2,
+          "eslintrc": 1,
+          "npmrc": 1,
+          "py": 1,
+          "hbs": 23,
+          "har": 22,
+          "xml": 1,
+          "exe": 1
+        }
+      },
+      "api": {
+        "styles": [
+          {
+            "name": "REST",
+            "evidence": "frontend/src/AppBuilder/RightSideBar/Inspector/Components/Form/handlers/columnMappingHandlers.js"
+          },
+          {
+            "name": "GraphQL",
+            "evidence": "frontend/src/AppBuilder/QueryManager/QueryEditors/Graphql/GraphqlKeyValueTabs.css"
+          }
+        ],
+        "auth": [
+          {
+            "name": "Auth/session layer (path evidence)",
+            "evidence": "cli/src/commands/auth/login.ts"
+          }
+        ],
+        "realtime": [
+          {
+            "name": "WebSocket (Socket.IO)",
+            "evidence": "frontend/src/_helpers/websocketConnection.js"
+          }
+        ],
+        "contracts": [],
+        "validation": [],
+        "endpointHints": [
+          "frontend/src/AppBuilder/RightSideBar/Inspector/Components/Form/handlers/columnMappingHandlers.js",
+          "frontend/src/AppBuilder/RightSideBar/Inspector/Components/Form/handlers/index.js",
+          "frontend/src/AppBuilder/RightSideBar/Inspector/Components/Form/handlers/jsonDataHandlers.js",
+          "frontend/src/AppBuilder/RightSideBar/Inspector/Components/Form/handlers/parameterHandlers.js",
+          "frontend/src/test/msw/handlers/index.js"
+        ]
+      },
+      "org": {
+        "score": 93,
+        "breakdown": {
+          "layout": {
+            "score": 18,
+            "max": 20,
+            "evidence": [
+              "cli/src/_templates/library/code-app/app.ejs.t",
+              "cypress-tests/cypress/e2e/happyPath/platform/commonTestcases/apps/appCreate.cy.js",
+              "cypress-tests/cypress/constants/selectors/appBuilder/components/common.js",
+              "package.json"
+            ]
+          },
+          "tooling": {
+            "score": 16,
+            "max": 20,
+            "evidence": [
+              "cli/package-lock.json",
+              ".editorconfig",
+              "cli/test/tsconfig.json",
+              ".env.example"
+            ]
+          },
+          "quality": {
+            "score": 25,
+            "max": 25,
+            "evidence": [
+              "1244 test files",
+              "cli/test/commands/library/build.test.ts",
+              "dep: @storybook/testing-library",
+              "38 workflows, e.g. .github/workflows/ai-tests.yml"
+            ]
+          },
+          "docs": {
+            "score": 19,
+            "max": 20,
+            "evidence": [
+              "README.md",
+              "README 9810 chars",
+              "16 README headings",
+              "docs/.gitignore",
+              "CONTRIBUTING.md",
+              "CODE_OF_CONDUCT.md",
+              "SECURITY-INCIDENT-RESPONSE.md"
+            ]
+          },
+          "hygiene": {
+            "score": 15,
+            "max": 15,
+            "evidence": [
+              ".github/workflows/license-compliance.yml",
+              ".gitignore",
+              ".github/ISSUE_TEMPLATE/01_bug_report.yml",
+              "homepage: https://tooljet.com",
+              "topics: ai-app-builder, docker, internal-applications, internal-project, internal-tool"
+            ]
+          }
+        },
+        "signals": [
+          "Package manager: npm",
+          "Tests present (10+ files)",
+          "Highly organized (score ≥75)"
+        ],
+        "topLevel": [
+          ".agents",
+          ".claude",
+          ".do",
+          ".githooks",
+          ".github",
+          ".husky",
+          ".vscode",
+          "cli",
+          "cypress-tests",
+          "deploy",
+          "docker",
+          "docs",
+          "frontend",
+          "marketplace",
+          "packages",
+          "packs",
+          "plans",
+          "plugins",
+          "queryPanel",
+          "release-scripts",
+          "scripts",
+          "server",
+          "tools"
+        ],
+        "maxDepth": 15,
+        "fileCount": 14443,
+        "packageManager": "npm",
+        "monorepo": null,
+        "ci": {
+          "workflows": 38,
+          "examples": [
+            ".github/workflows/ai-tests.yml",
+            ".github/workflows/ci.yml",
+            ".github/workflows/cloud-frontend-cf-pages-prod.yml"
+          ]
+        },
+        "tests": {
+          "testFiles": 1244,
+          "hasTestDir": true,
+          "runner": "@storybook/testing-library"
+        },
+        "docs": {
+          "readme": "README.md",
+          "readmeChars": 9810,
+          "readmeHeadings": 16
+        }
+      },
+      "behavior": {
+        "behaviors": [
+          {
+            "id": "command-palette",
+            "law": "hicks-law",
+            "name": "Command palette / quick switcher",
+            "evidence": "dep: cmdk",
+            "kind": "dependency"
+          },
+          {
+            "id": "typeahead-select",
+            "law": "hicks-law",
+            "name": "Searchable typeahead / combobox selects",
+            "evidence": "dep: react-select",
+            "kind": "dependency"
+          },
+          {
+            "id": "overflow-menu",
+            "law": "hicks-law",
+            "name": "Overflow menu for secondary actions",
+            "evidence": "frontend/assets/images/icons/widgets/dropdown.jsx",
+            "kind": "path"
+          },
+          {
+            "id": "progressive-disclosure",
+            "law": "choice-overload",
+            "name": "Progressive disclosure (accordion / collapsible / disclosure)",
+            "evidence": "dep: @radix-ui/react-collapsible",
+            "kind": "dependency"
+          },
+          {
+            "id": "visible-filter-controls",
+            "law": "choice-overload",
+            "name": "Visible filter / search controls to narrow options",
+            "evidence": "frontend/src/AppBuilder/Widgets/NewTable/_components/Header/_components/Filter/Filter.jsx",
+            "kind": "path"
+          },
+          {
+            "id": "keyboard-shortcuts",
+            "law": "jakobs-law",
+            "name": "Keyboard shortcuts for core actions",
+            "evidence": "dep: react-hotkeys-hook",
+            "kind": "dependency"
+          },
+          {
+            "id": "skeleton-loading",
+            "law": "doherty-threshold",
+            "name": "Skeleton loading placeholders",
+            "evidence": "dep: react-loading-skeleton",
+            "kind": "dependency"
+          },
+          {
+            "id": "loading-indicator",
+            "law": "doherty-threshold",
+            "name": "Spinner / loading / busy indicators for async work",
+            "evidence": "frontend/assets/images/icons/widgets/spinner.jsx",
+            "kind": "path"
+          },
+          {
+            "id": "tabbed-content",
+            "law": "millers-law",
+            "name": "Tabs / segmented views to chunk related content",
+            "evidence": "frontend/assets/images/icons/widgets/tabs.jsx",
+            "kind": "path"
+          },
+          {
+            "id": "pagination-virtualization",
+            "law": "chunking",
+            "name": "Pagination or virtualized lists for long data sets",
+            "evidence": "dep: @tanstack/react-table",
+            "kind": "dependency"
+          },
+          {
+            "id": "pinned-action-bar",
+            "law": "fittss-law",
+            "name": "Pinned / footer action bar for primary actions",
+            "evidence": "frontend/src/_ui/Drawer/DrawerFooter/index.jsx",
+            "kind": "path"
+          },
+          {
+            "id": "toast-feedback",
+            "law": "peak-end-rule",
+            "name": "Toast / snackbar confirmation for action outcomes",
+            "evidence": "dep: sonner",
+            "kind": "dependency"
+          },
+          {
+            "id": "empty-state",
+            "law": "peak-end-rule",
+            "name": "Guided empty states with a next action",
+            "evidence": "frontend/src/AppBuilder/LeftSidebar/Dependencies/EmptyState.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "inline-validation",
+            "law": "peak-end-rule",
+            "name": "Inline field-level validation and error messages",
+            "evidence": "frontend/src/AppBuilder/RightSideBar/Inspector/Components/Form/_components/FormField.jsx",
+            "kind": "path"
+          },
+          {
+            "id": "onboarding-checklist",
+            "law": "zeigarnik-effect",
+            "name": "Onboarding checklist / product tour for unfinished setup",
+            "evidence": "dep: driver.js",
+            "kind": "dependency"
+          },
+          {
+            "id": "progress-to-goal",
+            "law": "zeigarnik-effect",
+            "name": "Progress bars / rings toward completion",
+            "evidence": "packs/shadcn/src/components/Progress.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "multi-step-wizard",
+            "law": "goal-gradient-effect",
+            "name": "Multi-step wizard with visible step progress",
+            "evidence": "packs/shadcn/src/components/Stepper.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "primary-cta-variant",
+            "law": "von-restorff-effect",
+            "name": "Distinct primary CTA variant in the component system",
+            "evidence": "frontend/src/modules/common/components/BasePromoteReleaseButton/components/PromoteVersionButton/components/PromoteConfirmationModal/PromoteConfirmationModal.jsx -> variant=\"primary\"",
+            "kind": "source"
+          },
+          {
+            "id": "status-badges",
+            "law": "von-restorff-effect",
+            "name": "Semantic status badges / pills",
+            "evidence": "frontend/src/AppBuilder/QueryLibrary/QueryLibraryBadge.jsx",
+            "kind": "path"
+          },
+          {
+            "id": "smart-input-widgets",
+            "law": "teslers-law",
+            "name": "Smart input widgets (date pickers, sliders, switches, comboboxes)",
+            "evidence": "dep: react-datepicker",
+            "kind": "dependency"
+          },
+          {
+            "id": "destructive-confirm",
+            "law": "mental-model",
+            "name": "Confirmation dialog for destructive actions",
+            "evidence": "frontend/src/AppBuilder/AppCanvas/DeleteWidgetConfirmation.jsx",
+            "kind": "path"
+          },
+          {
+            "id": "debounced-autosave",
+            "law": "parkinsons-law",
+            "name": "Debounced inputs or autosave to absorb effort",
+            "evidence": "frontend/src/AppBuilder/RightSideBar/PageSettingsTab/PageMenu/Tree/SortableTree.js -> debounce",
+            "kind": "source"
+          },
+          {
+            "id": "tooltips-help",
+            "law": "working-memory",
+            "name": "Tooltips / help text for unfamiliar controls",
+            "evidence": "dep: @radix-ui/react-tooltip",
+            "kind": "dependency"
+          },
+          {
+            "id": "persisted-preferences",
+            "law": "working-memory",
+            "name": "Persisted UI preferences (local/session storage)",
+            "evidence": "frontend/src/modules/common/components/UsersTable/components/UsersActionMenu.jsx -> localStorage",
+            "kind": "source"
+          },
+          {
+            "id": "focus-management",
+            "law": "selective-attention",
+            "name": "Explicit focus management and visible focus states",
+            "evidence": "dep: focus-trap-react",
+            "kind": "dependency"
+          },
+          {
+            "id": "design-tokens",
+            "law": "aesthetic-usability-effect",
+            "name": "Design token / theme system",
+            "evidence": "frontend/src/AppBuilder/LeftSidebar/Variables/VariableConfigurationPanel.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "icon-system",
+            "law": "law-of-pragnanz",
+            "name": "Consistent icon-system dependency",
+            "evidence": "dep: lucide-react",
+            "kind": "dependency"
+          },
+          {
+            "id": "card-containers",
+            "law": "law-of-common-region",
+            "name": "Bounded card / panel containers group related content",
+            "evidence": "frontend/assets/images/icons/widgets/accordion.jsx",
+            "kind": "path"
+          }
+        ],
+        "stats": {
+          "sourceFilesAnalyzed": 28,
+          "behaviorSourcePaths": 5918,
           "filesRequested": 28,
           "filesFetched": 28
         }

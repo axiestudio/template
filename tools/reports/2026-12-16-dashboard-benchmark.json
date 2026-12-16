@@ -1,141 +1,160 @@
 {
-  "generatedAt": "2026-12-16T13:23:32.397Z",
+  "generatedAt": "2026-12-16T15:12:21.314Z",
   "law": "Jakob's Law — users prefer your product to work like the others they already know (jakob nielsen, via lawsofux.com/jakobs-law)",
   "method": [
-    "Source: curated; limit: 3; candidates: grafana/grafana, metabase/metabase, apache/superset.",
+    "Source: curated; limit: 10; candidates: grafana/grafana, metabase/metabase, apache/superset, getredash/redash, elastic/kibana, marmelab/react-admin, refinedev/refine, appsmithorg/appsmith, budibase/budibase, ToolJet/ToolJet.",
     "Live GitHub API: repo metadata, recursive tree, root (+ nested) manifests, README. Detectors are heuristic and evidence-citing."
   ],
   "errors": [],
-  "sampleSize": 3,
+  "sampleSize": 10,
   "defaults": [
-    {
-      "category": "UI framework",
-      "name": "React",
-      "pct": 100,
-      "count": 3
-    },
     {
       "category": "UI framework",
       "name": "TypeScript",
       "pct": 100,
-      "count": 3
-    },
-    {
-      "category": "Chart library",
-      "name": "Visx",
-      "pct": 100,
-      "count": 3
-    },
-    {
-      "category": "Data fetching / state",
-      "name": "Redux Toolkit",
-      "pct": 100,
-      "count": 3
+      "count": 10
     },
     {
       "category": "Layout pattern",
       "name": "Auth pages (login/signup)",
       "pct": 100,
-      "count": 3
+      "count": 10
     },
     {
       "category": "Layout pattern",
       "name": "Left sidebar navigation",
       "pct": 100,
-      "count": 3
-    },
-    {
-      "category": "Layout pattern",
-      "name": "Settings pages",
-      "pct": 100,
-      "count": 3
+      "count": 10
     },
     {
       "category": "Layout pattern",
       "name": "Top bar / header shell",
       "pct": 100,
-      "count": 3
+      "count": 10
+    },
+    {
+      "category": "UI framework",
+      "name": "React",
+      "pct": 90,
+      "count": 9
     },
     {
       "category": "API style",
       "name": "REST",
-      "pct": 100,
-      "count": 3
-    },
-    {
-      "category": "Chart library",
-      "name": "D3.js",
-      "pct": 67,
-      "count": 2
-    },
-    {
-      "category": "Chart library",
-      "name": "ECharts",
-      "pct": 67,
-      "count": 2
-    },
-    {
-      "category": "Styling",
-      "name": "Emotion",
-      "pct": 67,
-      "count": 2
+      "pct": 90,
+      "count": 9
     },
     {
       "category": "Layout pattern",
-      "name": "Dashboard route / page",
-      "pct": 67,
-      "count": 2
-    },
-    {
-      "category": "Auth approach",
-      "name": "Stateless JWT (jsonwebtoken / jose)",
-      "pct": 67,
-      "count": 2
+      "name": "Settings pages",
+      "pct": 70,
+      "count": 7
     },
     {
       "category": "Realtime",
       "name": "WebSocket (Socket.IO)",
-      "pct": 67,
-      "count": 2
+      "pct": 70,
+      "count": 7
     },
     {
-      "category": "API contract",
-      "name": "OpenAPI / Swagger",
-      "pct": 67,
-      "count": 2
+      "category": "Layout pattern",
+      "name": "Dashboard route / page",
+      "pct": 60,
+      "count": 6
+    },
+    {
+      "category": "Data fetching / state",
+      "name": "Redux Toolkit",
+      "pct": 50,
+      "count": 5
+    },
+    {
+      "category": "Forms",
+      "name": "Zod (schema validation)",
+      "pct": 50,
+      "count": 5
+    },
+    {
+      "category": "API style",
+      "name": "GraphQL",
+      "pct": 50,
+      "count": 5
+    },
+    {
+      "category": "Validation",
+      "name": "Zod",
+      "pct": 50,
+      "count": 5
     }
   ],
   "aggregate": {
     "UI framework": [
       {
-        "name": "React",
-        "count": 3,
-        "examples": [
-          "grafana/grafana",
-          "metabase/metabase",
-          "apache/superset"
-        ],
-        "evidence": [
-          "react",
-          "react",
-          "react"
-        ],
-        "pct": 100
-      },
-      {
         "name": "TypeScript",
-        "count": 3,
+        "count": 10,
         "examples": [
           "grafana/grafana",
           "metabase/metabase",
-          "apache/superset"
+          "apache/superset",
+          "getredash/redash",
+          "elastic/kibana",
+          "marmelab/react-admin",
+          "refinedev/refine",
+          "appsmithorg/appsmith",
+          "Budibase/budibase",
+          "ToolJet/ToolJet"
         ],
         "evidence": [
           "packages/grafana-alerting/tsconfig.build.json",
           ".typedoc/tsconfig.eajs-docs.json",
-          "superset-embedded-sdk/tsconfig.json"
+          "superset-embedded-sdk/tsconfig.json",
+          "client/tsconfig.json",
+          ".buildkite/tsconfig.json",
+          "cypress/tsconfig.json",
+          "cypress/tsconfig.json",
+          "app/client/cypress/tsconfig.json",
+          "packages/backend-core/tsconfig.build.json",
+          "cli/test/tsconfig.json"
         ],
         "pct": 100
+      },
+      {
+        "name": "React",
+        "count": 9,
+        "examples": [
+          "grafana/grafana",
+          "metabase/metabase",
+          "apache/superset",
+          "getredash/redash",
+          "elastic/kibana",
+          "marmelab/react-admin",
+          "refinedev/refine",
+          "appsmithorg/appsmith",
+          "ToolJet/ToolJet"
+        ],
+        "evidence": [
+          "react",
+          "react",
+          "react",
+          "react",
+          "react",
+          "react",
+          "react",
+          "react",
+          "react"
+        ],
+        "pct": 90
+      },
+      {
+        "name": "Django",
+        "count": 1,
+        "examples": [
+          "getredash/redash"
+        ],
+        "evidence": [
+          "manage.py"
+        ],
+        "pct": 10
       },
       {
         "name": "Flask",
@@ -146,20 +165,92 @@
         "evidence": [
           "keyword: flask"
         ],
-        "pct": 33
+        "pct": 10
+      },
+      {
+        "name": "Next.js",
+        "count": 1,
+        "examples": [
+          "refinedev/refine"
+        ],
+        "evidence": [
+          "packages/live-previews/next.config.js"
+        ],
+        "pct": 10
+      },
+      {
+        "name": "Nuxt",
+        "count": 1,
+        "examples": [
+          "Budibase/budibase"
+        ],
+        "evidence": [
+          "packages/builder/nuxt.config.js"
+        ],
+        "pct": 10
+      },
+      {
+        "name": "Svelte",
+        "count": 1,
+        "examples": [
+          "Budibase/budibase"
+        ],
+        "evidence": [
+          "svelte"
+        ],
+        "pct": 10
       }
     ],
     "UI library": [
       {
         "name": "Ant Design",
-        "count": 1,
+        "count": 2,
         "examples": [
-          "apache/superset"
+          "apache/superset",
+          "getredash/redash"
         ],
         "evidence": [
+          "antd",
           "antd"
         ],
-        "pct": 33
+        "pct": 20
+      },
+      {
+        "name": "Material UI",
+        "count": 2,
+        "examples": [
+          "marmelab/react-admin",
+          "refinedev/refine"
+        ],
+        "evidence": [
+          "@mui/material",
+          "@mui/material"
+        ],
+        "pct": 20
+      },
+      {
+        "name": "shadcn/ui",
+        "count": 2,
+        "examples": [
+          "refinedev/refine",
+          "ToolJet/ToolJet"
+        ],
+        "evidence": [
+          "packages/refine-ui/components.json",
+          "frontend/src/components/ui/Avatar/avatar.jsx"
+        ],
+        "pct": 20
+      },
+      {
+        "name": "Bootstrap",
+        "count": 1,
+        "examples": [
+          "getredash/redash"
+        ],
+        "evidence": [
+          "bootstrap"
+        ],
+        "pct": 10
       },
       {
         "name": "Mantine",
@@ -170,10 +261,77 @@
         "evidence": [
           "@mantine/core"
         ],
-        "pct": 33
+        "pct": 10
+      },
+      {
+        "name": "Radix UI",
+        "count": 1,
+        "examples": [
+          "refinedev/refine"
+        ],
+        "evidence": [
+          "@radix-ui/react-icons"
+        ],
+        "pct": 10
+      },
+      {
+        "name": "React Admin",
+        "count": 1,
+        "examples": [
+          "marmelab/react-admin"
+        ],
+        "evidence": [
+          "react-admin"
+        ],
+        "pct": 10
+      },
+      {
+        "name": "Refine",
+        "count": 1,
+        "examples": [
+          "refinedev/refine"
+        ],
+        "evidence": [
+          "@refinedev/core"
+        ],
+        "pct": 10
       }
     ],
     "Chart library": [
+      {
+        "name": "D3.js",
+        "count": 4,
+        "examples": [
+          "grafana/grafana",
+          "metabase/metabase",
+          "getredash/redash",
+          "elastic/kibana"
+        ],
+        "evidence": [
+          "dep: d3",
+          "dep: d3",
+          "dep: d3",
+          "dep: d3"
+        ],
+        "pct": 40
+      },
+      {
+        "name": "ECharts",
+        "count": 4,
+        "examples": [
+          "metabase/metabase",
+          "apache/superset",
+          "marmelab/react-admin",
+          "appsmithorg/appsmith"
+        ],
+        "evidence": [
+          "dep: echarts",
+          "dep: echarts",
+          "dep: echarts",
+          "dep: echarts"
+        ],
+        "pct": 40
+      },
       {
         "name": "Visx",
         "count": 3,
@@ -187,214 +345,415 @@
           "dep: @visx/shape",
           "dep: @visx/axis"
         ],
-        "pct": 100
+        "pct": 30
       },
       {
-        "name": "D3.js",
+        "name": "Custom chart components",
         "count": 2,
         "examples": [
-          "grafana/grafana",
-          "metabase/metabase"
+          "Budibase/budibase",
+          "ToolJet/ToolJet"
         ],
         "evidence": [
-          "dep: d3",
-          "dep: d3"
+          "charts/budibase/.helmignore",
+          "packs/antd/src/lib/ui2/charts/mapLayers.ts"
         ],
-        "pct": 67
+        "pct": 20
       },
       {
-        "name": "ECharts",
-        "count": 2,
+        "name": "Nivo",
+        "count": 1,
         "examples": [
-          "metabase/metabase",
-          "apache/superset"
+          "marmelab/react-admin"
         ],
         "evidence": [
-          "dep: echarts",
-          "dep: echarts"
+          "dep: @nivo/core"
         ],
-        "pct": 67
+        "pct": 10
+      },
+      {
+        "name": "Plotly",
+        "count": 1,
+        "examples": [
+          "getredash/redash"
+        ],
+        "evidence": [
+          "dep: plotly.js"
+        ],
+        "pct": 10
       }
     ],
     "Styling": [
       {
+        "name": "CSS Modules",
+        "count": 4,
+        "examples": [
+          "metabase/metabase",
+          "refinedev/refine",
+          "appsmithorg/appsmith",
+          "ToolJet/ToolJet"
+        ],
+        "evidence": [
+          "enterprise/frontend/src/embedding-sdk-ee/metabot/MetabotQuestion.module.css",
+          "documentation/src/components/browser-window/styles.module.css",
+          "app/client/packages/design-system/ads-old/src/Tooltip/styles.module.css",
+          "frontend/src/_ui/SortableTree/TreeItem.module.css"
+        ],
+        "pct": 40
+      },
+      {
         "name": "Emotion",
-        "count": 2,
+        "count": 4,
         "examples": [
           "grafana/grafana",
-          "apache/superset"
+          "apache/superset",
+          "elastic/kibana",
+          "refinedev/refine"
         ],
         "evidence": [
           "@emotion/css",
-          "@emotion/core"
+          "@emotion/core",
+          "@emotion/cache",
+          "@emotion/react"
         ],
-        "pct": 67
-      },
-      {
-        "name": "CSS Modules",
-        "count": 1,
-        "examples": [
-          "metabase/metabase"
-        ],
-        "evidence": [
-          "enterprise/frontend/src/embedding-sdk-ee/metabot/MetabotQuestion.module.css"
-        ],
-        "pct": 33
+        "pct": 40
       },
       {
         "name": "Sass/SCSS",
-        "count": 1,
+        "count": 4,
         "examples": [
-          "grafana/grafana"
+          "grafana/grafana",
+          "getredash/redash",
+          "elastic/kibana",
+          "ToolJet/ToolJet"
         ],
         "evidence": [
-          "public/sass/_angular.scss"
+          "public/sass/_angular.scss",
+          "website/src/styles/scss/_components/_alert.scss",
+          "src/core/packages/core/public/index.scss",
+          "frontend/.storybook/preview.scss"
         ],
-        "pct": 33
+        "pct": 40
+      },
+      {
+        "name": "Tailwind CSS",
+        "count": 4,
+        "examples": [
+          "marmelab/react-admin",
+          "refinedev/refine",
+          "appsmithorg/appsmith",
+          "ToolJet/ToolJet"
+        ],
+        "evidence": [
+          "@tailwindcss/vite",
+          "@tailwindcss/line-clamp",
+          "tailwindcss",
+          "tailwindcss"
+        ],
+        "pct": 40
+      },
+      {
+        "name": "styled-components",
+        "count": 2,
+        "examples": [
+          "elastic/kibana",
+          "appsmithorg/appsmith"
+        ],
+        "evidence": [
+          "dep: styled-components",
+          "dep: styled-components"
+        ],
+        "pct": 20
       }
     ],
     "Data fetching / state": [
       {
         "name": "Redux Toolkit",
-        "count": 3,
+        "count": 5,
         "examples": [
           "grafana/grafana",
           "metabase/metabase",
-          "apache/superset"
+          "apache/superset",
+          "elastic/kibana",
+          "appsmithorg/appsmith"
         ],
         "evidence": [
+          "dep: @reduxjs/toolkit",
+          "dep: @reduxjs/toolkit",
           "dep: @reduxjs/toolkit",
           "dep: @reduxjs/toolkit",
           "dep: @reduxjs/toolkit"
         ],
-        "pct": 100
+        "pct": 50
+      },
+      {
+        "name": "Axios (HTTP client)",
+        "count": 3,
+        "examples": [
+          "getredash/redash",
+          "elastic/kibana",
+          "appsmithorg/appsmith"
+        ],
+        "evidence": [
+          "dep: axios",
+          "dep: axios",
+          "dep: axios"
+        ],
+        "pct": 30
+      },
+      {
+        "name": "Apollo Client",
+        "count": 1,
+        "examples": [
+          "marmelab/react-admin"
+        ],
+        "evidence": [
+          "dep: @apollo/client"
+        ],
+        "pct": 10
+      },
+      {
+        "name": "TanStack Query",
+        "count": 1,
+        "examples": [
+          "elastic/kibana"
+        ],
+        "evidence": [
+          "dep: @tanstack/react-query"
+        ],
+        "pct": 10
       }
     ],
     "Forms": [
       {
-        "name": "Formik",
-        "count": 1,
+        "name": "Zod (schema validation)",
+        "count": 5,
         "examples": [
-          "metabase/metabase"
+          "grafana/grafana",
+          "elastic/kibana",
+          "appsmithorg/appsmith",
+          "Budibase/budibase",
+          "ToolJet/ToolJet"
         ],
         "evidence": [
-          "dep: formik"
+          "dep: zod",
+          "dep: zod",
+          "dep: zod",
+          "dep: zod",
+          "dep: zod"
         ],
-        "pct": 33
+        "pct": 50
       },
       {
         "name": "React Hook Form",
-        "count": 1,
+        "count": 4,
         "examples": [
-          "grafana/grafana"
+          "grafana/grafana",
+          "elastic/kibana",
+          "refinedev/refine",
+          "appsmithorg/appsmith"
         ],
         "evidence": [
+          "dep: react-hook-form",
+          "dep: react-hook-form",
+          "dep: react-hook-form",
           "dep: react-hook-form"
         ],
-        "pct": 33
+        "pct": 40
       },
       {
-        "name": "Zod (schema validation)",
-        "count": 1,
+        "name": "Formik",
+        "count": 2,
         "examples": [
-          "grafana/grafana"
+          "metabase/metabase",
+          "elastic/kibana"
         ],
         "evidence": [
-          "dep: zod"
+          "dep: formik",
+          "dep: formik"
         ],
-        "pct": 33
+        "pct": 20
       }
     ],
     "Layout pattern": [
       {
         "name": "Auth pages (login/signup)",
-        "count": 3,
+        "count": 10,
         "examples": [
           "grafana/grafana",
           "metabase/metabase",
-          "apache/superset"
+          "apache/superset",
+          "getredash/redash",
+          "elastic/kibana",
+          "marmelab/react-admin",
+          "refinedev/refine",
+          "appsmithorg/appsmith",
+          "Budibase/budibase",
+          "ToolJet/ToolJet"
         ],
         "evidence": [
           "public/app/core/components/Login/LoginPage.tsx",
           "enterprise/frontend/src/embedding-sdk-ee/auth/index.ts",
-          "superset-frontend/packages/superset-core/src/authentication/index.ts"
+          "superset-frontend/packages/superset-core/src/authentication/index.ts",
+          "client/app/pages/settings/components/AuthSettings/index.jsx",
+          "src/core/packages/security/common/src/authentication/index.ts",
+          "packages/ra-core/src/auth/index.ts",
+          "documentation/src/components/blog/author-card/index.js",
+          "app/client/src/pages/UserAuth/index.tsx",
+          "packages/backend-core/src/auth/index.ts",
+          "frontend/src/Oauth/index.js"
         ],
         "pct": 100
       },
       {
         "name": "Left sidebar navigation",
-        "count": 3,
+        "count": 10,
         "examples": [
           "grafana/grafana",
           "metabase/metabase",
-          "apache/superset"
+          "apache/superset",
+          "getredash/redash",
+          "elastic/kibana",
+          "marmelab/react-admin",
+          "refinedev/refine",
+          "appsmithorg/appsmith",
+          "Budibase/budibase",
+          "ToolJet/ToolJet"
         ],
         "evidence": [
           "packages/grafana-ui/src/components/Sidebar/Sidebar.story.tsx",
           "enterprise/frontend/src/embedding-sdk-ee/metabot/SidebarHeader.tsx",
-          "superset-frontend/src/dashboard/components/nativeFilters/FiltersConfigModal/ConfigModalSidebar/ConfigModalSidebar.tsx"
-        ],
-        "pct": 100
-      },
-      {
-        "name": "Settings pages",
-        "count": 3,
-        "examples": [
-          "grafana/grafana",
-          "metabase/metabase",
-          "apache/superset"
-        ],
-        "evidence": [
-          "public/app/features/admin/ldap/LdapSettingsPage.tsx",
-          "enterprise/frontend/src/metabase-enterprise/ai-controls/pages/MetabotUsageLimitsPage/GroupLimitsSettingsSection/index.ts",
-          "superset-frontend/src/dashboard/components/nativeFilters/FilterBar/FilterBarSettings/index.tsx"
+          "superset-frontend/src/dashboard/components/nativeFilters/FiltersConfigModal/ConfigModalSidebar/ConfigModalSidebar.tsx",
+          "client/app/components/groups/DetailsPageSidebar.jsx",
+          "src/core/packages/chrome/browser-components/src/sidebar/sidebar.tsx",
+          "packages/ra-ui-materialui/src/layout/Sidebar.tsx",
+          "documentation/src/components/banner/banner-sidebar.tsx",
+          "app/client/packages/design-system/ads/src/Templates/Sidebar/Sidebar.stories.tsx",
+          "packages/builder/src/components/settings/ModalSideBar.svelte",
+          "frontend/src/AppBuilder/AppCanvas/Hooks/userRightSidebarMargin.jsx"
         ],
         "pct": 100
       },
       {
         "name": "Top bar / header shell",
-        "count": 3,
+        "count": 10,
         "examples": [
           "grafana/grafana",
           "metabase/metabase",
-          "apache/superset"
+          "apache/superset",
+          "getredash/redash",
+          "elastic/kibana",
+          "marmelab/react-admin",
+          "refinedev/refine",
+          "appsmithorg/appsmith",
+          "Budibase/budibase",
+          "ToolJet/ToolJet"
         ],
         "evidence": [
           "packages/grafana-flamegraph/src/FlameGraphHeader.tsx",
           "enterprise/frontend/src/embedding-sdk-ee/metabot/SidebarHeader.tsx",
-          "superset-frontend/packages/superset-ui-chart-controls/src/components/ControlHeader.tsx"
+          "superset-frontend/packages/superset-ui-chart-controls/src/components/ControlHeader.tsx",
+          "client/app/components/ApplicationArea/ApplicationLayout/DesktopNavbar.jsx",
+          "src/core/packages/apps/browser-internal/src/status/components/version_header.tsx",
+          "packages/ra-ui-materialui/src/form/FormTabHeader.tsx",
+          "documentation/src/refine-theme/blog-header.tsx",
+          "app/client/packages/design-system/ads/src/Templates/EntityExplorer/ListWithHeader.tsx",
+          "packages/builder/src/components/automation/SetupPanel/BlockHeader.svelte",
+          "frontend/src/AppBuilder/AppCanvas/PageCanvasHeader.jsx"
         ],
         "pct": 100
       },
       {
+        "name": "Settings pages",
+        "count": 7,
+        "examples": [
+          "grafana/grafana",
+          "metabase/metabase",
+          "apache/superset",
+          "getredash/redash",
+          "elastic/kibana",
+          "appsmithorg/appsmith",
+          "ToolJet/ToolJet"
+        ],
+        "evidence": [
+          "public/app/features/admin/ldap/LdapSettingsPage.tsx",
+          "enterprise/frontend/src/metabase-enterprise/ai-controls/pages/MetabotUsageLimitsPage/GroupLimitsSettingsSection/index.ts",
+          "superset-frontend/src/dashboard/components/nativeFilters/FilterBar/FilterBarSettings/index.tsx",
+          "client/app/pages/settings/components/AuthSettings/index.jsx",
+          "packages/kbn-check-kibana-settings-cli/index.ts",
+          "app/client/src/PluginActionEditor/components/PluginActionSettings/index.tsx",
+          "frontend/src/AppBuilder/LeftSidebar/GlobalSettings/index.jsx"
+        ],
+        "pct": 70
+      },
+      {
         "name": "Dashboard route / page",
-        "count": 2,
+        "count": 6,
         "examples": [
           "metabase/metabase",
-          "apache/superset"
+          "apache/superset",
+          "getredash/redash",
+          "elastic/kibana",
+          "appsmithorg/appsmith",
+          "ToolJet/ToolJet"
         ],
         "evidence": [
           "frontend/src/embedding-sdk-bundle/components/public/dashboard/index.ts",
-          "superset-frontend/packages/superset-core/src/dashboard/index.ts"
+          "superset-frontend/packages/superset-core/src/dashboard/index.ts",
+          "client/app/components/dashboards/dashboard-widget/index.js",
+          "src/platform/packages/private/dashboard/dashboard-navigation-options-common/index.ts",
+          "app/client/packages/design-system/ads-old/src/DisplayImageUpload/Dashboard.tsx",
+          "frontend/src/modules/dashboard/index.js"
         ],
-        "pct": 67
+        "pct": 60
       }
     ],
     "API style": [
       {
         "name": "REST",
-        "count": 3,
+        "count": 9,
         "examples": [
           "grafana/grafana",
           "metabase/metabase",
-          "apache/superset"
+          "apache/superset",
+          "getredash/redash",
+          "elastic/kibana",
+          "marmelab/react-admin",
+          "appsmithorg/appsmith",
+          "Budibase/budibase",
+          "ToolJet/ToolJet"
         ],
         "evidence": [
           "packages/grafana-alerting/src/convert/api/client.ts",
           "dev/src/dev/api/preview.clj",
-          "superset-frontend/packages/superset-ui-core/src/query/api/legacy/getDatasourceMetadata.ts"
+          "superset-frontend/packages/superset-ui-core/src/query/api/legacy/getDatasourceMetadata.ts",
+          "redash/handlers/__init__.py",
+          "packages/kbn-plugin-generator/template/classic/server/routes/index.ts.ejs",
+          "express",
+          "app/client/packages/rts/src/controllers/Ast/AstController.ts",
+          "packages/client/src/api/api.ts",
+          "frontend/src/AppBuilder/RightSideBar/Inspector/Components/Form/handlers/columnMappingHandlers.js"
         ],
-        "pct": 100
+        "pct": 90
+      },
+      {
+        "name": "GraphQL",
+        "count": 5,
+        "examples": [
+          "elastic/kibana",
+          "marmelab/react-admin",
+          "refinedev/refine",
+          "appsmithorg/appsmith",
+          "ToolJet/ToolJet"
+        ],
+        "evidence": [
+          "src/platform/packages/shared/kbn-connector-specs/src/specs/cato/vendor_api/snapshots/cato.graphql",
+          "packages/ra-data-graphql/README.md",
+          "documentation/versioned_docs/version-4.xx.xx/data/packages/graphql/index.md",
+          "dep: graphql",
+          "frontend/src/AppBuilder/QueryManager/QueryEditors/Graphql/GraphqlKeyValueTabs.css"
+        ],
+        "pct": 50
       },
       {
         "name": "gRPC / Protobuf",
@@ -405,63 +764,98 @@
         "evidence": [
           "apps/secret/consolidate/v1beta1/consolidate.proto"
         ],
-        "pct": 33
+        "pct": 10
       }
     ],
     "Auth approach": [
       {
+        "name": "Auth/session layer (path evidence)",
+        "count": 4,
+        "examples": [
+          "grafana/grafana",
+          "marmelab/react-admin",
+          "refinedev/refine",
+          "ToolJet/ToolJet"
+        ],
+        "evidence": [
+          "apps/provisioning/pkg/apis/auth/access_checker.go",
+          "packages/ra-core/src/auth/AuthContext.tsx",
+          "documentation/versioned_docs/version-3.xx.xx/advanced-tutorials/auth/auth0.md",
+          "cli/src/commands/auth/login.ts"
+        ],
+        "pct": 40
+      },
+      {
         "name": "Stateless JWT (jsonwebtoken / jose)",
-        "count": 2,
+        "count": 4,
         "examples": [
           "metabase/metabase",
-          "apache/superset"
+          "apache/superset",
+          "elastic/kibana",
+          "Budibase/budibase"
         ],
         "evidence": [
           "dep: jsonwebtoken",
+          "dep: jsonwebtoken",
+          "dep: jsonwebtoken",
           "dep: jsonwebtoken"
         ],
-        "pct": 67
-      },
-      {
-        "name": "Auth/session layer (path evidence)",
-        "count": 1,
-        "examples": [
-          "grafana/grafana"
-        ],
-        "evidence": [
-          "apps/provisioning/pkg/apis/auth/access_checker.go"
-        ],
-        "pct": 33
+        "pct": 40
       }
     ],
     "Realtime": [
       {
         "name": "WebSocket (Socket.IO)",
-        "count": 2,
+        "count": 7,
         "examples": [
           "grafana/grafana",
-          "apache/superset"
+          "apache/superset",
+          "elastic/kibana",
+          "refinedev/refine",
+          "appsmithorg/appsmith",
+          "Budibase/budibase",
+          "ToolJet/ToolJet"
         ],
         "evidence": [
           "apps/live/pkg/app/websocket.go",
-          "docker/entrypoints/run-websocket.sh"
+          "docker/entrypoints/run-websocket.sh",
+          "src/core/packages/elasticsearch/client-server-internal/src/get_agents_sockets_stats.ts",
+          "documentation/blog/2024-08-15-react-web-socket.md",
+          "app/client/cypress/patches/17288-check-socket-open.patch",
+          "packages/builder/src/stores/builder/websocket.ts",
+          "socket.io-client"
         ],
-        "pct": 67
+        "pct": 70
+      },
+      {
+        "name": "Hosted pub/sub (Pusher/Ably)",
+        "count": 1,
+        "examples": [
+          "refinedev/refine"
+        ],
+        "evidence": [
+          "ably"
+        ],
+        "pct": 10
       }
     ],
     "API contract": [
       {
         "name": "OpenAPI / Swagger",
-        "count": 2,
+        "count": 4,
         "examples": [
           "grafana/grafana",
-          "apache/superset"
+          "apache/superset",
+          "elastic/kibana",
+          "Budibase/budibase"
         ],
         "evidence": [
           ".citools/src/swagger/go.mod",
-          ".github/workflows/check-openapi-spec-drift.yml"
+          ".github/workflows/check-openapi-spec-drift.yml",
+          ".buildkite/scripts/steps/openapi_bundling/final_merge.sh",
+          "packages/server/specs/openapi.json"
         ],
-        "pct": 67
+        "pct": 40
       },
       {
         "name": "15 .proto files",
@@ -472,10 +866,42 @@
         "evidence": [
           "apps/secret/decrypt/v1beta1/decrypt.proto"
         ],
-        "pct": 33
+        "pct": 10
       }
     ],
     "Validation": [
+      {
+        "name": "Zod",
+        "count": 5,
+        "examples": [
+          "grafana/grafana",
+          "elastic/kibana",
+          "appsmithorg/appsmith",
+          "Budibase/budibase",
+          "ToolJet/ToolJet"
+        ],
+        "evidence": [
+          "dep: zod",
+          "dep: zod",
+          "dep: zod",
+          "dep: zod",
+          "dep: zod"
+        ],
+        "pct": 50
+      },
+      {
+        "name": "Joi",
+        "count": 2,
+        "examples": [
+          "elastic/kibana",
+          "ToolJet/ToolJet"
+        ],
+        "evidence": [
+          "dep: joi",
+          "dep: joi"
+        ],
+        "pct": 20
+      },
       {
         "name": "Pydantic",
         "count": 1,
@@ -485,7 +911,7 @@
         "evidence": [
           "keyword: pydantic"
         ],
-        "pct": 33
+        "pct": 10
       },
       {
         "name": "Yup",
@@ -496,52 +922,56 @@
         "evidence": [
           "dep: yup"
         ],
-        "pct": 33
-      },
-      {
-        "name": "Zod",
-        "count": 1,
-        "examples": [
-          "grafana/grafana"
-        ],
-        "evidence": [
-          "dep: zod"
-        ],
-        "pct": 33
+        "pct": 10
       }
     ],
     "Organization": {
-      "medianScore": 92,
+      "medianScore": 94,
       "signals": [
         {
           "name": "Tests present (10+ files)",
-          "count": 3,
+          "count": 10,
           "pct": 100
         },
         {
           "name": "Highly organized (score ≥75)",
-          "count": 3,
+          "count": 10,
           "pct": 100
         },
         {
           "name": "Monorepo (pnpm workspace)",
-          "count": 1,
-          "pct": 33
+          "count": 4,
+          "pct": 40
         },
         {
           "name": "Package manager: pnpm",
-          "count": 1,
-          "pct": 33
+          "count": 3,
+          "pct": 30
+        },
+        {
+          "name": "Package manager: npm",
+          "count": 3,
+          "pct": 30
+        },
+        {
+          "name": "Package manager: yarn",
+          "count": 3,
+          "pct": 30
         },
         {
           "name": "Package manager: bun",
           "count": 1,
-          "pct": 33
+          "pct": 10
         },
         {
-          "name": "Package manager: npm",
+          "name": "Monorepo (Lerna)",
           "count": 1,
-          "pct": 33
+          "pct": 10
+        },
+        {
+          "name": "Monorepo (Nx)",
+          "count": 1,
+          "pct": 10
         }
       ]
     }
@@ -1587,6 +2017,2153 @@
           "readme": "README.md",
           "readmeChars": 23859,
           "readmeHeadings": 9
+        }
+      }
+    },
+    {
+      "repo": {
+        "slug": "getredash/redash",
+        "name": "redash",
+        "description": "Make Your Company Data Driven. Connect to any data source, easily visualize, dashboard and share your data.",
+        "stars": 28924,
+        "forks": 4658,
+        "license": "BSD-2-Clause",
+        "language": "TypeScript",
+        "homepage": "http://redash.io/",
+        "topics": [
+          "analytics",
+          "athena",
+          "bi",
+          "bigquery",
+          "business-intelligence",
+          "dashboard",
+          "databricks",
+          "hacktoberfest",
+          "javascript",
+          "mariadb",
+          "mysql",
+          "postgresql",
+          "python",
+          "redash",
+          "redshift",
+          "snowflake",
+          "spark",
+          "spark-sql",
+          "visualization"
+        ],
+        "pushedAt": "2026-12-06T01:23:02Z",
+        "htmlUrl": "https://github.com/getredash/redash",
+        "why": [
+          "curated:BI dashboards"
+        ],
+        "synthetic": false
+      },
+      "tree": {
+        "fileCount": 1976,
+        "truncated": false
+      },
+      "ui": {
+        "frameworks": [
+          {
+            "name": "React",
+            "evidence": "react"
+          },
+          {
+            "name": "TypeScript",
+            "evidence": "client/tsconfig.json"
+          },
+          {
+            "name": "Django",
+            "evidence": "manage.py"
+          }
+        ],
+        "uiLibraries": [
+          {
+            "name": "Ant Design",
+            "evidence": "antd"
+          },
+          {
+            "name": "Bootstrap",
+            "evidence": "bootstrap"
+          }
+        ],
+        "charts": [
+          {
+            "name": "D3.js",
+            "evidence": "dep: d3"
+          },
+          {
+            "name": "Plotly",
+            "evidence": "dep: plotly.js"
+          }
+        ],
+        "styling": [
+          {
+            "name": "Sass/SCSS",
+            "evidence": "website/src/styles/scss/_components/_alert.scss"
+          }
+        ],
+        "dataFetching": [
+          {
+            "name": "Axios (HTTP client)",
+            "evidence": "dep: axios"
+          }
+        ],
+        "forms": [],
+        "languages": [
+          {
+            "name": "Python",
+            "evidence": "manage.py"
+          }
+        ],
+        "layoutHints": [
+          {
+            "name": "Left sidebar navigation",
+            "evidence": "client/app/components/groups/DetailsPageSidebar.jsx"
+          },
+          {
+            "name": "Top bar / header shell",
+            "evidence": "client/app/components/ApplicationArea/ApplicationLayout/DesktopNavbar.jsx"
+          },
+          {
+            "name": "Dashboard route / page",
+            "evidence": "client/app/components/dashboards/dashboard-widget/index.js"
+          },
+          {
+            "name": "Settings pages",
+            "evidence": "client/app/pages/settings/components/AuthSettings/index.jsx"
+          },
+          {
+            "name": "Auth pages (login/signup)",
+            "evidence": "client/app/pages/settings/components/AuthSettings/index.jsx"
+          }
+        ],
+        "extensionMix": {
+          "yaml": 10,
+          "coveragerc": 1,
+          "dockerignore": 1,
+          "editorconfig": 1,
+          "md": 61,
+          "yml": 9,
+          "gitignore": 4,
+          "npmrc": 1,
+          "nvmrc": 1,
+          "borders": 1,
+          "json": 17,
+          "babelrc": 2,
+          "css": 7,
+          "eot": 6,
+          "svg": 16,
+          "ttf": 6,
+          "woff": 6,
+          "png": 302,
+          "less": 147,
+          "txt": 7,
+          "jsx": 207,
+          "js": 128,
+          "tsx": 118,
+          "ts": 100,
+          "gitkeep": 1,
+          "html": 20,
+          "snap": 16,
+          "sh": 1,
+          "py": 309,
+          "ini": 2,
+          "mako": 1,
+          "toml": 1,
+          "pem": 1,
+          "crt": 1,
+          "lock": 1,
+          "mjs": 8,
+          "csv": 1,
+          "jpg": 21,
+          "jpeg": 1,
+          "mp4": 1,
+          "ogv": 1,
+          "webm": 1,
+          "ico": 1,
+          "astro": 20,
+          "scss": 35,
+          "jsonc": 1,
+          "conf": 1
+        }
+      },
+      "api": {
+        "styles": [
+          {
+            "name": "REST",
+            "evidence": "redash/handlers/__init__.py"
+          }
+        ],
+        "auth": [],
+        "realtime": [],
+        "contracts": [],
+        "validation": [],
+        "endpointHints": [
+          "redash/handlers/__init__.py",
+          "redash/handlers/admin.py",
+          "redash/handlers/alerts.py",
+          "redash/handlers/api.py",
+          "redash/handlers/authentication.py"
+        ]
+      },
+      "org": {
+        "score": 93,
+        "breakdown": {
+          "layout": {
+            "score": 16,
+            "max": 20,
+            "evidence": [
+              "viz-lib/src/components/ColorPicker/Input.tsx",
+              "client/app/components/AceEditorInput.jsx",
+              "max depth 9",
+              "package.json"
+            ]
+          },
+          "tooling": {
+            "score": 18,
+            "max": 20,
+            "evidence": [
+              "pnpm-lock.yaml",
+              "pnpm-workspace.yaml",
+              ".editorconfig",
+              "client/e2e/tsconfig.json"
+            ]
+          },
+          "quality": {
+            "score": 25,
+            "max": 25,
+            "evidence": [
+              "230 test files",
+              "client/app/__tests__/mocks.js",
+              "dep: @playwright/test",
+              "6 workflows, e.g. .github/workflows/ci.yml"
+            ]
+          },
+          "docs": {
+            "score": 19,
+            "max": 20,
+            "evidence": [
+              "README.md",
+              "README 4450 chars",
+              "6 README headings",
+              "docs/README.md",
+              "CONTRIBUTING.md",
+              "CHANGELOG.md",
+              "SECURITY.md"
+            ]
+          },
+          "hygiene": {
+            "score": 15,
+            "max": 15,
+            "evidence": [
+              "LICENSE",
+              ".gitignore",
+              ".github/ISSUE_TEMPLATE/---bug_report.md",
+              "homepage: http://redash.io/",
+              "topics: analytics, athena, bi, bigquery, business-intelligence"
+            ]
+          }
+        },
+        "signals": [
+          "Monorepo (pnpm workspace)",
+          "Package manager: pnpm",
+          "Tests present (10+ files)",
+          "Highly organized (score ≥75)"
+        ],
+        "topLevel": [
+          ".ci",
+          ".github",
+          ".oss-scanner",
+          "bin",
+          "client",
+          "docs",
+          "migrations",
+          "redash",
+          "scripts",
+          "setup",
+          "tests",
+          "viz-lib",
+          "website"
+        ],
+        "maxDepth": 9,
+        "fileCount": 1976,
+        "packageManager": "pnpm",
+        "monorepo": {
+          "name": "pnpm workspace",
+          "evidence": "pnpm-workspace.yaml"
+        },
+        "ci": {
+          "workflows": 6,
+          "examples": [
+            ".github/workflows/ci.yml",
+            ".github/workflows/periodic-snapshot.yml",
+            ".github/workflows/preview-image.yml"
+          ]
+        },
+        "tests": {
+          "testFiles": 230,
+          "hasTestDir": true,
+          "runner": "@playwright/test"
+        },
+        "docs": {
+          "readme": "README.md",
+          "readmeChars": 4450,
+          "readmeHeadings": 6
+        }
+      }
+    },
+    {
+      "repo": {
+        "slug": "elastic/kibana",
+        "name": "kibana",
+        "description": "Your window into all of your data",
+        "stars": 21428,
+        "forks": 8673,
+        "license": "NOASSERTION",
+        "language": "TypeScript",
+        "homepage": "https://www.elastic.co/products/kibana",
+        "topics": [
+          "dashboards",
+          "elasticsearch",
+          "hacktoberfest",
+          "kibana",
+          "metrics",
+          "observability",
+          "visualizations"
+        ],
+        "pushedAt": "2026-12-16T15:12:15Z",
+        "htmlUrl": "https://github.com/elastic/kibana",
+        "why": [
+          "curated:observability / analytics dashboards (very large monorepo)"
+        ],
+        "synthetic": false
+      },
+      "tree": {
+        "fileCount": 43361,
+        "truncated": true
+      },
+      "ui": {
+        "frameworks": [
+          {
+            "name": "React",
+            "evidence": "react"
+          },
+          {
+            "name": "TypeScript",
+            "evidence": ".buildkite/tsconfig.json"
+          }
+        ],
+        "uiLibraries": [],
+        "charts": [
+          {
+            "name": "D3.js",
+            "evidence": "dep: d3"
+          }
+        ],
+        "styling": [
+          {
+            "name": "styled-components",
+            "evidence": "dep: styled-components"
+          },
+          {
+            "name": "Emotion",
+            "evidence": "@emotion/cache"
+          },
+          {
+            "name": "Sass/SCSS",
+            "evidence": "src/core/packages/core/public/index.scss"
+          }
+        ],
+        "dataFetching": [
+          {
+            "name": "TanStack Query",
+            "evidence": "dep: @tanstack/react-query"
+          },
+          {
+            "name": "Redux Toolkit",
+            "evidence": "dep: @reduxjs/toolkit"
+          },
+          {
+            "name": "Axios (HTTP client)",
+            "evidence": "dep: axios"
+          }
+        ],
+        "forms": [
+          {
+            "name": "React Hook Form",
+            "evidence": "dep: react-hook-form"
+          },
+          {
+            "name": "Formik",
+            "evidence": "dep: formik"
+          },
+          {
+            "name": "Zod (schema validation)",
+            "evidence": "dep: zod"
+          }
+        ],
+        "languages": [],
+        "layoutHints": [
+          {
+            "name": "Left sidebar navigation",
+            "evidence": "src/core/packages/chrome/browser-components/src/sidebar/sidebar.tsx"
+          },
+          {
+            "name": "Top bar / header shell",
+            "evidence": "src/core/packages/apps/browser-internal/src/status/components/version_header.tsx"
+          },
+          {
+            "name": "Dashboard route / page",
+            "evidence": "src/platform/packages/private/dashboard/dashboard-navigation-options-common/index.ts"
+          },
+          {
+            "name": "Settings pages",
+            "evidence": "packages/kbn-check-kibana-settings-cli/index.ts"
+          },
+          {
+            "name": "Auth pages (login/signup)",
+            "evidence": "src/core/packages/security/common/src/authentication/index.ts"
+          }
+        ],
+        "extensionMix": {
+          "mjs": 56,
+          "md": 1165,
+          "yaml": 326,
+          "sh": 322,
+          "js": 2223,
+          "json": 3760,
+          "browserslistrc": 1,
+          "npmrc": 1,
+          "yml": 1442,
+          "cjs": 6,
+          "ts": 24127,
+          "snap": 228,
+          "txt": 22,
+          "cycodeignore": 1,
+          "template": 1,
+          "cnf": 3,
+          "editorconfig": 1,
+          "eslintignore": 1,
+          "gitattributes": 1,
+          "gitignore": 17,
+          "qll": 2,
+          "qhelp": 4,
+          "ql": 5,
+          "expected": 3,
+          "qlref": 3,
+          "qls": 1,
+          "toml": 1,
+          "nvmrc": 1,
+          "mts": 34,
+          "puppeteerrc": 1,
+          "stylelintrc": 1,
+          "mdx": 207,
+          "options": 2,
+          "png": 158,
+          "gif": 1,
+          "jsonc": 1074,
+          "gitkeep": 2,
+          "xml": 6,
+          "html": 1,
+          "ejs": 32,
+          "tsx": 4981,
+          "empty": 2,
+          "dockerfile": 1,
+          "jpg": 1,
+          "zip": 29,
+          "ico": 2,
+          "svg": 268,
+          "woff2": 22,
+          "ttf": 10,
+          "css": 7,
+          "scss": 8,
+          "gz": 17,
+          "ndjson": 13,
+          "bar": 1,
+          "bat": 7,
+          "gitempty": 1,
+          "service": 1,
+          "conf": 1,
+          "example": 1,
+          "peggy": 4,
+          "graphql": 3,
+          "p12": 14,
+          "npmignore": 2,
+          "crt": 17,
+          "key": 11,
+          "pfx": 1,
+          "g4": 2,
+          "interp": 2,
+          "tokens": 2,
+          "handlebars": 9,
+          "patch": 1,
+          "hjson": 1,
+          "pbf": 1,
+          "asciidoc": 2,
+          "webp": 66,
+          "cfg": 1,
+          "py": 3,
+          "gn": 1,
+          "pl": 2,
+          "csv": 3,
+          "text": 3
+        }
+      },
+      "api": {
+        "styles": [
+          {
+            "name": "REST",
+            "evidence": "packages/kbn-plugin-generator/template/classic/server/routes/index.ts.ejs"
+          },
+          {
+            "name": "GraphQL",
+            "evidence": "src/platform/packages/shared/kbn-connector-specs/src/specs/cato/vendor_api/snapshots/cato.graphql"
+          }
+        ],
+        "auth": [
+          {
+            "name": "Stateless JWT (jsonwebtoken / jose)",
+            "evidence": "dep: jsonwebtoken"
+          }
+        ],
+        "realtime": [
+          {
+            "name": "WebSocket (Socket.IO)",
+            "evidence": "src/core/packages/elasticsearch/client-server-internal/src/get_agents_sockets_stats.ts"
+          }
+        ],
+        "contracts": [
+          {
+            "name": "OpenAPI / Swagger",
+            "evidence": ".buildkite/scripts/steps/openapi_bundling/final_merge.sh"
+          }
+        ],
+        "validation": [
+          {
+            "name": "Zod",
+            "evidence": "dep: zod"
+          },
+          {
+            "name": "Joi",
+            "evidence": "dep: joi"
+          }
+        ],
+        "endpointHints": [
+          "src/core/packages/capabilities/server-internal/src/routes/index.ts",
+          "src/core/packages/capabilities/server-internal/src/routes/resolve_capabilities.ts",
+          "src/core/packages/core/server/integration_tests/saved_objects/routes/routes_test_utils.ts",
+          "src/core/packages/core/test/scout/api/playwright.config.ts",
+          "src/core/packages/core/test/scout_user_storage/api/playwright.config.ts"
+        ]
+      },
+      "org": {
+        "score": 95,
+        "breakdown": {
+          "layout": {
+            "score": 18,
+            "max": 20,
+            "evidence": [
+              "packages/kbn-api-contracts/src/allowlist/load_allowlist.test.ts",
+              "packages/kbn-api-contracts/README.md",
+              ".agents/skills/accessibility/references/components/button_links.md",
+              "package.json"
+            ]
+          },
+          "tooling": {
+            "score": 17,
+            "max": 20,
+            "evidence": [
+              ".buildkite/package-lock.json",
+              "pnpm-workspace.yaml",
+              ".agents/skills/accessibility/references/eslint.md",
+              ".buildkite/tsconfig.json",
+              "src/platform/packages/private/kbn-health-gateway-server/scripts/.env.example"
+            ]
+          },
+          "quality": {
+            "score": 25,
+            "max": 25,
+            "evidence": [
+              "8168 test files",
+              ".buildkite/scripts/steps/test/annotate_llm_smoke_judgements.sh",
+              "dep: @playwright/test",
+              "73 workflows, e.g. .github/workflows/add-fleet-issues-to-ingest-project.yml"
+            ]
+          },
+          "docs": {
+            "score": 20,
+            "max": 20,
+            "evidence": [
+              "README.md",
+              "README 4161 chars",
+              "8 README headings",
+              "docs/CHANGELOG.asciidoc",
+              "CONTRIBUTING.md",
+              "docs/CHANGELOG.asciidoc",
+              "CODE_OF_CONDUCT.md",
+              "SECURITY.md"
+            ]
+          },
+          "hygiene": {
+            "score": 15,
+            "max": 15,
+            "evidence": [
+              ".buildkite/scripts/steps/checks/licenses.sh",
+              ".gitignore",
+              ".github/ISSUE_TEMPLATE.md",
+              "homepage: https://www.elastic.co/products/kibana",
+              "topics: dashboards, elasticsearch, hacktoberfest, kibana, metrics"
+            ]
+          }
+        },
+        "signals": [
+          "Monorepo (pnpm workspace)",
+          "Package manager: npm",
+          "Tests present (10+ files)",
+          "Highly organized (score ≥75)"
+        ],
+        "topLevel": [
+          ".agents",
+          ".buildkite",
+          ".claude",
+          ".codex",
+          ".cursor",
+          ".devcontainer",
+          ".github",
+          ".libra",
+          ".moon",
+          ".oxlint",
+          ".river",
+          "config",
+          "dev_docs",
+          "docs",
+          "docs-dev",
+          "examples",
+          "legacy_rfcs",
+          "licenses",
+          "oas_docs",
+          "packages",
+          "plugins",
+          "scripts",
+          "src",
+          "typings",
+          "x-pack"
+        ],
+        "maxDepth": 21,
+        "fileCount": 43361,
+        "packageManager": "npm",
+        "monorepo": {
+          "name": "pnpm workspace",
+          "evidence": "pnpm-workspace.yaml"
+        },
+        "ci": {
+          "workflows": 73,
+          "examples": [
+            ".github/workflows/add-fleet-issues-to-ingest-project.yml",
+            ".github/workflows/add-rna-closes-label.yml",
+            ".github/workflows/add-to-apm-project.yml"
+          ]
+        },
+        "tests": {
+          "testFiles": 8168,
+          "hasTestDir": true,
+          "runner": "@playwright/test"
+        },
+        "docs": {
+          "readme": "README.md",
+          "readmeChars": 4161,
+          "readmeHeadings": 8
+        }
+      }
+    },
+    {
+      "repo": {
+        "slug": "marmelab/react-admin",
+        "name": "react-admin",
+        "description": "A frontend Framework for single-page applications on top of REST/GraphQL APIs, using TypeScript, React and Material Design",
+        "stars": 27030,
+        "forks": 5486,
+        "license": "MIT",
+        "language": "TypeScript",
+        "homepage": "http://marmelab.com/react-admin",
+        "topics": [
+          "admin",
+          "admin-dashboard",
+          "admin-on-rest",
+          "admin-ui",
+          "frontend-framework",
+          "graphql",
+          "material-ui",
+          "react",
+          "react-admin",
+          "reactjs",
+          "rest",
+          "single-page-app"
+        ],
+        "pushedAt": "2026-12-16T09:55:19Z",
+        "htmlUrl": "https://github.com/marmelab/react-admin",
+        "why": [
+          "curated:admin framework"
+        ],
+        "synthetic": false
+      },
+      "tree": {
+        "fileCount": 3231,
+        "truncated": false
+      },
+      "ui": {
+        "frameworks": [
+          {
+            "name": "React",
+            "evidence": "react"
+          },
+          {
+            "name": "TypeScript",
+            "evidence": "cypress/tsconfig.json"
+          }
+        ],
+        "uiLibraries": [
+          {
+            "name": "Material UI",
+            "evidence": "@mui/material"
+          },
+          {
+            "name": "React Admin",
+            "evidence": "react-admin"
+          }
+        ],
+        "charts": [
+          {
+            "name": "ECharts",
+            "evidence": "dep: echarts"
+          },
+          {
+            "name": "Nivo",
+            "evidence": "dep: @nivo/core"
+          }
+        ],
+        "styling": [
+          {
+            "name": "Tailwind CSS",
+            "evidence": "@tailwindcss/vite"
+          }
+        ],
+        "dataFetching": [
+          {
+            "name": "Apollo Client",
+            "evidence": "dep: @apollo/client"
+          }
+        ],
+        "forms": [],
+        "languages": [],
+        "layoutHints": [
+          {
+            "name": "Left sidebar navigation",
+            "evidence": "packages/ra-ui-materialui/src/layout/Sidebar.tsx"
+          },
+          {
+            "name": "Top bar / header shell",
+            "evidence": "packages/ra-ui-materialui/src/form/FormTabHeader.tsx"
+          },
+          {
+            "name": "Auth pages (login/signup)",
+            "evidence": "packages/ra-core/src/auth/index.ts"
+          }
+        ],
+        "extensionMix": {
+          "md": 42,
+          "template": 1,
+          "yml": 7,
+          "gitignore": 2,
+          "huskyrc": 1,
+          "lintstagedrc": 1,
+          "prettierignore": 1,
+          "js": 17,
+          "ts": 417,
+          "html": 2,
+          "tsx": 918,
+          "cjs": 1,
+          "json": 58,
+          "mjs": 3,
+          "ico": 2,
+          "mp4": 16,
+          "webm": 11,
+          "png": 51,
+          "svg": 35,
+          "webp": 5,
+          "astro": 1,
+          "jpg": 2,
+          "jpeg": 1,
+          "css": 1,
+          "txt": 1,
+          "env": 3,
+          "gif": 1,
+          "csv": 3,
+          "sh": 5,
+          "lock": 1
+        }
+      },
+      "api": {
+        "styles": [
+          {
+            "name": "REST",
+            "evidence": "express"
+          },
+          {
+            "name": "GraphQL",
+            "evidence": "packages/ra-data-graphql/README.md"
+          }
+        ],
+        "auth": [
+          {
+            "name": "Auth/session layer (path evidence)",
+            "evidence": "packages/ra-core/src/auth/AuthContext.tsx"
+          }
+        ],
+        "realtime": [],
+        "contracts": [],
+        "validation": [],
+        "endpointHints": []
+      },
+      "org": {
+        "score": 97,
+        "breakdown": {
+          "layout": {
+            "score": 20,
+            "max": 20,
+            "evidence": [
+              "docs_headless/src/assets/houston.webp",
+              "packages/create-react-admin/README.md",
+              "docs_headless/src/components/CustomSidebar.astro",
+              "max depth 7",
+              "package.json"
+            ]
+          },
+          "tooling": {
+            "score": 18,
+            "max": 20,
+            "evidence": [
+              "yarn.lock",
+              "lerna.json",
+              ".prettierignore",
+              "cypress/tsconfig.json"
+            ]
+          },
+          "quality": {
+            "score": 25,
+            "max": 25,
+            "evidence": [
+              "297 test files",
+              "packages/ra-core/codemods/__tests__/replace-Admin-history.spec.ts",
+              "dep: eslint-plugin-testing-library",
+              "3 workflows, e.g. .github/workflows/codeql-analysis.yml"
+            ]
+          },
+          "docs": {
+            "score": 19,
+            "max": 20,
+            "evidence": [
+              "README.md",
+              "README 15192 chars",
+              "30 README headings",
+              "docs/404.html",
+              ".github/CONTRIBUTING.md",
+              "CHANGELOG.md",
+              ".github/CODE_OF_CONDUCT.md"
+            ]
+          },
+          "hygiene": {
+            "score": 15,
+            "max": 15,
+            "evidence": [
+              "LICENSE.md",
+              ".gitignore",
+              ".github/ISSUE_TEMPLATE/Bug_report.md",
+              "homepage: http://marmelab.com/react-admin",
+              "topics: admin, admin-dashboard, admin-on-rest, admin-ui, frontend-framework"
+            ]
+          }
+        },
+        "signals": [
+          "Monorepo (Lerna)",
+          "Package manager: yarn",
+          "Tests present (10+ files)",
+          "Highly organized (score ≥75)"
+        ],
+        "topLevel": [
+          ".agents",
+          ".github",
+          ".storybook",
+          ".yarn",
+          "__mocks__",
+          "cypress",
+          "docs",
+          "docs_headless",
+          "examples",
+          "packages",
+          "scripts"
+        ],
+        "maxDepth": 7,
+        "fileCount": 3231,
+        "packageManager": "yarn",
+        "monorepo": {
+          "name": "Lerna",
+          "evidence": "lerna.json"
+        },
+        "ci": {
+          "workflows": 3,
+          "examples": [
+            ".github/workflows/codeql-analysis.yml",
+            ".github/workflows/deploy-doc-headless.yml",
+            ".github/workflows/test.yml"
+          ]
+        },
+        "tests": {
+          "testFiles": 297,
+          "hasTestDir": true,
+          "runner": "eslint-plugin-testing-library"
+        },
+        "docs": {
+          "readme": "README.md",
+          "readmeChars": 15192,
+          "readmeHeadings": 30
+        }
+      }
+    },
+    {
+      "repo": {
+        "slug": "refinedev/refine",
+        "name": "refine",
+        "description": "A React Framework for building  internal tools, admin panels, dashboards & B2B apps with unmatched flexibility.",
+        "stars": 36142,
+        "forks": 3307,
+        "license": "MIT",
+        "language": "TypeScript",
+        "homepage": "https://refine.dev",
+        "topics": [
+          "admin",
+          "admin-ui",
+          "ant-design",
+          "crud",
+          "developer-tools",
+          "frontend-framework",
+          "good-first-issue",
+          "graphql",
+          "hacktoberfest",
+          "headless",
+          "internal-tools",
+          "javascript",
+          "low-code",
+          "nestjs",
+          "nextjs",
+          "open-source-project",
+          "react",
+          "react-framework",
+          "react-hooks",
+          "typescript"
+        ],
+        "pushedAt": "2026-09-10T12:56:35Z",
+        "htmlUrl": "https://github.com/refinedev/refine",
+        "why": [
+          "curated:admin framework"
+        ],
+        "synthetic": false
+      },
+      "tree": {
+        "fileCount": 11521,
+        "truncated": false
+      },
+      "ui": {
+        "frameworks": [
+          {
+            "name": "Next.js",
+            "evidence": "packages/live-previews/next.config.js"
+          },
+          {
+            "name": "React",
+            "evidence": "react"
+          },
+          {
+            "name": "TypeScript",
+            "evidence": "cypress/tsconfig.json"
+          }
+        ],
+        "uiLibraries": [
+          {
+            "name": "shadcn/ui",
+            "evidence": "packages/refine-ui/components.json"
+          },
+          {
+            "name": "Radix UI",
+            "evidence": "@radix-ui/react-icons"
+          },
+          {
+            "name": "Material UI",
+            "evidence": "@mui/material"
+          },
+          {
+            "name": "Refine",
+            "evidence": "@refinedev/core"
+          }
+        ],
+        "charts": [],
+        "styling": [
+          {
+            "name": "Tailwind CSS",
+            "evidence": "@tailwindcss/line-clamp"
+          },
+          {
+            "name": "Emotion",
+            "evidence": "@emotion/react"
+          },
+          {
+            "name": "CSS Modules",
+            "evidence": "documentation/src/components/browser-window/styles.module.css"
+          }
+        ],
+        "dataFetching": [],
+        "forms": [
+          {
+            "name": "React Hook Form",
+            "evidence": "dep: react-hook-form"
+          }
+        ],
+        "languages": [],
+        "layoutHints": [
+          {
+            "name": "Left sidebar navigation",
+            "evidence": "documentation/src/components/banner/banner-sidebar.tsx"
+          },
+          {
+            "name": "Top bar / header shell",
+            "evidence": "documentation/src/refine-theme/blog-header.tsx"
+          },
+          {
+            "name": "Auth pages (login/signup)",
+            "evidence": "documentation/src/components/blog/author-card/index.js"
+          }
+        ],
+        "extensionMix": {
+          "md": 1115,
+          "json": 168,
+          "cursorignore": 1,
+          "dockerignore": 1,
+          "editorconfig": 1,
+          "yml": 14,
+          "js": 85,
+          "gitignore": 5,
+          "npmrc": 7,
+          "nxignore": 1,
+          "prettierignore": 1,
+          "prettierrc": 2,
+          "syncpackrc": 1,
+          "ts": 1222,
+          "helmignore": 1,
+          "yaml": 12,
+          "txt": 2,
+          "tpl": 1,
+          "tsx": 1441,
+          "css": 18,
+          "png": 78,
+          "svg": 234,
+          "ico": 3,
+          "webp": 3,
+          "mov": 1,
+          "webm": 1,
+          "jpg": 1,
+          "gif": 2,
+          "npmignore": 34,
+          "mts": 34,
+          "snap": 5,
+          "template": 7,
+          "hbs": 9,
+          "html": 1,
+          "toml": 3,
+          "mjs": 2,
+          "patch": 2,
+          "gitkeep": 1
+        }
+      },
+      "api": {
+        "styles": [
+          {
+            "name": "GraphQL",
+            "evidence": "documentation/versioned_docs/version-4.xx.xx/data/packages/graphql/index.md"
+          }
+        ],
+        "auth": [
+          {
+            "name": "Auth/session layer (path evidence)",
+            "evidence": "documentation/versioned_docs/version-3.xx.xx/advanced-tutorials/auth/auth0.md"
+          }
+        ],
+        "realtime": [
+          {
+            "name": "WebSocket (Socket.IO)",
+            "evidence": "documentation/blog/2024-08-15-react-web-socket.md"
+          },
+          {
+            "name": "Hosted pub/sub (Pusher/Ably)",
+            "evidence": "ably"
+          }
+        ],
+        "contracts": [],
+        "validation": [],
+        "endpointHints": []
+      },
+      "org": {
+        "score": 94,
+        "breakdown": {
+          "layout": {
+            "score": 20,
+            "max": 20,
+            "evidence": [
+              "documentation/src/assets/examples.tsx",
+              "documentation/docs/data/packages/airtable/index.md",
+              "documentation/docs/authentication/components/auth-page/index.md",
+              "max depth 9",
+              "package.json"
+            ]
+          },
+          "tooling": {
+            "score": 20,
+            "max": 20,
+            "evidence": [
+              "documentation/pnpm-lock.yaml",
+              "pnpm-workspace.yaml",
+              ".editorconfig",
+              "cypress/tsconfig.json",
+              "examples/monorepo-module-federation/apps/host/.env.example"
+            ]
+          },
+          "quality": {
+            "score": 25,
+            "max": 25,
+            "evidence": [
+              "563 test files",
+              "documentation/k8s/refine-documentation/templates/tests/test-connection.yaml",
+              "dep: cypress",
+              "11 workflows, e.g. .github/workflows/build-examples.yml"
+            ]
+          },
+          "docs": {
+            "score": 14,
+            "max": 20,
+            "evidence": [
+              "README.md",
+              "documentation/docs/advanced-tutorials/access-control.md",
+              "CONTRIBUTING.md",
+              "CHANGELOG.md",
+              "CODE_OF_CONDUCT.md",
+              "SECURITY.md"
+            ]
+          },
+          "hygiene": {
+            "score": 15,
+            "max": 15,
+            "evidence": [
+              "LICENSE",
+              ".gitignore",
+              ".github/ISSUE_TEMPLATE/bug_report.yml",
+              "homepage: https://refine.dev",
+              "topics: admin, admin-ui, ant-design, crud, developer-tools"
+            ]
+          }
+        },
+        "signals": [
+          "Monorepo (pnpm workspace)",
+          "Package manager: pnpm",
+          "Tests present (10+ files)",
+          "Highly organized (score ≥75)"
+        ],
+        "topLevel": [
+          ".biome",
+          ".changeset",
+          ".codesandbox",
+          ".github",
+          ".husky",
+          ".vscode",
+          "cypress",
+          "documentation",
+          "examples",
+          "hackathon",
+          "packages",
+          "patches",
+          "scripts",
+          "templates"
+        ],
+        "maxDepth": 9,
+        "fileCount": 11521,
+        "packageManager": "pnpm",
+        "monorepo": {
+          "name": "pnpm workspace",
+          "evidence": "pnpm-workspace.yaml"
+        },
+        "ci": {
+          "workflows": 11,
+          "examples": [
+            ".github/workflows/build-examples.yml",
+            ".github/workflows/calibreapp-image-actions-dispatch.yml",
+            ".github/workflows/calibreapp-image-actions.yml"
+          ]
+        },
+        "tests": {
+          "testFiles": 563,
+          "hasTestDir": true,
+          "runner": "cypress"
+        },
+        "docs": {
+          "readme": "README.md",
+          "readmeChars": 23,
+          "readmeHeadings": 0
+        }
+      }
+    },
+    {
+      "repo": {
+        "slug": "appsmithorg/appsmith",
+        "name": "appsmith",
+        "description": "Platform to build admin panels, internal tools, and dashboards. Integrates with 25+ databases and any API.",
+        "stars": 41379,
+        "forks": 4862,
+        "license": "Apache-2.0",
+        "language": "TypeScript",
+        "homepage": "https://www.appsmith.com",
+        "topics": [
+          "admin-dashboard",
+          "admin-panels",
+          "app-builder",
+          "automation",
+          "crud",
+          "custom-internal",
+          "developer-tools",
+          "gui",
+          "gui-application",
+          "hacktoberfest",
+          "internal-tools",
+          "java",
+          "javascript",
+          "low-code",
+          "low-code-framework",
+          "react",
+          "self-hosted",
+          "typescript",
+          "webdevelopment",
+          "workflows"
+        ],
+        "pushedAt": "2026-12-16T12:52:12Z",
+        "htmlUrl": "https://github.com/appsmithorg/appsmith",
+        "why": [
+          "curated:low-code dashboards / internal apps"
+        ],
+        "synthetic": false
+      },
+      "tree": {
+        "fileCount": 14235,
+        "truncated": false
+      },
+      "ui": {
+        "frameworks": [
+          {
+            "name": "React",
+            "evidence": "react"
+          },
+          {
+            "name": "TypeScript",
+            "evidence": "app/client/cypress/tsconfig.json"
+          }
+        ],
+        "uiLibraries": [],
+        "charts": [
+          {
+            "name": "ECharts",
+            "evidence": "dep: echarts"
+          }
+        ],
+        "styling": [
+          {
+            "name": "Tailwind CSS",
+            "evidence": "tailwindcss"
+          },
+          {
+            "name": "styled-components",
+            "evidence": "dep: styled-components"
+          },
+          {
+            "name": "CSS Modules",
+            "evidence": "app/client/packages/design-system/ads-old/src/Tooltip/styles.module.css"
+          }
+        ],
+        "dataFetching": [
+          {
+            "name": "Redux Toolkit",
+            "evidence": "dep: @reduxjs/toolkit"
+          },
+          {
+            "name": "Axios (HTTP client)",
+            "evidence": "dep: axios"
+          }
+        ],
+        "forms": [
+          {
+            "name": "React Hook Form",
+            "evidence": "dep: react-hook-form"
+          },
+          {
+            "name": "Zod (schema validation)",
+            "evidence": "dep: zod"
+          }
+        ],
+        "languages": [
+          {
+            "name": "Python",
+            "evidence": ".github/workflows/scripts/check-workflow-expressions.py"
+          },
+          {
+            "name": "Java",
+            "evidence": "app/server/appsmith-git/src/main/java/com/appsmith/git/configurations/GitServiceConfig.java"
+          }
+        ],
+        "layoutHints": [
+          {
+            "name": "Left sidebar navigation",
+            "evidence": "app/client/packages/design-system/ads/src/Templates/Sidebar/Sidebar.stories.tsx"
+          },
+          {
+            "name": "Top bar / header shell",
+            "evidence": "app/client/packages/design-system/ads/src/Templates/EntityExplorer/ListWithHeader.tsx"
+          },
+          {
+            "name": "Dashboard route / page",
+            "evidence": "app/client/packages/design-system/ads-old/src/DisplayImageUpload/Dashboard.tsx"
+          },
+          {
+            "name": "Settings pages",
+            "evidence": "app/client/src/PluginActionEditor/components/PluginActionSettings/index.tsx"
+          },
+          {
+            "name": "Auth pages (login/signup)",
+            "evidence": "app/client/src/pages/UserAuth/index.tsx"
+          }
+        ],
+        "extensionMix": {
+          "md": 53,
+          "js": 119,
+          "yaml": 42,
+          "mdc": 15,
+          "toml": 1,
+          "editorconfig": 2,
+          "example": 9,
+          "yml": 78,
+          "json": 311,
+          "py": 6,
+          "gitignore": 6,
+          "imgbotconfig": 1,
+          "nojekyll": 1,
+          "babelrc": 1,
+          "dockerignore": 1,
+          "sh": 84,
+          "nvmrc": 1,
+          "prettierignore": 9,
+          "prettierrc": 1,
+          "sentryclirc": 1,
+          "patch": 2,
+          "cjs": 6,
+          "ts": 3404,
+          "sql": 27,
+          "txt": 21,
+          "lock": 2,
+          "png": 257,
+          "template": 2,
+          "hbs": 12,
+          "tsx": 2495,
+          "css": 116,
+          "svg": 2929,
+          "gif": 34,
+          "mjs": 7,
+          "mdx": 57,
+          "woff": 8,
+          "woff2": 77,
+          "eslintignore": 1,
+          "html": 14,
+          "gitkeep": 1,
+          "ico": 2,
+          "jpg": 6,
+          "snap": 2,
+          "xml": 33,
+          "java": 2411,
+          "properties": 31,
+          "inetaddressresolverprovider": 1,
+          "aql": 4,
+          "disabled": 1,
+          "factories": 1,
+          "config": 1,
+          "imports": 1,
+          "mov": 3,
+          "cfg": 2,
+          "dockerfile": 1,
+          "conf": 9,
+          "jsonl": 8,
+          "hurl": 11,
+          "caddyfile": 1,
+          "helmignore": 1,
+          "gotmpl": 1,
+          "tpl": 1,
+          "hcl": 1
+        }
+      },
+      "api": {
+        "styles": [
+          {
+            "name": "REST",
+            "evidence": "app/client/packages/rts/src/controllers/Ast/AstController.ts"
+          },
+          {
+            "name": "GraphQL",
+            "evidence": "dep: graphql"
+          }
+        ],
+        "auth": [],
+        "realtime": [
+          {
+            "name": "WebSocket (Socket.IO)",
+            "evidence": "app/client/cypress/patches/17288-check-socket-open.patch"
+          }
+        ],
+        "contracts": [],
+        "validation": [
+          {
+            "name": "Zod",
+            "evidence": "dep: zod"
+          }
+        ],
+        "endpointHints": [
+          "app/client/packages/rts/src/controllers/Ast/AstController.ts",
+          "app/client/packages/rts/src/controllers/BaseController.ts",
+          "app/client/packages/rts/src/controllers/Dsl/DslController.ts",
+          "app/client/packages/rts/src/controllers/healthCheck/HealthCheckController.ts",
+          "app/client/packages/rts/src/routes/ast_routes.ts"
+        ]
+      },
+      "org": {
+        "score": 91,
+        "breakdown": {
+          "layout": {
+            "score": 16,
+            "max": 20,
+            "evidence": [
+              "app/client/packages/ast/src/actionCreator/index.test.ts",
+              "app/client/packages/ast/.eslintrc.json",
+              "app/client/generators/widget/templates/component/index.js.hbs"
+            ]
+          },
+          "tooling": {
+            "score": 16,
+            "max": 20,
+            "evidence": [
+              "app/client/cypress/scripts/yarn.lock",
+              ".editorconfig",
+              "app/client/cypress/tsconfig.json",
+              ".env.example"
+            ]
+          },
+          "quality": {
+            "score": 25,
+            "max": 25,
+            "evidence": [
+              "735 test files",
+              "app/client/packages/design-system/theming/src/color/tests/DarkModeTheme.test.ts",
+              "dep: @playwright/test",
+              "64 workflows, e.g. .github/workflows/README.md"
+            ]
+          },
+          "docs": {
+            "score": 19,
+            "max": 20,
+            "evidence": [
+              "README.md",
+              "README 54343 chars",
+              "8 README headings",
+              ".github/workflows/docs/integration-tests-command.md",
+              "CONTRIBUTING.md",
+              "CODE_OF_CONDUCT.md",
+              "SECURITY.md"
+            ]
+          },
+          "hygiene": {
+            "score": 15,
+            "max": 15,
+            "evidence": [
+              "LICENSE",
+              ".gitignore",
+              ".github/ISSUE_TEMPLATE/--bug-report.yaml",
+              "homepage: https://www.appsmith.com",
+              "topics: admin-dashboard, admin-panels, app-builder, automation, crud"
+            ]
+          }
+        },
+        "signals": [
+          "Package manager: yarn",
+          "Tests present (10+ files)",
+          "Highly organized (score ≥75)"
+        ],
+        "topLevel": [
+          ".agents",
+          ".cursor",
+          ".github",
+          ".hacktron",
+          "app",
+          "contributions",
+          "deploy",
+          "docs",
+          "scripts",
+          "static"
+        ],
+        "maxDepth": 15,
+        "fileCount": 14235,
+        "packageManager": "yarn",
+        "monorepo": null,
+        "ci": {
+          "workflows": 64,
+          "examples": [
+            ".github/workflows/README.md",
+            ".github/workflows/ad-hoc-docker-image.yml",
+            ".github/workflows/build-chromatic.yml"
+          ]
+        },
+        "tests": {
+          "testFiles": 735,
+          "hasTestDir": true,
+          "runner": "@playwright/test"
+        },
+        "docs": {
+          "readme": "README.md",
+          "readmeChars": 54343,
+          "readmeHeadings": 8
+        }
+      }
+    },
+    {
+      "repo": {
+        "slug": "Budibase/budibase",
+        "name": "budibase",
+        "description": "AI agents, automations and apps that run your operations. Model agnostic.",
+        "stars": 28475,
+        "forks": 2241,
+        "license": "NOASSERTION",
+        "language": "TypeScript",
+        "homepage": "https://budibase.com",
+        "topics": [
+          "ai-agents",
+          "ai-agents-automation",
+          "ai-app-builder-free",
+          "ai-applications",
+          "case-management",
+          "crud-app",
+          "data-apps",
+          "enterprise-solutions",
+          "internal-tools",
+          "it-workflows",
+          "low-code",
+          "no-code-platform",
+          "open-source",
+          "process-automation",
+          "requests",
+          "service-management",
+          "sql-gui",
+          "workflow-apps",
+          "workflow-automation",
+          "workflow-engine"
+        ],
+        "pushedAt": "2026-12-16T15:09:01Z",
+        "htmlUrl": "https://github.com/Budibase/budibase",
+        "why": [
+          "curated:low-code dashboards / internal apps"
+        ],
+        "synthetic": false
+      },
+      "tree": {
+        "fileCount": 4815,
+        "truncated": false
+      },
+      "ui": {
+        "frameworks": [
+          {
+            "name": "Nuxt",
+            "evidence": "packages/builder/nuxt.config.js"
+          },
+          {
+            "name": "Svelte",
+            "evidence": "svelte"
+          },
+          {
+            "name": "TypeScript",
+            "evidence": "packages/backend-core/tsconfig.build.json"
+          }
+        ],
+        "uiLibraries": [],
+        "charts": [
+          {
+            "name": "Custom chart components",
+            "evidence": "charts/budibase/.helmignore"
+          }
+        ],
+        "styling": [],
+        "dataFetching": [],
+        "forms": [
+          {
+            "name": "Zod (schema validation)",
+            "evidence": "dep: zod"
+          }
+        ],
+        "languages": [],
+        "layoutHints": [
+          {
+            "name": "Left sidebar navigation",
+            "evidence": "packages/builder/src/components/settings/ModalSideBar.svelte"
+          },
+          {
+            "name": "Top bar / header shell",
+            "evidence": "packages/builder/src/components/automation/SetupPanel/BlockHeader.svelte"
+          },
+          {
+            "name": "Auth pages (login/signup)",
+            "evidence": "packages/backend-core/src/auth/index.ts"
+          }
+        ],
+        "extensionMix": {
+          "md": 46,
+          "yaml": 84,
+          "toml": 1,
+          "dockerignore": 4,
+          "gitattributes": 1,
+          "yml": 29,
+          "json": 75,
+          "gitignore": 16,
+          "nvmrc": 1,
+          "nxignore": 1,
+          "prettierignore": 1,
+          "helmignore": 1,
+          "lock": 3,
+          "gotmpl": 2,
+          "txt": 13,
+          "tpl": 2,
+          "js": 173,
+          "mjs": 9,
+          "ts": 2803,
+          "env": 2,
+          "dev": 1,
+          "ini": 3,
+          "properties": 2,
+          "args": 1,
+          "sh": 63,
+          "node": 2,
+          "conf": 8,
+          "pem": 1,
+          "html": 2,
+          "npmignore": 6,
+          "svelte": 1186,
+          "svx": 2,
+          "svench": 2,
+          "css": 7,
+          "png": 24,
+          "svg": 125,
+          "webp": 1,
+          "woff2": 9,
+          "avif": 8,
+          "ico": 1,
+          "disabled": 4,
+          "yarnrc": 2,
+          "plist": 1,
+          "icns": 1,
+          "sql": 8,
+          "hbs": 8,
+          "gz": 6,
+          "tgz": 1,
+          "gitkeep": 1,
+          "cjs": 1,
+          "keep": 1,
+          "py": 1
+        }
+      },
+      "api": {
+        "styles": [
+          {
+            "name": "REST",
+            "evidence": "packages/client/src/api/api.ts"
+          }
+        ],
+        "auth": [
+          {
+            "name": "Stateless JWT (jsonwebtoken / jose)",
+            "evidence": "dep: jsonwebtoken"
+          }
+        ],
+        "realtime": [
+          {
+            "name": "WebSocket (Socket.IO)",
+            "evidence": "packages/builder/src/stores/builder/websocket.ts"
+          }
+        ],
+        "contracts": [
+          {
+            "name": "OpenAPI / Swagger",
+            "evidence": "packages/server/specs/openapi.json"
+          }
+        ],
+        "validation": [
+          {
+            "name": "Zod",
+            "evidence": "dep: zod"
+          }
+        ],
+        "endpointHints": [
+          "packages/client/src/api/api.ts",
+          "packages/client/src/api/index.ts",
+          "packages/client/src/api/patches.ts",
+          "packages/frontend-core/src/api/agentLogs.ts",
+          "packages/frontend-core/src/api/agentRequests.ts"
+        ]
+      },
+      "org": {
+        "score": 95,
+        "breakdown": {
+          "layout": {
+            "score": 18,
+            "max": 20,
+            "evidence": [
+              "examples/microfrontend/src/App.jsx",
+              "packages/backend-core/.gitignore",
+              "packages/builder/src/components/ContextMenu.svelte",
+              "package.json"
+            ]
+          },
+          "tooling": {
+            "score": 18,
+            "max": 20,
+            "evidence": [
+              "scripts/yarn.lock",
+              "nx.json",
+              ".prettierignore",
+              "packages/backend-core/tsconfig.build.json"
+            ]
+          },
+          "quality": {
+            "score": 25,
+            "max": 25,
+            "evidence": [
+              "717 test files",
+              "charts/budibase/templates/tests/test-connection.yaml",
+              "dep: jest",
+              "19 workflows, e.g. .github/workflows/README.md"
+            ]
+          },
+          "docs": {
+            "score": 19,
+            "max": 20,
+            "evidence": [
+              "README.md",
+              "README 8395 chars",
+              "19 README headings",
+              "docs/CODE_OF_CONDUCT.md",
+              ".github/CONTRIBUTING.md",
+              ".github/CODE_OF_CONDUCT.md",
+              "SECURITY.md"
+            ]
+          },
+          "hygiene": {
+            "score": 15,
+            "max": 15,
+            "evidence": [
+              "LICENSE",
+              ".gitignore",
+              ".github/ISSUE_TEMPLATE/bug_report.md",
+              "homepage: https://budibase.com",
+              "topics: ai-agents, ai-agents-automation, ai-app-builder-free, ai-applications, case-management"
+            ]
+          }
+        },
+        "signals": [
+          "Monorepo (Nx)",
+          "Package manager: yarn",
+          "Tests present (10+ files)",
+          "Highly organized (score ≥75)"
+        ],
+        "topLevel": [
+          ".agents",
+          ".codex",
+          ".github",
+          ".husky",
+          ".oss-scanner",
+          ".vscode",
+          "charts",
+          "docs",
+          "eslint-local-rules",
+          "examples",
+          "hosting",
+          "i18n",
+          "packages",
+          "scripts"
+        ],
+        "maxDepth": 14,
+        "fileCount": 4815,
+        "packageManager": "yarn",
+        "monorepo": {
+          "name": "Nx",
+          "evidence": "nx.json"
+        },
+        "ci": {
+          "workflows": 19,
+          "examples": [
+            ".github/workflows/README.md",
+            ".github/workflows/autoupdate-automerge.yml",
+            ".github/workflows/budibase_ci.yml"
+          ]
+        },
+        "tests": {
+          "testFiles": 717,
+          "hasTestDir": true,
+          "runner": "jest"
+        },
+        "docs": {
+          "readme": "README.md",
+          "readmeChars": 8395,
+          "readmeHeadings": 19
+        }
+      }
+    },
+    {
+      "repo": {
+        "slug": "ToolJet/ToolJet",
+        "name": "ToolJet",
+        "description": "Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents. Build visually, from a prompt, or from Claude Code, Codex and Cursor over MCP 🚀",
+        "stars": 41390,
+        "forks": 5534,
+        "license": "AGPL-3.0",
+        "language": "HTML",
+        "homepage": "https://tooljet.com",
+        "topics": [
+          "ai-app-builder",
+          "docker",
+          "internal-applications",
+          "internal-project",
+          "internal-tool",
+          "internal-tools",
+          "javascript",
+          "kubernetes",
+          "low-code",
+          "low-code-development-platform",
+          "low-code-framework",
+          "no-code",
+          "nodejs",
+          "reactjs",
+          "self-hosted",
+          "typescript",
+          "web-development-tools",
+          "workflow-automation"
+        ],
+        "pushedAt": "2026-12-16T15:08:30Z",
+        "htmlUrl": "https://github.com/ToolJet/ToolJet",
+        "why": [
+          "curated:low-code dashboards / internal apps"
+        ],
+        "synthetic": false
+      },
+      "tree": {
+        "fileCount": 14443,
+        "truncated": false
+      },
+      "ui": {
+        "frameworks": [
+          {
+            "name": "React",
+            "evidence": "react"
+          },
+          {
+            "name": "TypeScript",
+            "evidence": "cli/test/tsconfig.json"
+          }
+        ],
+        "uiLibraries": [
+          {
+            "name": "shadcn/ui",
+            "evidence": "frontend/src/components/ui/Avatar/avatar.jsx"
+          }
+        ],
+        "charts": [
+          {
+            "name": "Custom chart components",
+            "evidence": "packs/antd/src/lib/ui2/charts/mapLayers.ts"
+          }
+        ],
+        "styling": [
+          {
+            "name": "Tailwind CSS",
+            "evidence": "tailwindcss"
+          },
+          {
+            "name": "Sass/SCSS",
+            "evidence": "frontend/.storybook/preview.scss"
+          },
+          {
+            "name": "CSS Modules",
+            "evidence": "frontend/src/_ui/SortableTree/TreeItem.module.css"
+          }
+        ],
+        "dataFetching": [],
+        "forms": [
+          {
+            "name": "Zod (schema validation)",
+            "evidence": "dep: zod"
+          }
+        ],
+        "languages": [],
+        "layoutHints": [
+          {
+            "name": "Left sidebar navigation",
+            "evidence": "frontend/src/AppBuilder/AppCanvas/Hooks/userRightSidebarMargin.jsx"
+          },
+          {
+            "name": "Top bar / header shell",
+            "evidence": "frontend/src/AppBuilder/AppCanvas/PageCanvasHeader.jsx"
+          },
+          {
+            "name": "Dashboard route / page",
+            "evidence": "frontend/src/modules/dashboard/index.js"
+          },
+          {
+            "name": "Settings pages",
+            "evidence": "frontend/src/AppBuilder/LeftSidebar/GlobalSettings/index.jsx"
+          },
+          {
+            "name": "Auth pages (login/signup)",
+            "evidence": "frontend/src/Oauth/index.js"
+          }
+        ],
+        "extensionMix": {
+          "md": 233,
+          "json": 706,
+          "mjs": 23,
+          "cjs": 8,
+          "sh": 36,
+          "swift": 1,
+          "yaml": 50,
+          "dockerignore": 2,
+          "editorconfig": 1,
+          "example": 6,
+          "gitattributes": 1,
+          "gitconfig": 1,
+          "yml": 48,
+          "js": 1249,
+          "gitignore": 97,
+          "gitmodules": 1,
+          "nvmrc": 1,
+          "prettierignore": 1,
+          "prettierrc": 1,
+          "slugignore": 1,
+          "version": 3,
+          "html": 79,
+          "cmd": 2,
+          "t": 47,
+          "tsx": 192,
+          "css": 40,
+          "ts": 3073,
+          "dockerfile": 17,
+          "nginx": 2,
+          "jsonl": 1,
+          "svg": 397,
+          "conf": 2,
+          "env": 1,
+          "service": 3,
+          "hcl": 2,
+          "lock": 1,
+          "dev": 3,
+          "res": 4,
+          "cfg": 1,
+          "jsx": 1872,
+          "scss": 247,
+          "csv": 170,
+          "woff2": 42,
+          "png": 43,
+          "jpg": 1,
+          "jpeg": 1,
+          "whl": 153,
+          "zip": 19,
+          "tar": 42,
+          "ttf": 38,
+          "a": 1,
+          "wasm": 1,
+          "map": 1,
+          "tsbuildinfo": 1,
+          "wav": 1,
+          "template": 1,
+          "toml": 2,
+          "patch": 1,
+          "ejs": 1,
+          "mdx": 1,
+          "gitkeep": 5,
+          "eslintignore": 2,
+          "eslintrc": 1,
+          "npmrc": 1,
+          "py": 1,
+          "hbs": 23,
+          "har": 22,
+          "xml": 1,
+          "exe": 1
+        }
+      },
+      "api": {
+        "styles": [
+          {
+            "name": "REST",
+            "evidence": "frontend/src/AppBuilder/RightSideBar/Inspector/Components/Form/handlers/columnMappingHandlers.js"
+          },
+          {
+            "name": "GraphQL",
+            "evidence": "frontend/src/AppBuilder/QueryManager/QueryEditors/Graphql/GraphqlKeyValueTabs.css"
+          }
+        ],
+        "auth": [
+          {
+            "name": "Auth/session layer (path evidence)",
+            "evidence": "cli/src/commands/auth/login.ts"
+          }
+        ],
+        "realtime": [
+          {
+            "name": "WebSocket (Socket.IO)",
+            "evidence": "socket.io-client"
+          }
+        ],
+        "contracts": [],
+        "validation": [
+          {
+            "name": "Zod",
+            "evidence": "dep: zod"
+          },
+          {
+            "name": "Joi",
+            "evidence": "dep: joi"
+          }
+        ],
+        "endpointHints": [
+          "frontend/src/AppBuilder/RightSideBar/Inspector/Components/Form/handlers/columnMappingHandlers.js",
+          "frontend/src/AppBuilder/RightSideBar/Inspector/Components/Form/handlers/index.js",
+          "frontend/src/AppBuilder/RightSideBar/Inspector/Components/Form/handlers/jsonDataHandlers.js",
+          "frontend/src/AppBuilder/RightSideBar/Inspector/Components/Form/handlers/parameterHandlers.js",
+          "frontend/src/test/msw/handlers/index.js"
+        ]
+      },
+      "org": {
+        "score": 93,
+        "breakdown": {
+          "layout": {
+            "score": 18,
+            "max": 20,
+            "evidence": [
+              "cli/src/_templates/library/code-app/app.ejs.t",
+              "cypress-tests/cypress/e2e/happyPath/platform/commonTestcases/apps/appCreate.cy.js",
+              "cypress-tests/cypress/constants/selectors/appBuilder/components/common.js",
+              "package.json"
+            ]
+          },
+          "tooling": {
+            "score": 16,
+            "max": 20,
+            "evidence": [
+              "cli/package-lock.json",
+              ".editorconfig",
+              "cli/test/tsconfig.json",
+              ".env.example"
+            ]
+          },
+          "quality": {
+            "score": 25,
+            "max": 25,
+            "evidence": [
+              "1244 test files",
+              "cli/test/commands/library/build.test.ts",
+              "dep: mocha",
+              "38 workflows, e.g. .github/workflows/ai-tests.yml"
+            ]
+          },
+          "docs": {
+            "score": 19,
+            "max": 20,
+            "evidence": [
+              "README.md",
+              "README 9810 chars",
+              "16 README headings",
+              "docs/.gitignore",
+              "CONTRIBUTING.md",
+              "CODE_OF_CONDUCT.md",
+              "SECURITY-INCIDENT-RESPONSE.md"
+            ]
+          },
+          "hygiene": {
+            "score": 15,
+            "max": 15,
+            "evidence": [
+              ".github/workflows/license-compliance.yml",
+              ".gitignore",
+              ".github/ISSUE_TEMPLATE/01_bug_report.yml",
+              "homepage: https://tooljet.com",
+              "topics: ai-app-builder, docker, internal-applications, internal-project, internal-tool"
+            ]
+          }
+        },
+        "signals": [
+          "Package manager: npm",
+          "Tests present (10+ files)",
+          "Highly organized (score ≥75)"
+        ],
+        "topLevel": [
+          ".agents",
+          ".claude",
+          ".do",
+          ".githooks",
+          ".github",
+          ".husky",
+          ".vscode",
+          "cli",
+          "cypress-tests",
+          "deploy",
+          "docker",
+          "docs",
+          "frontend",
+          "marketplace",
+          "packages",
+          "packs",
+          "plans",
+          "plugins",
+          "queryPanel",
+          "release-scripts",
+          "scripts",
+          "server",
+          "tools"
+        ],
+        "maxDepth": 15,
+        "fileCount": 14443,
+        "packageManager": "npm",
+        "monorepo": null,
+        "ci": {
+          "workflows": 38,
+          "examples": [
+            ".github/workflows/ai-tests.yml",
+            ".github/workflows/ci.yml",
+            ".github/workflows/cloud-frontend-cf-pages-prod.yml"
+          ]
+        },
+        "tests": {
+          "testFiles": 1244,
+          "hasTestDir": true,
+          "runner": "mocha"
+        },
+        "docs": {
+          "readme": "README.md",
+          "readmeChars": 9810,
+          "readmeHeadings": 16
         }
       }
     }

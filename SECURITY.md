@@ -2,8 +2,8 @@
 
 ## Supported versions
 
-Corbi is pre-release (preparing). Fixes land on the main development
-line; there are no supported release branches yet.
+Corbi is pre-release (scaffolded foundation). Fixes land on the main
+development line; there are no supported release branches yet.
 
 ## Reporting a vulnerability
 

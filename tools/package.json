@@ -1,0 +1,16 @@
+{
+  "name": "corbi-dashboard-pipeline",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Zero-dependency pipelines that benchmark top open-source dashboards for Corbi: UI/API/organization through Jakob's Law and UI behavior through Laws of UX.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "pipeline": "node bin/run-pipeline.mjs",
+    "behavior": "node bin/run-ui-behavior-pipeline.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "node --check bin/run-pipeline.mjs && node --check bin/run-ui-behavior-pipeline.mjs && node --check lib/github.mjs && node --check lib/discover.mjs && node --check lib/analyze-repo.mjs && node --check lib/detect-ui.mjs && node --check lib/detect-api.mjs && node --check lib/detect-org.mjs && node --check lib/report.mjs && node --check lib/laws-of-ux.mjs && node --check lib/detect-behavior.mjs && node --check lib/analyze-behavior.mjs && node --check lib/behavior-report.mjs"
+  }
+}

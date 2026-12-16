@@ -1,0 +1,14 @@
+{
+  "name": "corbi-rename",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Rebrand tool: rename Corbi (or any --from name) to a new project name across .agents/ skills — content, file names, and directories. Dry-run by default, reversible by swapping --from/--to.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "syntax": "node --check bin/rename.mjs && node --check lib/rename.mjs"
+  }
+}

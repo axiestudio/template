@@ -1,0 +1,38 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "env": {
+    "browser": true,
+    "node": true,
+    "builtin": true
+  },
+  "categories": {
+    "correctness": "error"
+  },
+  "jsPlugins": [
+    {
+      "name": "corbi",
+      "specifier": "./tools/oxlint/plugin.mjs"
+    }
+  ],
+  "rules": {
+    "corbi/no-comments": "error",
+    "corbi/no-backward-compat": "error",
+    "corbi/no-fallbacks": "error",
+    "corbi/ui-library-policy": "error",
+    "corbi/no-apps-directory": "error"
+  },
+  "ignorePatterns": [
+    "node_modules",
+    "dist",
+    "build",
+    ".next",
+    "coverage",
+    "tools/.cache",
+    "tools/bin",
+    "tools/lib",
+    "tools/tests",
+    "tools/config",
+    "tools/fixtures",
+    "tools/reports"
+  ]
+}

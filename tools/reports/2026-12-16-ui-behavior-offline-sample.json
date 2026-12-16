@@ -1,0 +1,1246 @@
+{
+  "generatedAt": "2026-12-16T14:04:46.291Z",
+  "law": "Laws of UX — https://lawsofux.com/",
+  "method": [
+    "OFFLINE synthetic sample (tools/fixtures/sample-behavior-repo.json) — mechanics only, not live evidence. Re-run without --offline for real data."
+  ],
+  "errors": [],
+  "sampleSize": 1,
+  "defaults": [],
+  "aggregate": {
+    "total": 1,
+    "byLaw": [
+      {
+        "slug": "aesthetic-usability-effect",
+        "title": "Aesthetic-Usability Effect",
+        "url": "https://lawsofux.com/aesthetic-usability-effect/",
+        "summary": "Users often perceive aesthetically pleasing design as design that's more usable.",
+        "items": [
+          {
+            "id": "design-tokens",
+            "law": "aesthetic-usability-effect",
+            "name": "Design token / theme system",
+            "count": 1,
+            "examples": [
+              {
+                "slug": "corbi-fixture/sample-behavior-dashboard",
+                "evidence": "src/theme/tokens.css",
+                "kind": "path"
+              }
+            ],
+            "pct": 100
+          }
+        ]
+      },
+      {
+        "slug": "choice-overload",
+        "title": "Choice Overload",
+        "url": "https://lawsofux.com/choice-overload/",
+        "summary": "People get overwhelmed when presented with a large number of options, often called paradox of choice.",
+        "items": [
+          {
+            "id": "progressive-disclosure",
+            "law": "choice-overload",
+            "name": "Progressive disclosure (accordion / collapsible / disclosure)",
+            "count": 1,
+            "examples": [
+              {
+                "slug": "corbi-fixture/sample-behavior-dashboard",
+                "evidence": "dep: @radix-ui/react-accordion",
+                "kind": "dependency"
+              }
+            ],
+            "pct": 100
+          }
+        ]
+      },
+      {
+        "slug": "chunking",
+        "title": "Chunking",
+        "url": "https://lawsofux.com/chunking/",
+        "summary": "Individual pieces of an information set are broken down and grouped into meaningful wholes.",
+        "items": [
+          {
+            "id": "pagination-virtualization",
+            "law": "chunking",
+            "name": "Pagination or virtualized lists for long data sets",
+            "count": 1,
+            "examples": [
+              {
+                "slug": "corbi-fixture/sample-behavior-dashboard",
+                "evidence": "dep: @tanstack/react-table",
+                "kind": "dependency"
+              }
+            ],
+            "pct": 100
+          }
+        ]
+      },
+      {
+        "slug": "doherty-threshold",
+        "title": "Doherty Threshold",
+        "url": "https://lawsofux.com/doherty-threshold/",
+        "summary": "Productivity soars when a computer and its users interact at a pace (<400ms) that ensures neither waits on the other.",
+        "items": [
+          {
+            "id": "motion-transitions",
+            "law": "doherty-threshold",
+            "name": "Motion / easing transitions with reduced-motion awareness",
+            "count": 1,
+            "examples": [
+              {
+                "slug": "corbi-fixture/sample-behavior-dashboard",
+                "evidence": "dep: framer-motion",
+                "kind": "dependency"
+              }
+            ],
+            "pct": 100
+          },
+          {
+            "id": "skeleton-loading",
+            "law": "doherty-threshold",
+            "name": "Skeleton loading placeholders",
+            "count": 1,
+            "examples": [
+              {
+                "slug": "corbi-fixture/sample-behavior-dashboard",
+                "evidence": "dep: react-loading-skeleton",
+                "kind": "dependency"
+              }
+            ],
+            "pct": 100
+          }
+        ]
+      },
+      {
+        "slug": "hicks-law",
+        "title": "Hick's Law",
+        "url": "https://lawsofux.com/hicks-law/",
+        "summary": "The time it takes to make a decision increases with the number and complexity of choices.",
+        "items": [
+          {
+            "id": "command-palette",
+            "law": "hicks-law",
+            "name": "Command palette / quick switcher",
+            "count": 1,
+            "examples": [
+              {
+                "slug": "corbi-fixture/sample-behavior-dashboard",
+                "evidence": "dep: cmdk",
+                "kind": "dependency"
+              }
+            ],
+            "pct": 100
+          }
+        ]
+      },
+      {
+        "slug": "law-of-pragnanz",
+        "title": "Law of Prägnanz",
+        "url": "https://lawsofux.com/law-of-pr%C3%A4gnanz/",
+        "summary": "People perceive ambiguous or complex images in the simplest form possible, requiring the least cognitive effort.",
+        "items": [
+          {
+            "id": "icon-system",
+            "law": "law-of-pragnanz",
+            "name": "Consistent icon-system dependency",
+            "count": 1,
+            "examples": [
+              {
+                "slug": "corbi-fixture/sample-behavior-dashboard",
+                "evidence": "dep: lucide-react",
+                "kind": "dependency"
+              }
+            ],
+            "pct": 100
+          }
+        ]
+      },
+      {
+        "slug": "law-of-similarity",
+        "title": "Law of Similarity",
+        "url": "https://lawsofux.com/law-of-similarity/",
+        "summary": "Elements that look similar are perceived as a complete picture, shape, or group even when separated.",
+        "items": [
+          {
+            "id": "shared-component-variants",
+            "law": "law-of-similarity",
+            "name": "Shared component variants (cva / styled / variants)",
+            "count": 1,
+            "examples": [
+              {
+                "slug": "corbi-fixture/sample-behavior-dashboard",
+                "evidence": "src/components/ui/button.tsx -> cva(",
+                "kind": "source"
+              }
+            ],
+            "pct": 100
+          }
+        ]
+      },
+      {
+        "slug": "millers-law",
+        "title": "Miller's Law",
+        "url": "https://lawsofux.com/millers-law/",
+        "summary": "The average person can keep only about seven (plus or minus two) items in working memory.",
+        "items": [
+          {
+            "id": "grouped-navigation",
+            "law": "millers-law",
+            "name": "Navigation grouped into labelled sections",
+            "count": 1,
+            "examples": [
+              {
+                "slug": "corbi-fixture/sample-behavior-dashboard",
+                "evidence": "src/components/navigation/Sidebar.tsx -> SidebarSection",
+                "kind": "source"
+              }
+            ],
+            "pct": 100
+          }
+        ]
+      },
+      {
+        "slug": "paradox-of-the-active-user",
+        "title": "Paradox of the Active User",
+        "url": "https://lawsofux.com/paradox-of-the-active-user/",
+        "summary": "Users never read manuals but start using the software immediately.",
+        "items": [
+          {
+            "id": "skippable-onboarding",
+            "law": "paradox-of-the-active-user",
+            "name": "Skippable / dismissible onboarding and hints",
+            "count": 1,
+            "examples": [
+              {
+                "slug": "corbi-fixture/sample-behavior-dashboard",
+                "evidence": "src/components/onboarding/OnboardingChecklist.tsx -> SkipForNow",
+                "kind": "source"
+              }
+            ],
+            "pct": 100
+          }
+        ]
+      },
+      {
+        "slug": "peak-end-rule",
+        "title": "Peak-End Rule",
+        "url": "https://lawsofux.com/peak-end-rule/",
+        "summary": "People judge an experience largely by its peak and its end, not the sum of every moment.",
+        "items": [
+          {
+            "id": "empty-state",
+            "law": "peak-end-rule",
+            "name": "Guided empty states with a next action",
+            "count": 1,
+            "examples": [
+              {
+                "slug": "corbi-fixture/sample-behavior-dashboard",
+                "evidence": "src/components/empty/EmptyState.tsx",
+                "kind": "path"
+              }
+            ],
+            "pct": 100
+          },
+          {
+            "id": "inline-validation",
+            "law": "peak-end-rule",
+            "name": "Inline field-level validation and error messages",
+            "count": 1,
+            "examples": [
+              {
+                "slug": "corbi-fixture/sample-behavior-dashboard",
+                "evidence": "src/components/forms/FormField.tsx",
+                "kind": "path"
+              }
+            ],
+            "pct": 100
+          },
+          {
+            "id": "toast-feedback",
+            "law": "peak-end-rule",
+            "name": "Toast / snackbar confirmation for action outcomes",
+            "count": 1,
+            "examples": [
+              {
+                "slug": "corbi-fixture/sample-behavior-dashboard",
+                "evidence": "dep: sonner",
+                "kind": "dependency"
+              }
+            ],
+            "pct": 100
+          }
+        ]
+      },
+      {
+        "slug": "postels-law",
+        "title": "Postel's Law",
+        "url": "https://lawsofux.com/postels-law/",
+        "summary": "Be liberal in what you accept and conservative in what you send.",
+        "items": [
+          {
+            "id": "input-normalization",
+            "law": "postels-law",
+            "name": "Lenient input normalization (trim / case-insensitive / parsing)",
+            "count": 1,
+            "examples": [
+              {
+                "slug": "corbi-fixture/sample-behavior-dashboard",
+                "evidence": "src/components/forms/FormField.tsx -> .trim()",
+                "kind": "source"
+              }
+            ],
+            "pct": 100
+          }
+        ]
+      },
+      {
+        "slug": "von-restorff-effect",
+        "title": "Von Restorff Effect",
+        "url": "https://lawsofux.com/von-restorff-effect/",
+        "summary": "When similar objects are present, the one that differs is most likely to be remembered.",
+        "items": [
+          {
+            "id": "primary-cta-variant",
+            "law": "von-restorff-effect",
+            "name": "Distinct primary CTA variant in the component system",
+            "count": 1,
+            "examples": [
+              {
+                "slug": "corbi-fixture/sample-behavior-dashboard",
+                "evidence": "src/components/buttons/PrimaryButton.tsx -> variant=\"primary\"",
+                "kind": "source"
+              }
+            ],
+            "pct": 100
+          },
+          {
+            "id": "active-nav-indicator",
+            "law": "von-restorff-effect",
+            "name": "Visually distinct active navigation item",
+            "count": 1,
+            "examples": [
+              {
+                "slug": "corbi-fixture/sample-behavior-dashboard",
+                "evidence": "src/components/navigation/Sidebar.tsx -> aria-current",
+                "kind": "source"
+              }
+            ],
+            "pct": 100
+          }
+        ]
+      },
+      {
+        "slug": "working-memory",
+        "title": "Working Memory",
+        "url": "https://lawsofux.com/working-memory/",
+        "summary": "A cognitive system temporarily holding and manipulating information needed for tasks.",
+        "items": [
+          {
+            "id": "persisted-preferences",
+            "law": "working-memory",
+            "name": "Persisted UI preferences (local/session storage)",
+            "count": 1,
+            "examples": [
+              {
+                "slug": "corbi-fixture/sample-behavior-dashboard",
+                "evidence": "src/components/navigation/Sidebar.tsx -> useLocalStorage",
+                "kind": "source"
+              }
+            ],
+            "pct": 100
+          }
+        ]
+      },
+      {
+        "slug": "zeigarnik-effect",
+        "title": "Zeigarnik Effect",
+        "url": "https://lawsofux.com/zeigarnik-effect/",
+        "summary": "People remember uncompleted or interrupted tasks better than completed tasks.",
+        "items": [
+          {
+            "id": "onboarding-checklist",
+            "law": "zeigarnik-effect",
+            "name": "Onboarding checklist / product tour for unfinished setup",
+            "count": 1,
+            "examples": [
+              {
+                "slug": "corbi-fixture/sample-behavior-dashboard",
+                "evidence": "dep: react-joyride",
+                "kind": "dependency"
+              }
+            ],
+            "pct": 100
+          }
+        ]
+      }
+    ],
+    "uncoveredLaws": [
+      {
+        "slug": "cognitive-bias",
+        "title": "Cognitive Bias",
+        "url": "https://lawsofux.com/cognitive-bias/",
+        "behavior": "Audit defaults, anchoring, confirmation copy, and loss framing against real user decisions.",
+        "detectorCount": 0
+      },
+      {
+        "slug": "cognitive-load",
+        "title": "Cognitive Load",
+        "url": "https://lawsofux.com/cognitive-load/",
+        "behavior": "Count decisions and fields per screen; move optional detail behind disclosure.",
+        "detectorCount": 0
+      },
+      {
+        "slug": "fittss-law",
+        "title": "Fitts's Law",
+        "url": "https://lawsofux.com/fittss-law/",
+        "behavior": "Keep primary targets large, close, and pinned where the action lives.",
+        "detectorCount": 2
+      },
+      {
+        "slug": "flow",
+        "title": "Flow",
+        "url": "https://lawsofux.com/flow/",
+        "behavior": "Remove interruptions: no blocking modals for non-critical work; preserve context.",
+        "detectorCount": 0
+      },
+      {
+        "slug": "goal-gradient-effect",
+        "title": "Goal-Gradient Effect",
+        "url": "https://lawsofux.com/goal-gradient-effect/",
+        "behavior": "Show visible step/progress toward the goal in multi-step flows.",
+        "detectorCount": 1
+      },
+      {
+        "slug": "jakobs-law",
+        "title": "Jakob's Law",
+        "url": "https://lawsofux.com/jakobs-law/",
+        "behavior": "Use learned interaction conventions: keyboard shortcuts, URL-backed view state, standard controls.",
+        "detectorCount": 2
+      },
+      {
+        "slug": "law-of-common-region",
+        "title": "Law of Common Region",
+        "url": "https://lawsofux.com/law-of-common-region/",
+        "behavior": "Bound related content in a card, panel, or widget container.",
+        "detectorCount": 1
+      },
+      {
+        "slug": "law-of-proximity",
+        "title": "Law of Proximity",
+        "url": "https://lawsofux.com/law-of-proximity/",
+        "behavior": "Spacing must express grouping; keep related controls close and unrelated ones apart.",
+        "detectorCount": 0
+      },
+      {
+        "slug": "law-of-uniform-connectedness",
+        "title": "Law of Uniform Connectedness",
+        "url": "https://lawsofux.com/law-of-uniform-connectedness/",
+        "behavior": "Use lines, shared containers, or explicit connectors; never rely on color alone.",
+        "detectorCount": 0
+      },
+      {
+        "slug": "mental-model",
+        "title": "Mental Model",
+        "url": "https://lawsofux.com/mental-model/",
+        "behavior": "Match expectation: confirm destructive actions, keep state transitions predictable.",
+        "detectorCount": 1
+      },
+      {
+        "slug": "occams-razor",
+        "title": "Occam's Razor",
+        "url": "https://lawsofux.com/occams-razor/",
+        "behavior": "Remove controls, fields, and steps that do not earn their place.",
+        "detectorCount": 0
+      },
+      {
+        "slug": "pareto-principle",
+        "title": "Pareto Principle",
+        "url": "https://lawsofux.com/pareto-principle/",
+        "behavior": "Surface the most-used actions, filters, and views as quick actions.",
+        "detectorCount": 1
+      },
+      {
+        "slug": "parkinsons-law",
+        "title": "Parkinson's Law",
+        "url": "https://lawsofux.com/parkinsons-law/",
+        "behavior": "Absorb effort: autosave, debounce, smart defaults, no unnecessary waits.",
+        "detectorCount": 1
+      },
+      {
+        "slug": "selective-attention",
+        "title": "Selective Attention",
+        "url": "https://lawsofux.com/selective-attention/",
+        "behavior": "Guide focus: one primary action, visible focus states, no competing noise.",
+        "detectorCount": 1
+      },
+      {
+        "slug": "serial-position-effect",
+        "title": "Serial Position Effect",
+        "url": "https://lawsofux.com/serial-position-effect/",
+        "behavior": "Put important destinations first and last in navigation.",
+        "detectorCount": 1
+      },
+      {
+        "slug": "teslers-law",
+        "title": "Tesler's Law",
+        "url": "https://lawsofux.com/teslers-law/",
+        "behavior": "Move unavoidable complexity into smart widgets and defaults, not the user's head.",
+        "detectorCount": 1
+      }
+    ]
+  },
+  "catalog": {
+    "laws": [
+      {
+        "slug": "aesthetic-usability-effect",
+        "title": "Aesthetic-Usability Effect",
+        "url": "https://lawsofux.com/aesthetic-usability-effect/",
+        "category": "Theory",
+        "summary": "Users often perceive aesthetically pleasing design as design that's more usable.",
+        "behavior": "Tokenized theme and consistent components make the product feel coherent enough to trust."
+      },
+      {
+        "slug": "choice-overload",
+        "title": "Choice Overload",
+        "url": "https://lawsofux.com/choice-overload/",
+        "category": "Theory",
+        "summary": "People get overwhelmed when presented with a large number of options, often called paradox of choice.",
+        "behavior": "Reduce simultaneous options: filter/search controls, progressive disclosure, presets."
+      },
+      {
+        "slug": "chunking",
+        "title": "Chunking",
+        "url": "https://lawsofux.com/chunking/",
+        "category": "Psychology",
+        "summary": "Individual pieces of an information set are broken down and grouped into meaningful wholes.",
+        "behavior": "Group long content: fieldsets/sections, pagination, virtualized lists."
+      },
+      {
+        "slug": "cognitive-bias",
+        "title": "Cognitive Bias",
+        "url": "https://lawsofux.com/cognitive-bias/",
+        "category": "Psychology",
+        "summary": "Systematic errors of thinking or judgment that influence perception and decision-making.",
+        "behavior": "Audit defaults, anchoring, confirmation copy, and loss framing against real user decisions."
+      },
+      {
+        "slug": "cognitive-load",
+        "title": "Cognitive Load",
+        "url": "https://lawsofux.com/cognitive-load/",
+        "category": "Psychology",
+        "summary": "The amount of mental resources needed to understand and interact with an interface.",
+        "behavior": "Count decisions and fields per screen; move optional detail behind disclosure."
+      },
+      {
+        "slug": "doherty-threshold",
+        "title": "Doherty Threshold",
+        "url": "https://lawsofux.com/doherty-threshold/",
+        "category": "Theory",
+        "summary": "Productivity soars when a computer and its users interact at a pace (<400ms) that ensures neither waits on the other.",
+        "behavior": "Acknowledge interactions immediately: skeletons, spinners, optimistic updates, motion."
+      },
+      {
+        "slug": "fittss-law",
+        "title": "Fitts's Law",
+        "url": "https://lawsofux.com/fittss-law/",
+        "category": "Theory",
+        "summary": "The time to acquire a target is a function of the distance to and size of the target.",
+        "behavior": "Keep primary targets large, close, and pinned where the action lives."
+      },
+      {
+        "slug": "flow",
+        "title": "Flow",
+        "url": "https://lawsofux.com/flow/",
+        "category": "Psychology",
+        "summary": "A mental state of full immersion, energized focus, and enjoyment in an activity.",
+        "behavior": "Remove interruptions: no blocking modals for non-critical work; preserve context."
+      },
+      {
+        "slug": "goal-gradient-effect",
+        "title": "Goal-Gradient Effect",
+        "url": "https://lawsofux.com/goal-gradient-effect/",
+        "category": "Theory",
+        "summary": "The tendency to approach a goal increases with proximity to the goal.",
+        "behavior": "Show visible step/progress toward the goal in multi-step flows."
+      },
+      {
+        "slug": "hicks-law",
+        "title": "Hick's Law",
+        "url": "https://lawsofux.com/hicks-law/",
+        "category": "Theory",
+        "summary": "The time it takes to make a decision increases with the number and complexity of choices.",
+        "behavior": "Cut decisions per view: command palette, searchable selects, overflow menus."
+      },
+      {
+        "slug": "jakobs-law",
+        "title": "Jakob's Law",
+        "url": "https://lawsofux.com/jakobs-law/",
+        "category": "Theory",
+        "summary": "Users spend most of their time on other sites and prefer yours to work the same way as the sites they already know.",
+        "behavior": "Use learned interaction conventions: keyboard shortcuts, URL-backed view state, standard controls."
+      },
+      {
+        "slug": "law-of-common-region",
+        "title": "Law of Common Region",
+        "url": "https://lawsofux.com/law-of-common-region/",
+        "category": "Theory",
+        "summary": "Elements sharing an area with a clearly defined boundary are perceived as a group.",
+        "behavior": "Bound related content in a card, panel, or widget container."
+      },
+      {
+        "slug": "law-of-proximity",
+        "title": "Law of Proximity",
+        "url": "https://lawsofux.com/law-of-proximity/",
+        "category": "Theory",
+        "summary": "Objects that are near each other tend to be grouped together.",
+        "behavior": "Spacing must express grouping; keep related controls close and unrelated ones apart."
+      },
+      {
+        "slug": "law-of-pragnanz",
+        "title": "Law of Prägnanz",
+        "url": "https://lawsofux.com/law-of-pr%C3%A4gnanz/",
+        "category": "Theory",
+        "summary": "People perceive ambiguous or complex images in the simplest form possible, requiring the least cognitive effort.",
+        "behavior": "Prefer simple, recognizable iconography and uncluttered forms."
+      },
+      {
+        "slug": "law-of-similarity",
+        "title": "Law of Similarity",
+        "url": "https://lawsofux.com/law-of-similarity/",
+        "category": "Theory",
+        "summary": "Elements that look similar are perceived as a complete picture, shape, or group even when separated.",
+        "behavior": "Shared component variants keep similar actions visually and behaviorally alike."
+      },
+      {
+        "slug": "law-of-uniform-connectedness",
+        "title": "Law of Uniform Connectedness",
+        "url": "https://lawsofux.com/law-of-uniform-connectedness/",
+        "category": "Theory",
+        "summary": "Elements that are visually connected are perceived as more related than elements with no connection.",
+        "behavior": "Use lines, shared containers, or explicit connectors; never rely on color alone."
+      },
+      {
+        "slug": "mental-model",
+        "title": "Mental Model",
+        "url": "https://lawsofux.com/mental-model/",
+        "category": "Psychology",
+        "summary": "A compressed model based on what users believe they know about a system and how it works.",
+        "behavior": "Match expectation: confirm destructive actions, keep state transitions predictable."
+      },
+      {
+        "slug": "millers-law",
+        "title": "Miller's Law",
+        "url": "https://lawsofux.com/millers-law/",
+        "category": "Theory",
+        "summary": "The average person can keep only about seven (plus or minus two) items in working memory.",
+        "behavior": "Chunk navigation and content into a few meaningful groups (tabs, labelled nav sections)."
+      },
+      {
+        "slug": "occams-razor",
+        "title": "Occam's Razor",
+        "url": "https://lawsofux.com/occams-razor/",
+        "category": "Theory",
+        "summary": "Among competing explanations that predict equally well, prefer the one with the fewest assumptions.",
+        "behavior": "Remove controls, fields, and steps that do not earn their place."
+      },
+      {
+        "slug": "paradox-of-the-active-user",
+        "title": "Paradox of the Active User",
+        "url": "https://lawsofux.com/paradox-of-the-active-user/",
+        "category": "Theory",
+        "summary": "Users never read manuals but start using the software immediately.",
+        "behavior": "Support immediate use: skippable onboarding, sensible starting points, no manual walls."
+      },
+      {
+        "slug": "pareto-principle",
+        "title": "Pareto Principle",
+        "url": "https://lawsofux.com/pareto-principle/",
+        "category": "Theory",
+        "summary": "Roughly 80% of effects come from 20% of causes.",
+        "behavior": "Surface the most-used actions, filters, and views as quick actions."
+      },
+      {
+        "slug": "parkinsons-law",
+        "title": "Parkinson's Law",
+        "url": "https://lawsofux.com/parkinsons-law/",
+        "category": "Theory",
+        "summary": "Any task will inflate until all available time is spent.",
+        "behavior": "Absorb effort: autosave, debounce, smart defaults, no unnecessary waits."
+      },
+      {
+        "slug": "peak-end-rule",
+        "title": "Peak-End Rule",
+        "url": "https://lawsofux.com/peak-end-rule/",
+        "category": "Theory",
+        "summary": "People judge an experience largely by its peak and its end, not the sum of every moment.",
+        "behavior": "Design endings: toast confirmations, guided empty states, inline errors, undo."
+      },
+      {
+        "slug": "postels-law",
+        "title": "Postel's Law",
+        "url": "https://lawsofux.com/postels-law/",
+        "category": "Theory",
+        "summary": "Be liberal in what you accept and conservative in what you send.",
+        "behavior": "Normalize messy input on the way in; emit strict, predictable output."
+      },
+      {
+        "slug": "selective-attention",
+        "title": "Selective Attention",
+        "url": "https://lawsofux.com/selective-attention/",
+        "category": "Psychology",
+        "summary": "People focus attention on a subset of stimuli, usually those related to their goals.",
+        "behavior": "Guide focus: one primary action, visible focus states, no competing noise."
+      },
+      {
+        "slug": "serial-position-effect",
+        "title": "Serial Position Effect",
+        "url": "https://lawsofux.com/serial-position-effect/",
+        "category": "Theory",
+        "summary": "Users best remember the first and last items in a series.",
+        "behavior": "Put important destinations first and last in navigation."
+      },
+      {
+        "slug": "teslers-law",
+        "title": "Tesler's Law",
+        "url": "https://lawsofux.com/teslers-law/",
+        "category": "Theory",
+        "summary": "Every system has irreducible complexity; the question is who absorbs it.",
+        "behavior": "Move unavoidable complexity into smart widgets and defaults, not the user's head."
+      },
+      {
+        "slug": "von-restorff-effect",
+        "title": "Von Restorff Effect",
+        "url": "https://lawsofux.com/von-restorff-effect/",
+        "category": "Theory",
+        "summary": "When similar objects are present, the one that differs is most likely to be remembered.",
+        "behavior": "Make primary actions, status badges, and active navigation visually distinct."
+      },
+      {
+        "slug": "working-memory",
+        "title": "Working Memory",
+        "url": "https://lawsofux.com/working-memory/",
+        "category": "Psychology",
+        "summary": "A cognitive system temporarily holding and manipulating information needed for tasks.",
+        "behavior": "Offload memory: tooltips/help text, persisted preferences, visible context."
+      },
+      {
+        "slug": "zeigarnik-effect",
+        "title": "Zeigarnik Effect",
+        "url": "https://lawsofux.com/zeigarnik-effect/",
+        "category": "Theory",
+        "summary": "People remember uncompleted or interrupted tasks better than completed tasks.",
+        "behavior": "Surface unfinished work: onboarding checklists, progress bars, completion prompts."
+      }
+    ],
+    "behaviors": [
+      {
+        "id": "command-palette",
+        "law": "hicks-law",
+        "name": "Command palette / quick switcher"
+      },
+      {
+        "id": "typeahead-select",
+        "law": "hicks-law",
+        "name": "Searchable typeahead / combobox selects"
+      },
+      {
+        "id": "overflow-menu",
+        "law": "hicks-law",
+        "name": "Overflow menu for secondary actions"
+      },
+      {
+        "id": "progressive-disclosure",
+        "law": "choice-overload",
+        "name": "Progressive disclosure (accordion / collapsible / disclosure)"
+      },
+      {
+        "id": "visible-filter-controls",
+        "law": "choice-overload",
+        "name": "Visible filter / search controls to narrow options"
+      },
+      {
+        "id": "presets-templates",
+        "law": "choice-overload",
+        "name": "Presets / templates to avoid blank-page choice"
+      },
+      {
+        "id": "keyboard-shortcuts",
+        "law": "jakobs-law",
+        "name": "Keyboard shortcuts for core actions"
+      },
+      {
+        "id": "url-synced-state",
+        "law": "jakobs-law",
+        "name": "URL-synced view state (filters / paging survive back button)"
+      },
+      {
+        "id": "skeleton-loading",
+        "law": "doherty-threshold",
+        "name": "Skeleton loading placeholders"
+      },
+      {
+        "id": "loading-indicator",
+        "law": "doherty-threshold",
+        "name": "Spinner / loading / busy indicators for async work"
+      },
+      {
+        "id": "optimistic-ui",
+        "law": "doherty-threshold",
+        "name": "Optimistic or deferred UI updates"
+      },
+      {
+        "id": "motion-transitions",
+        "law": "doherty-threshold",
+        "name": "Motion / easing transitions with reduced-motion awareness"
+      },
+      {
+        "id": "grouped-navigation",
+        "law": "millers-law",
+        "name": "Navigation grouped into labelled sections"
+      },
+      {
+        "id": "tabbed-content",
+        "law": "millers-law",
+        "name": "Tabs / segmented views to chunk related content"
+      },
+      {
+        "id": "pagination-virtualization",
+        "law": "chunking",
+        "name": "Pagination or virtualized lists for long data sets"
+      },
+      {
+        "id": "form-sections",
+        "law": "chunking",
+        "name": "Forms chunked into fieldsets / labelled sections"
+      },
+      {
+        "id": "touch-sized-controls",
+        "law": "fittss-law",
+        "name": "Comfortable hit areas for interactive controls"
+      },
+      {
+        "id": "pinned-action-bar",
+        "law": "fittss-law",
+        "name": "Pinned / footer action bar for primary actions"
+      },
+      {
+        "id": "toast-feedback",
+        "law": "peak-end-rule",
+        "name": "Toast / snackbar confirmation for action outcomes"
+      },
+      {
+        "id": "empty-state",
+        "law": "peak-end-rule",
+        "name": "Guided empty states with a next action"
+      },
+      {
+        "id": "inline-validation",
+        "law": "peak-end-rule",
+        "name": "Inline field-level validation and error messages"
+      },
+      {
+        "id": "undo-action",
+        "law": "peak-end-rule",
+        "name": "Undo affordance for reversible actions"
+      },
+      {
+        "id": "onboarding-checklist",
+        "law": "zeigarnik-effect",
+        "name": "Onboarding checklist / product tour for unfinished setup"
+      },
+      {
+        "id": "progress-to-goal",
+        "law": "zeigarnik-effect",
+        "name": "Progress bars / rings toward completion"
+      },
+      {
+        "id": "multi-step-wizard",
+        "law": "goal-gradient-effect",
+        "name": "Multi-step wizard with visible step progress"
+      },
+      {
+        "id": "primary-cta-variant",
+        "law": "von-restorff-effect",
+        "name": "Distinct primary CTA variant in the component system"
+      },
+      {
+        "id": "status-badges",
+        "law": "von-restorff-effect",
+        "name": "Semantic status badges / pills"
+      },
+      {
+        "id": "active-nav-indicator",
+        "law": "von-restorff-effect",
+        "name": "Visually distinct active navigation item"
+      },
+      {
+        "id": "pinned-nav-extremes",
+        "law": "serial-position-effect",
+        "name": "Key destinations anchored at start/end of navigation"
+      },
+      {
+        "id": "input-normalization",
+        "law": "postels-law",
+        "name": "Lenient input normalization (trim / case-insensitive / parsing)"
+      },
+      {
+        "id": "smart-input-widgets",
+        "law": "teslers-law",
+        "name": "Smart input widgets (date pickers, sliders, switches, comboboxes)"
+      },
+      {
+        "id": "destructive-confirm",
+        "law": "mental-model",
+        "name": "Confirmation dialog for destructive actions"
+      },
+      {
+        "id": "quick-actions",
+        "law": "pareto-principle",
+        "name": "Quick actions for the most-used operations"
+      },
+      {
+        "id": "debounced-autosave",
+        "law": "parkinsons-law",
+        "name": "Debounced inputs or autosave to absorb effort"
+      },
+      {
+        "id": "tooltips-help",
+        "law": "working-memory",
+        "name": "Tooltips / help text for unfamiliar controls"
+      },
+      {
+        "id": "persisted-preferences",
+        "law": "working-memory",
+        "name": "Persisted UI preferences (local/session storage)"
+      },
+      {
+        "id": "focus-management",
+        "law": "selective-attention",
+        "name": "Explicit focus management and visible focus states"
+      },
+      {
+        "id": "skippable-onboarding",
+        "law": "paradox-of-the-active-user",
+        "name": "Skippable / dismissible onboarding and hints"
+      },
+      {
+        "id": "design-tokens",
+        "law": "aesthetic-usability-effect",
+        "name": "Design token / theme system"
+      },
+      {
+        "id": "icon-system",
+        "law": "law-of-pragnanz",
+        "name": "Consistent icon-system dependency"
+      },
+      {
+        "id": "card-containers",
+        "law": "law-of-common-region",
+        "name": "Bounded card / panel containers group related content"
+      },
+      {
+        "id": "shared-component-variants",
+        "law": "law-of-similarity",
+        "name": "Shared component variants (cva / styled / variants)"
+      }
+    ]
+  },
+  "repos": [
+    {
+      "repo": {
+        "slug": "corbi-fixture/sample-behavior-dashboard",
+        "name": "sample-behavior-dashboard",
+        "description": "Synthetic dashboard fixture with representative UI behavior source snippets.",
+        "stars": 0,
+        "forks": 0,
+        "license": "MIT",
+        "language": "TypeScript",
+        "homepage": "https://example.invalid",
+        "topics": [
+          "dashboard",
+          "admin"
+        ],
+        "pushedAt": "2026-01-01T00:00:00Z",
+        "htmlUrl": null,
+        "why": [
+          "synthetic fixture"
+        ],
+        "synthetic": true
+      },
+      "tree": {
+        "fileCount": 16,
+        "truncated": false
+      },
+      "ui": {
+        "frameworks": [
+          {
+            "name": "React",
+            "evidence": "react"
+          },
+          {
+            "name": "TypeScript",
+            "evidence": "tsconfig.json"
+          }
+        ],
+        "uiLibraries": [
+          {
+            "name": "shadcn/ui",
+            "evidence": "src/components/ui/button.tsx"
+          },
+          {
+            "name": "Radix UI",
+            "evidence": "@radix-ui/react-accordion"
+          }
+        ],
+        "charts": [],
+        "styling": [],
+        "dataFetching": [],
+        "forms": [
+          {
+            "name": "React Hook Form",
+            "evidence": "dep: react-hook-form"
+          },
+          {
+            "name": "Zod (schema validation)",
+            "evidence": "dep: zod"
+          }
+        ],
+        "languages": [],
+        "layoutHints": [
+          {
+            "name": "Left sidebar navigation",
+            "evidence": "src/components/navigation/Sidebar.tsx"
+          }
+        ],
+        "extensionMix": {
+          "md": 1,
+          "json": 2,
+          "tsx": 9,
+          "css": 1
+        }
+      },
+      "api": {
+        "styles": [],
+        "auth": [],
+        "realtime": [],
+        "contracts": [],
+        "validation": [
+          {
+            "name": "Zod",
+            "evidence": "dep: zod"
+          }
+        ],
+        "endpointHints": []
+      },
+      "org": {
+        "score": 37,
+        "breakdown": {
+          "layout": {
+            "score": 14,
+            "max": 20,
+            "evidence": [
+              "src/components/command/CommandPalette.tsx",
+              "src/components/command/CommandPalette.tsx",
+              "max depth 4",
+              "package.json"
+            ]
+          },
+          "tooling": {
+            "score": 3,
+            "max": 20,
+            "evidence": [
+              "tsconfig.json"
+            ]
+          },
+          "quality": {
+            "score": 4,
+            "max": 25,
+            "evidence": [
+              "1 test files"
+            ]
+          },
+          "docs": {
+            "score": 9,
+            "max": 20,
+            "evidence": [
+              "README.md",
+              "docs/empty-state.mdx"
+            ]
+          },
+          "hygiene": {
+            "score": 7,
+            "max": 15,
+            "evidence": [
+              "license: MIT",
+              "homepage: https://example.invalid"
+            ]
+          }
+        },
+        "signals": [
+          "Tests present"
+        ],
+        "topLevel": [
+          "docs",
+          "e2e",
+          "src",
+          "testdata"
+        ],
+        "maxDepth": 4,
+        "fileCount": 16,
+        "packageManager": null,
+        "monorepo": null,
+        "ci": {
+          "workflows": 0,
+          "examples": []
+        },
+        "tests": {
+          "testFiles": 1,
+          "hasTestDir": false,
+          "runner": null
+        },
+        "docs": {
+          "readme": "README.md",
+          "readmeChars": 92,
+          "readmeHeadings": 1
+        }
+      },
+      "behavior": {
+        "behaviors": [
+          {
+            "id": "command-palette",
+            "law": "hicks-law",
+            "name": "Command palette / quick switcher",
+            "evidence": "dep: cmdk",
+            "kind": "dependency"
+          },
+          {
+            "id": "progressive-disclosure",
+            "law": "choice-overload",
+            "name": "Progressive disclosure (accordion / collapsible / disclosure)",
+            "evidence": "dep: @radix-ui/react-accordion",
+            "kind": "dependency"
+          },
+          {
+            "id": "skeleton-loading",
+            "law": "doherty-threshold",
+            "name": "Skeleton loading placeholders",
+            "evidence": "dep: react-loading-skeleton",
+            "kind": "dependency"
+          },
+          {
+            "id": "motion-transitions",
+            "law": "doherty-threshold",
+            "name": "Motion / easing transitions with reduced-motion awareness",
+            "evidence": "dep: framer-motion",
+            "kind": "dependency"
+          },
+          {
+            "id": "grouped-navigation",
+            "law": "millers-law",
+            "name": "Navigation grouped into labelled sections",
+            "evidence": "src/components/navigation/Sidebar.tsx -> SidebarSection",
+            "kind": "source"
+          },
+          {
+            "id": "pagination-virtualization",
+            "law": "chunking",
+            "name": "Pagination or virtualized lists for long data sets",
+            "evidence": "dep: @tanstack/react-table",
+            "kind": "dependency"
+          },
+          {
+            "id": "toast-feedback",
+            "law": "peak-end-rule",
+            "name": "Toast / snackbar confirmation for action outcomes",
+            "evidence": "dep: sonner",
+            "kind": "dependency"
+          },
+          {
+            "id": "empty-state",
+            "law": "peak-end-rule",
+            "name": "Guided empty states with a next action",
+            "evidence": "src/components/empty/EmptyState.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "inline-validation",
+            "law": "peak-end-rule",
+            "name": "Inline field-level validation and error messages",
+            "evidence": "src/components/forms/FormField.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "onboarding-checklist",
+            "law": "zeigarnik-effect",
+            "name": "Onboarding checklist / product tour for unfinished setup",
+            "evidence": "dep: react-joyride",
+            "kind": "dependency"
+          },
+          {
+            "id": "primary-cta-variant",
+            "law": "von-restorff-effect",
+            "name": "Distinct primary CTA variant in the component system",
+            "evidence": "src/components/buttons/PrimaryButton.tsx -> variant=\"primary\"",
+            "kind": "source"
+          },
+          {
+            "id": "active-nav-indicator",
+            "law": "von-restorff-effect",
+            "name": "Visually distinct active navigation item",
+            "evidence": "src/components/navigation/Sidebar.tsx -> aria-current",
+            "kind": "source"
+          },
+          {
+            "id": "input-normalization",
+            "law": "postels-law",
+            "name": "Lenient input normalization (trim / case-insensitive / parsing)",
+            "evidence": "src/components/forms/FormField.tsx -> .trim()",
+            "kind": "source"
+          },
+          {
+            "id": "persisted-preferences",
+            "law": "working-memory",
+            "name": "Persisted UI preferences (local/session storage)",
+            "evidence": "src/components/navigation/Sidebar.tsx -> useLocalStorage",
+            "kind": "source"
+          },
+          {
+            "id": "skippable-onboarding",
+            "law": "paradox-of-the-active-user",
+            "name": "Skippable / dismissible onboarding and hints",
+            "evidence": "src/components/onboarding/OnboardingChecklist.tsx -> SkipForNow",
+            "kind": "source"
+          },
+          {
+            "id": "design-tokens",
+            "law": "aesthetic-usability-effect",
+            "name": "Design token / theme system",
+            "evidence": "src/theme/tokens.css",
+            "kind": "path"
+          },
+          {
+            "id": "icon-system",
+            "law": "law-of-pragnanz",
+            "name": "Consistent icon-system dependency",
+            "evidence": "dep: lucide-react",
+            "kind": "dependency"
+          },
+          {
+            "id": "shared-component-variants",
+            "law": "law-of-similarity",
+            "name": "Shared component variants (cva / styled / variants)",
+            "evidence": "src/components/ui/button.tsx -> cva(",
+            "kind": "source"
+          }
+        ],
+        "stats": {
+          "sourceFilesAnalyzed": 10,
+          "behaviorSourcePaths": 10,
+          "filesRequested": 13,
+          "filesFetched": 13
+        }
+      }
+    }
+  ]
+}

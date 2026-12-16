@@ -1,0 +1,17 @@
+{
+  "note": "Verified seed list, used with --source curated or as fallback when GitHub search quota is exhausted. Stars are fetched live; never hard-code them here.",
+  "repos": [
+    { "slug": "grafana/grafana", "why": "observability dashboards" },
+    { "slug": "metabase/metabase", "why": "BI / analytics dashboards" },
+    { "slug": "apache/superset", "why": "BI dashboards" },
+    { "slug": "getredash/redash", "why": "BI dashboards" },
+    { "slug": "elastic/kibana", "why": "observability / analytics dashboards (very large monorepo)" },
+    { "slug": "marmelab/react-admin", "why": "admin framework" },
+    { "slug": "refinedev/refine", "why": "admin framework" },
+    { "slug": "appsmithorg/appsmith", "why": "low-code dashboards / internal apps" },
+    { "slug": "budibase/budibase", "why": "low-code dashboards / internal apps" },
+    { "slug": "ToolJet/ToolJet", "why": "low-code dashboards / internal apps" },
+    { "slug": "PanJiaChen/vue-element-admin", "why": "admin template" },
+    { "slug": "ColorlibHQ/AdminLTE", "why": "admin template" }
+  ]
+}

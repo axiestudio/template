@@ -1,0 +1,9 @@
+{
+  "perQuery": 25,
+  "queries": [
+    { "name": "topic:dashboard", "q": "topic:dashboard stars:>1000" },
+    { "name": "topic:admin-dashboard", "q": "topic:admin-dashboard stars:>1000" },
+    { "name": "topic:data-dashboard", "q": "topic:data-dashboard stars:>500" },
+    { "name": "dashboard-name", "q": "dashboard in:name,description stars:>10000" }
+  ]
+}

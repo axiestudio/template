@@ -1,0 +1,18 @@
+node_modules/
+.DS_Store
+*.log
+
+# Local tool setup / outputs
+tools/browser/.bin/
+tools/browser/artifacts/
+tools/.cache/
+
+# Build output
+dist/
+build/
+.next/
+coverage/
+
+# Secrets (examples stay tracked)
+.env
+!.env.example

@@ -1,0 +1,3234 @@
+{
+  "generatedAt": "2026-12-16T14:04:46.571Z",
+  "law": "Laws of UX — https://lawsofux.com/",
+  "method": [
+    "Source: curated; limit: 3; candidates: grafana/grafana, metabase/metabase, apache/superset.",
+    "Per repo: repo metadata, recursive tree, root + nested manifests, README, and up to 28 behavior-prioritized UI source files fetched raw and cached under tools/.cache/github.",
+    "Detectors read dependency manifests, UI path names, and fetched source content. Every behavior finding cites a dependency, path, or source match."
+  ],
+  "errors": [],
+  "sampleSize": 3,
+  "defaults": [
+    {
+      "id": "card-containers",
+      "law": "law-of-common-region",
+      "lawTitle": "Law of Common Region",
+      "name": "Bounded card / panel containers group related content",
+      "count": 3,
+      "pct": 100
+    },
+    {
+      "id": "destructive-confirm",
+      "law": "mental-model",
+      "lawTitle": "Mental Model",
+      "name": "Confirmation dialog for destructive actions",
+      "count": 3,
+      "pct": 100
+    },
+    {
+      "id": "debounced-autosave",
+      "law": "parkinsons-law",
+      "lawTitle": "Parkinson's Law",
+      "name": "Debounced inputs or autosave to absorb effort",
+      "count": 3,
+      "pct": 100
+    },
+    {
+      "id": "design-tokens",
+      "law": "aesthetic-usability-effect",
+      "lawTitle": "Aesthetic-Usability Effect",
+      "name": "Design token / theme system",
+      "count": 3,
+      "pct": 100
+    },
+    {
+      "id": "focus-management",
+      "law": "selective-attention",
+      "lawTitle": "Selective Attention",
+      "name": "Explicit focus management and visible focus states",
+      "count": 3,
+      "pct": 100
+    },
+    {
+      "id": "form-sections",
+      "law": "chunking",
+      "lawTitle": "Chunking",
+      "name": "Forms chunked into fieldsets / labelled sections",
+      "count": 3,
+      "pct": 100
+    },
+    {
+      "id": "empty-state",
+      "law": "peak-end-rule",
+      "lawTitle": "Peak-End Rule",
+      "name": "Guided empty states with a next action",
+      "count": 3,
+      "pct": 100
+    },
+    {
+      "id": "inline-validation",
+      "law": "peak-end-rule",
+      "lawTitle": "Peak-End Rule",
+      "name": "Inline field-level validation and error messages",
+      "count": 3,
+      "pct": 100
+    },
+    {
+      "id": "keyboard-shortcuts",
+      "law": "jakobs-law",
+      "lawTitle": "Jakob's Law",
+      "name": "Keyboard shortcuts for core actions",
+      "count": 3,
+      "pct": 100
+    },
+    {
+      "id": "overflow-menu",
+      "law": "hicks-law",
+      "lawTitle": "Hick's Law",
+      "name": "Overflow menu for secondary actions",
+      "count": 3,
+      "pct": 100
+    },
+    {
+      "id": "pagination-virtualization",
+      "law": "chunking",
+      "lawTitle": "Chunking",
+      "name": "Pagination or virtualized lists for long data sets",
+      "count": 3,
+      "pct": 100
+    },
+    {
+      "id": "pinned-action-bar",
+      "law": "fittss-law",
+      "lawTitle": "Fitts's Law",
+      "name": "Pinned / footer action bar for primary actions",
+      "count": 3,
+      "pct": 100
+    },
+    {
+      "id": "progressive-disclosure",
+      "law": "choice-overload",
+      "lawTitle": "Choice Overload",
+      "name": "Progressive disclosure (accordion / collapsible / disclosure)",
+      "count": 3,
+      "pct": 100
+    },
+    {
+      "id": "typeahead-select",
+      "law": "hicks-law",
+      "lawTitle": "Hick's Law",
+      "name": "Searchable typeahead / combobox selects",
+      "count": 3,
+      "pct": 100
+    },
+    {
+      "id": "status-badges",
+      "law": "von-restorff-effect",
+      "lawTitle": "Von Restorff Effect",
+      "name": "Semantic status badges / pills",
+      "count": 3,
+      "pct": 100
+    },
+    {
+      "id": "skeleton-loading",
+      "law": "doherty-threshold",
+      "lawTitle": "Doherty Threshold",
+      "name": "Skeleton loading placeholders",
+      "count": 3,
+      "pct": 100
+    },
+    {
+      "id": "smart-input-widgets",
+      "law": "teslers-law",
+      "lawTitle": "Tesler's Law",
+      "name": "Smart input widgets (date pickers, sliders, switches, comboboxes)",
+      "count": 3,
+      "pct": 100
+    },
+    {
+      "id": "loading-indicator",
+      "law": "doherty-threshold",
+      "lawTitle": "Doherty Threshold",
+      "name": "Spinner / loading / busy indicators for async work",
+      "count": 3,
+      "pct": 100
+    },
+    {
+      "id": "tabbed-content",
+      "law": "millers-law",
+      "lawTitle": "Miller's Law",
+      "name": "Tabs / segmented views to chunk related content",
+      "count": 3,
+      "pct": 100
+    },
+    {
+      "id": "toast-feedback",
+      "law": "peak-end-rule",
+      "lawTitle": "Peak-End Rule",
+      "name": "Toast / snackbar confirmation for action outcomes",
+      "count": 3,
+      "pct": 100
+    },
+    {
+      "id": "tooltips-help",
+      "law": "working-memory",
+      "lawTitle": "Working Memory",
+      "name": "Tooltips / help text for unfamiliar controls",
+      "count": 3,
+      "pct": 100
+    },
+    {
+      "id": "visible-filter-controls",
+      "law": "choice-overload",
+      "lawTitle": "Choice Overload",
+      "name": "Visible filter / search controls to narrow options",
+      "count": 3,
+      "pct": 100
+    },
+    {
+      "id": "command-palette",
+      "law": "hicks-law",
+      "lawTitle": "Hick's Law",
+      "name": "Command palette / quick switcher",
+      "count": 2,
+      "pct": 67
+    },
+    {
+      "id": "motion-transitions",
+      "law": "doherty-threshold",
+      "lawTitle": "Doherty Threshold",
+      "name": "Motion / easing transitions with reduced-motion awareness",
+      "count": 2,
+      "pct": 67
+    },
+    {
+      "id": "multi-step-wizard",
+      "law": "goal-gradient-effect",
+      "lawTitle": "Goal-Gradient Effect",
+      "name": "Multi-step wizard with visible step progress",
+      "count": 2,
+      "pct": 67
+    },
+    {
+      "id": "onboarding-checklist",
+      "law": "zeigarnik-effect",
+      "lawTitle": "Zeigarnik Effect",
+      "name": "Onboarding checklist / product tour for unfinished setup",
+      "count": 2,
+      "pct": 67
+    },
+    {
+      "id": "progress-to-goal",
+      "law": "zeigarnik-effect",
+      "lawTitle": "Zeigarnik Effect",
+      "name": "Progress bars / rings toward completion",
+      "count": 2,
+      "pct": 67
+    },
+    {
+      "id": "undo-action",
+      "law": "peak-end-rule",
+      "lawTitle": "Peak-End Rule",
+      "name": "Undo affordance for reversible actions",
+      "count": 2,
+      "pct": 67
+    }
+  ],
+  "aggregate": {
+    "total": 3,
+    "byLaw": [
+      {
+        "slug": "aesthetic-usability-effect",
+        "title": "Aesthetic-Usability Effect",
+        "url": "https://lawsofux.com/aesthetic-usability-effect/",
+        "summary": "Users often perceive aesthetically pleasing design as design that's more usable.",
+        "items": [
+          {
+            "id": "design-tokens",
+            "law": "aesthetic-usability-effect",
+            "name": "Design token / theme system",
+            "count": 3,
+            "examples": [
+              {
+                "slug": "grafana/grafana",
+                "evidence": "packages/grafana-data/src/themes/breakpoints.ts",
+                "kind": "path"
+              },
+              {
+                "slug": "metabase/metabase",
+                "evidence": "frontend/src/embedding-sdk-bundle/lib/theme/color-tuple.ts",
+                "kind": "path"
+              },
+              {
+                "slug": "apache/superset",
+                "evidence": "superset-frontend/packages/superset-core/src/theme/GlobalStyles.tsx",
+                "kind": "path"
+              }
+            ],
+            "pct": 100
+          }
+        ]
+      },
+      {
+        "slug": "choice-overload",
+        "title": "Choice Overload",
+        "url": "https://lawsofux.com/choice-overload/",
+        "summary": "People get overwhelmed when presented with a large number of options, often called paradox of choice.",
+        "items": [
+          {
+            "id": "progressive-disclosure",
+            "law": "choice-overload",
+            "name": "Progressive disclosure (accordion / collapsible / disclosure)",
+            "count": 3,
+            "examples": [
+              {
+                "slug": "grafana/grafana",
+                "evidence": "packages/grafana-ui/src/components/Segment/useExpandableLabel.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "metabase/metabase",
+                "evidence": "frontend/src/metabase/common/components/AccordionList/AccordionList.module.css",
+                "kind": "path"
+              },
+              {
+                "slug": "apache/superset",
+                "evidence": "superset-frontend/src/components/Modal/CollapsibleModalSection.tsx",
+                "kind": "path"
+              }
+            ],
+            "pct": 100
+          },
+          {
+            "id": "visible-filter-controls",
+            "law": "choice-overload",
+            "name": "Visible filter / search controls to narrow options",
+            "count": 3,
+            "examples": [
+              {
+                "slug": "grafana/grafana",
+                "evidence": "packages/grafana-ui/src/components/Table/TableNG/Filter/DateRangeFilter.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "metabase/metabase",
+                "evidence": "enterprise/frontend/src/metabase-enterprise/caching/components/StrategyEditorForQuestionsAndDashboards/CachingPoliciesFilters.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "apache/superset",
+                "evidence": "superset-frontend/plugins/plugin-chart-ag-grid-table/src/AgGridTable/components/Filter.tsx",
+                "kind": "path"
+              }
+            ],
+            "pct": 100
+          }
+        ]
+      },
+      {
+        "slug": "chunking",
+        "title": "Chunking",
+        "url": "https://lawsofux.com/chunking/",
+        "summary": "Individual pieces of an information set are broken down and grouped into meaningful wholes.",
+        "items": [
+          {
+            "id": "form-sections",
+            "law": "chunking",
+            "name": "Forms chunked into fieldsets / labelled sections",
+            "count": 3,
+            "examples": [
+              {
+                "slug": "grafana/grafana",
+                "evidence": "packages/grafana-ui/src/components/Forms/FieldSet.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "metabase/metabase",
+                "evidence": "enterprise/frontend/src/metabase-enterprise/ai-controls/pages/MetabotUsageLimitsPage/GeneralLimitsSettingsSection.module.css",
+                "kind": "path"
+              },
+              {
+                "slug": "apache/superset",
+                "evidence": "superset-frontend/src/components/Datasource/components/Fieldset/index.tsx",
+                "kind": "path"
+              }
+            ],
+            "pct": 100
+          },
+          {
+            "id": "pagination-virtualization",
+            "law": "chunking",
+            "name": "Pagination or virtualized lists for long data sets",
+            "count": 3,
+            "examples": [
+              {
+                "slug": "grafana/grafana",
+                "evidence": "dep: @tanstack/react-virtual",
+                "kind": "dependency"
+              },
+              {
+                "slug": "metabase/metabase",
+                "evidence": "dep: @tanstack/react-table",
+                "kind": "dependency"
+              },
+              {
+                "slug": "apache/superset",
+                "evidence": "dep: react-window",
+                "kind": "dependency"
+              }
+            ],
+            "pct": 100
+          }
+        ]
+      },
+      {
+        "slug": "doherty-threshold",
+        "title": "Doherty Threshold",
+        "url": "https://lawsofux.com/doherty-threshold/",
+        "summary": "Productivity soars when a computer and its users interact at a pace (<400ms) that ensures neither waits on the other.",
+        "items": [
+          {
+            "id": "skeleton-loading",
+            "law": "doherty-threshold",
+            "name": "Skeleton loading placeholders",
+            "count": 3,
+            "examples": [
+              {
+                "slug": "grafana/grafana",
+                "evidence": "dep: react-loading-skeleton",
+                "kind": "dependency"
+              },
+              {
+                "slug": "metabase/metabase",
+                "evidence": "frontend/src/metabase/common/collections/components/CompactPinnedItemCard/CompactPinnedItemCardSkeleton.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "apache/superset",
+                "evidence": "superset-frontend/packages/superset-ui-core/src/components/Skeleton/index.tsx",
+                "kind": "path"
+              }
+            ],
+            "pct": 100
+          },
+          {
+            "id": "loading-indicator",
+            "law": "doherty-threshold",
+            "name": "Spinner / loading / busy indicators for async work",
+            "count": 3,
+            "examples": [
+              {
+                "slug": "grafana/grafana",
+                "evidence": "packages/grafana-data/src/utils/withLoadingIndicator.ts",
+                "kind": "path"
+              },
+              {
+                "slug": "metabase/metabase",
+                "evidence": "enterprise/frontend/src/embedding/data-picker/DataSelectorLoading/DataSelectorLoading.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "apache/superset",
+                "evidence": "superset-frontend/packages/superset-ui-core/src/components/Loading/index.tsx",
+                "kind": "path"
+              }
+            ],
+            "pct": 100
+          },
+          {
+            "id": "motion-transitions",
+            "law": "doherty-threshold",
+            "name": "Motion / easing transitions with reduced-motion awareness",
+            "count": 2,
+            "examples": [
+              {
+                "slug": "grafana/grafana",
+                "evidence": "dep: react-transition-group",
+                "kind": "dependency"
+              },
+              {
+                "slug": "metabase/metabase",
+                "evidence": "dep: react-transition-group",
+                "kind": "dependency"
+              }
+            ],
+            "pct": 67
+          }
+        ]
+      },
+      {
+        "slug": "fittss-law",
+        "title": "Fitts's Law",
+        "url": "https://lawsofux.com/fittss-law/",
+        "summary": "The time to acquire a target is a function of the distance to and size of the target.",
+        "items": [
+          {
+            "id": "pinned-action-bar",
+            "law": "fittss-law",
+            "name": "Pinned / footer action bar for primary actions",
+            "count": 3,
+            "examples": [
+              {
+                "slug": "grafana/grafana",
+                "evidence": "public/app/features/home/FooterActions.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "metabase/metabase",
+                "evidence": "frontend/src/metabase/common/components/FormFooter/FormFooter.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "apache/superset",
+                "evidence": "superset-frontend/src/dashboard/components/nativeFilters/ConfigModal/ModalFooter.tsx",
+                "kind": "path"
+              }
+            ],
+            "pct": 100
+          }
+        ]
+      },
+      {
+        "slug": "goal-gradient-effect",
+        "title": "Goal-Gradient Effect",
+        "url": "https://lawsofux.com/goal-gradient-effect/",
+        "summary": "The tendency to approach a goal increases with proximity to the goal.",
+        "items": [
+          {
+            "id": "multi-step-wizard",
+            "law": "goal-gradient-effect",
+            "name": "Multi-step wizard with visible step progress",
+            "count": 2,
+            "examples": [
+              {
+                "slug": "grafana/grafana",
+                "evidence": "public/app/features/alerting/unified/components/import-to-gma/Wizard/NextButton.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "metabase/metabase",
+                "evidence": "frontend/src/embedding-sdk-bundle/components/private/util/MultiStepPopover/MultiStepPopover.tsx",
+                "kind": "path"
+              }
+            ],
+            "pct": 67
+          }
+        ]
+      },
+      {
+        "slug": "hicks-law",
+        "title": "Hick's Law",
+        "url": "https://lawsofux.com/hicks-law/",
+        "summary": "The time it takes to make a decision increases with the number and complexity of choices.",
+        "items": [
+          {
+            "id": "overflow-menu",
+            "law": "hicks-law",
+            "name": "Overflow menu for secondary actions",
+            "count": 3,
+            "examples": [
+              {
+                "slug": "grafana/grafana",
+                "evidence": "packages/grafana-flamegraph/src/FlameGraph/FlameGraphContextMenu.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "metabase/metabase",
+                "evidence": "enterprise/frontend/src/metabase-enterprise/data-apps/data-studio/components/DataAppMoreMenu/DataAppMoreMenu.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "apache/superset",
+                "evidence": "superset-frontend/packages/superset-ui-chart-controls/src/components/Dropdown.tsx",
+                "kind": "path"
+              }
+            ],
+            "pct": 100
+          },
+          {
+            "id": "typeahead-select",
+            "law": "hicks-law",
+            "name": "Searchable typeahead / combobox selects",
+            "count": 3,
+            "examples": [
+              {
+                "slug": "grafana/grafana",
+                "evidence": "dep: downshift",
+                "kind": "dependency"
+              },
+              {
+                "slug": "metabase/metabase",
+                "evidence": "enterprise/frontend/src/metabase-enterprise/data-apps/data-studio/pages/DataAppPermissionsPage/AddDataAppGroupsModal/AddDataAppsGroupsCombobox.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "apache/superset",
+                "evidence": "superset-frontend/packages/superset-ui-core/src/components/AutoComplete/index.tsx",
+                "kind": "path"
+              }
+            ],
+            "pct": 100
+          },
+          {
+            "id": "command-palette",
+            "law": "hicks-law",
+            "name": "Command palette / quick switcher",
+            "count": 2,
+            "examples": [
+              {
+                "slug": "grafana/grafana",
+                "evidence": "dep: kbar",
+                "kind": "dependency"
+              },
+              {
+                "slug": "metabase/metabase",
+                "evidence": "dep: kbar",
+                "kind": "dependency"
+              }
+            ],
+            "pct": 67
+          }
+        ]
+      },
+      {
+        "slug": "jakobs-law",
+        "title": "Jakob's Law",
+        "url": "https://lawsofux.com/jakobs-law/",
+        "summary": "Users spend most of their time on other sites and prefer yours to work the same way as the sites they already know.",
+        "items": [
+          {
+            "id": "keyboard-shortcuts",
+            "law": "jakobs-law",
+            "name": "Keyboard shortcuts for core actions",
+            "count": 3,
+            "examples": [
+              {
+                "slug": "grafana/grafana",
+                "evidence": "dep: is-hotkey",
+                "kind": "dependency"
+              },
+              {
+                "slug": "metabase/metabase",
+                "evidence": "dep: tinykeys",
+                "kind": "dependency"
+              },
+              {
+                "slug": "apache/superset",
+                "evidence": "dep: mousetrap",
+                "kind": "dependency"
+              }
+            ],
+            "pct": 100
+          },
+          {
+            "id": "url-synced-state",
+            "law": "jakobs-law",
+            "name": "URL-synced view state (filters / paging survive back button)",
+            "count": 1,
+            "examples": [
+              {
+                "slug": "apache/superset",
+                "evidence": "superset-frontend/src/explore/components/controls/FilterControl/AdhocFilterEditPopoverSimpleTabContent/useAdvancedDataTypes.ts -> queryParams",
+                "kind": "source"
+              }
+            ],
+            "pct": 33
+          }
+        ]
+      },
+      {
+        "slug": "law-of-common-region",
+        "title": "Law of Common Region",
+        "url": "https://lawsofux.com/law-of-common-region/",
+        "summary": "Elements sharing an area with a clearly defined boundary are perceived as a group.",
+        "items": [
+          {
+            "id": "card-containers",
+            "law": "law-of-common-region",
+            "name": "Bounded card / panel containers group related content",
+            "count": 3,
+            "examples": [
+              {
+                "slug": "grafana/grafana",
+                "evidence": "packages/grafana-ui/src/components/Card/Card.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "metabase/metabase",
+                "evidence": "frontend/src/metabase/admin/settings/components/widgets/CurrencyFormattingSection.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "apache/superset",
+                "evidence": "superset-frontend/packages/superset-ui-core/src/components/Card/index.tsx",
+                "kind": "path"
+              }
+            ],
+            "pct": 100
+          }
+        ]
+      },
+      {
+        "slug": "mental-model",
+        "title": "Mental Model",
+        "url": "https://lawsofux.com/mental-model/",
+        "summary": "A compressed model based on what users believe they know about a system and how it works.",
+        "items": [
+          {
+            "id": "destructive-confirm",
+            "law": "mental-model",
+            "name": "Confirmation dialog for destructive actions",
+            "count": 3,
+            "examples": [
+              {
+                "slug": "grafana/grafana",
+                "evidence": "packages/grafana-sql/src/components/ConfirmModal.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "metabase/metabase",
+                "evidence": "enterprise/frontend/src/metabase-enterprise/monitor/content-diagnostics/components/ContentDiagnosticsBulkActionsBar/use-bulk-trash-confirmation.ts",
+                "kind": "path"
+              },
+              {
+                "slug": "apache/superset",
+                "evidence": "superset-frontend/packages/superset-ui-core/src/components/ConfirmModal/index.tsx",
+                "kind": "path"
+              }
+            ],
+            "pct": 100
+          }
+        ]
+      },
+      {
+        "slug": "millers-law",
+        "title": "Miller's Law",
+        "url": "https://lawsofux.com/millers-law/",
+        "summary": "The average person can keep only about seven (plus or minus two) items in working memory.",
+        "items": [
+          {
+            "id": "tabbed-content",
+            "law": "millers-law",
+            "name": "Tabs / segmented views to chunk related content",
+            "count": 3,
+            "examples": [
+              {
+                "slug": "grafana/grafana",
+                "evidence": "packages/grafana-ui/src/components/Tabs/Counter.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "metabase/metabase",
+                "evidence": "frontend/src/metabase/common/components/Tab/TabContext.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "apache/superset",
+                "evidence": "superset-frontend/packages/superset-ui-core/src/components/Tabs/Tabs.tsx",
+                "kind": "path"
+              }
+            ],
+            "pct": 100
+          }
+        ]
+      },
+      {
+        "slug": "parkinsons-law",
+        "title": "Parkinson's Law",
+        "url": "https://lawsofux.com/parkinsons-law/",
+        "summary": "Any task will inflate until all available time is spent.",
+        "items": [
+          {
+            "id": "debounced-autosave",
+            "law": "parkinsons-law",
+            "name": "Debounced inputs or autosave to absorb effort",
+            "count": 3,
+            "examples": [
+              {
+                "slug": "grafana/grafana",
+                "evidence": "dep: debounce-promise",
+                "kind": "dependency"
+              },
+              {
+                "slug": "metabase/metabase",
+                "evidence": "dep: lodash.debounce",
+                "kind": "dependency"
+              },
+              {
+                "slug": "apache/superset",
+                "evidence": "superset-frontend/src/explore/components/controls/FilterControl/AdhocFilterEditPopoverSimpleTabContent/useAdvancedDataTypes.ts -> debounce",
+                "kind": "source"
+              }
+            ],
+            "pct": 100
+          }
+        ]
+      },
+      {
+        "slug": "peak-end-rule",
+        "title": "Peak-End Rule",
+        "url": "https://lawsofux.com/peak-end-rule/",
+        "summary": "People judge an experience largely by its peak and its end, not the sum of every moment.",
+        "items": [
+          {
+            "id": "empty-state",
+            "law": "peak-end-rule",
+            "name": "Guided empty states with a next action",
+            "count": 3,
+            "examples": [
+              {
+                "slug": "grafana/grafana",
+                "evidence": "packages/grafana-ui/src/components/EmptyState/EmptyState.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "metabase/metabase",
+                "evidence": "enterprise/frontend/src/embedding-sdk-ee/metabot/MetabotQuestionEmptyState.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "apache/superset",
+                "evidence": "superset-frontend/packages/superset-ui-core/src/chart/components/NoResultsComponent.tsx",
+                "kind": "path"
+              }
+            ],
+            "pct": 100
+          },
+          {
+            "id": "inline-validation",
+            "law": "peak-end-rule",
+            "name": "Inline field-level validation and error messages",
+            "count": 3,
+            "examples": [
+              {
+                "slug": "grafana/grafana",
+                "evidence": "packages/grafana-ui/src/components/FormField/FormField.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "metabase/metabase",
+                "evidence": "frontend/src/metabase/actions/components/ActionFormFieldWidget/ActionFormFieldWidget.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "apache/superset",
+                "evidence": "superset-frontend/src/components/Modal/ModalFormField.tsx",
+                "kind": "path"
+              }
+            ],
+            "pct": 100
+          },
+          {
+            "id": "toast-feedback",
+            "law": "peak-end-rule",
+            "name": "Toast / snackbar confirmation for action outcomes",
+            "count": 3,
+            "examples": [
+              {
+                "slug": "grafana/grafana",
+                "evidence": "packages/grafana-ui/src/components/InlineToast/InlineToast.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "metabase/metabase",
+                "evidence": "enterprise/frontend/src/metabase-enterprise/custom_viz/utils/unavailable-toast.ts",
+                "kind": "path"
+              },
+              {
+                "slug": "apache/superset",
+                "evidence": "superset-frontend/src/components/MessageToasts/Toast.tsx",
+                "kind": "path"
+              }
+            ],
+            "pct": 100
+          },
+          {
+            "id": "undo-action",
+            "law": "peak-end-rule",
+            "name": "Undo affordance for reversible actions",
+            "count": 2,
+            "examples": [
+              {
+                "slug": "metabase/metabase",
+                "evidence": "dep: redux-undo",
+                "kind": "dependency"
+              },
+              {
+                "slug": "apache/superset",
+                "evidence": "dep: redux-undo",
+                "kind": "dependency"
+              }
+            ],
+            "pct": 67
+          }
+        ]
+      },
+      {
+        "slug": "postels-law",
+        "title": "Postel's Law",
+        "url": "https://lawsofux.com/postels-law/",
+        "summary": "Be liberal in what you accept and conservative in what you send.",
+        "items": [
+          {
+            "id": "input-normalization",
+            "law": "postels-law",
+            "name": "Lenient input normalization (trim / case-insensitive / parsing)",
+            "count": 1,
+            "examples": [
+              {
+                "slug": "apache/superset",
+                "evidence": "superset-frontend/src/features/databases/DatabaseModal/DatabaseConnectionForm/EmbeddedCredentialsField.tsx -> .trim()",
+                "kind": "source"
+              }
+            ],
+            "pct": 33
+          }
+        ]
+      },
+      {
+        "slug": "selective-attention",
+        "title": "Selective Attention",
+        "url": "https://lawsofux.com/selective-attention/",
+        "summary": "People focus attention on a subset of stimuli, usually those related to their goals.",
+        "items": [
+          {
+            "id": "focus-management",
+            "law": "selective-attention",
+            "name": "Explicit focus management and visible focus states",
+            "count": 3,
+            "examples": [
+              {
+                "slug": "grafana/grafana",
+                "evidence": "dep: @react-aria/focus",
+                "kind": "dependency"
+              },
+              {
+                "slug": "metabase/metabase",
+                "evidence": "enterprise/frontend/src/metabase-enterprise/security_center/advisories/NotificationChannelConfigModal/EmailChannelCard/EmailChannelCard.tsx -> autoFocus",
+                "kind": "source"
+              },
+              {
+                "slug": "apache/superset",
+                "evidence": "superset-frontend/src/explore/components/controls/FilterControl/AdhocFilterEditPopoverSimpleTabContent/index.tsx -> autoFocus",
+                "kind": "source"
+              }
+            ],
+            "pct": 100
+          }
+        ]
+      },
+      {
+        "slug": "teslers-law",
+        "title": "Tesler's Law",
+        "url": "https://lawsofux.com/teslers-law/",
+        "summary": "Every system has irreducible complexity; the question is who absorbs it.",
+        "items": [
+          {
+            "id": "smart-input-widgets",
+            "law": "teslers-law",
+            "name": "Smart input widgets (date pickers, sliders, switches, comboboxes)",
+            "count": 3,
+            "examples": [
+              {
+                "slug": "grafana/grafana",
+                "evidence": "dep: react-calendar",
+                "kind": "dependency"
+              },
+              {
+                "slug": "metabase/metabase",
+                "evidence": "dep: @mantine/dates",
+                "kind": "dependency"
+              },
+              {
+                "slug": "apache/superset",
+                "evidence": "superset-frontend/packages/superset-ui-core/src/components/ColorPicker/index.tsx",
+                "kind": "path"
+              }
+            ],
+            "pct": 100
+          }
+        ]
+      },
+      {
+        "slug": "von-restorff-effect",
+        "title": "Von Restorff Effect",
+        "url": "https://lawsofux.com/von-restorff-effect/",
+        "summary": "When similar objects are present, the one that differs is most likely to be remembered.",
+        "items": [
+          {
+            "id": "status-badges",
+            "law": "von-restorff-effect",
+            "name": "Semantic status badges / pills",
+            "count": 3,
+            "examples": [
+              {
+                "slug": "grafana/grafana",
+                "evidence": "packages/grafana-alerting/src/grafana/matchers/components/MatcherBadge.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "metabase/metabase",
+                "evidence": "enterprise/frontend/src/metabase-enterprise/permission_preview/components/AttributeChip.module.css",
+                "kind": "path"
+              },
+              {
+                "slug": "apache/superset",
+                "evidence": "superset-frontend/packages/superset-ui-core/src/components/Badge/index.tsx",
+                "kind": "path"
+              }
+            ],
+            "pct": 100
+          }
+        ]
+      },
+      {
+        "slug": "working-memory",
+        "title": "Working Memory",
+        "url": "https://lawsofux.com/working-memory/",
+        "summary": "A cognitive system temporarily holding and manipulating information needed for tasks.",
+        "items": [
+          {
+            "id": "tooltips-help",
+            "law": "working-memory",
+            "name": "Tooltips / help text for unfamiliar controls",
+            "count": 3,
+            "examples": [
+              {
+                "slug": "grafana/grafana",
+                "evidence": "packages/grafana-flamegraph/src/FlameGraph/FlameGraphTooltip.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "metabase/metabase",
+                "evidence": "enterprise/frontend/src/metabase-enterprise/ai-controls/pages/MetabotUsageLimitsPage/GroupLimitsSettingsSection/GroupLimitsTab/AllUsersHigherAccessTooltipIcon.module.css",
+                "kind": "path"
+              },
+              {
+                "slug": "apache/superset",
+                "evidence": "superset-frontend/packages/superset-core/src/components/Tooltip/index.tsx",
+                "kind": "path"
+              }
+            ],
+            "pct": 100
+          }
+        ]
+      },
+      {
+        "slug": "zeigarnik-effect",
+        "title": "Zeigarnik Effect",
+        "url": "https://lawsofux.com/zeigarnik-effect/",
+        "summary": "People remember uncompleted or interrupted tasks better than completed tasks.",
+        "items": [
+          {
+            "id": "onboarding-checklist",
+            "law": "zeigarnik-effect",
+            "name": "Onboarding checklist / product tour for unfinished setup",
+            "count": 2,
+            "examples": [
+              {
+                "slug": "grafana/grafana",
+                "evidence": "public/app/features/alerting/unified/home/GettingStarted.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "metabase/metabase",
+                "evidence": "enterprise/frontend/src/metabase-enterprise/tenants/components/CreateTenantsOnboardingStep/CreateTenantsOnboardingStep.module.css",
+                "kind": "path"
+              }
+            ],
+            "pct": 67
+          },
+          {
+            "id": "progress-to-goal",
+            "law": "zeigarnik-effect",
+            "name": "Progress bars / rings toward completion",
+            "count": 2,
+            "examples": [
+              {
+                "slug": "metabase/metabase",
+                "evidence": "frontend/src/metabase/ui/components/feedback/Progress/Progress.config.tsx",
+                "kind": "path"
+              },
+              {
+                "slug": "apache/superset",
+                "evidence": "superset-frontend/packages/superset-ui-core/src/components/Progress/index.tsx",
+                "kind": "path"
+              }
+            ],
+            "pct": 67
+          }
+        ]
+      }
+    ],
+    "uncoveredLaws": [
+      {
+        "slug": "cognitive-bias",
+        "title": "Cognitive Bias",
+        "url": "https://lawsofux.com/cognitive-bias/",
+        "behavior": "Audit defaults, anchoring, confirmation copy, and loss framing against real user decisions.",
+        "detectorCount": 0
+      },
+      {
+        "slug": "cognitive-load",
+        "title": "Cognitive Load",
+        "url": "https://lawsofux.com/cognitive-load/",
+        "behavior": "Count decisions and fields per screen; move optional detail behind disclosure.",
+        "detectorCount": 0
+      },
+      {
+        "slug": "flow",
+        "title": "Flow",
+        "url": "https://lawsofux.com/flow/",
+        "behavior": "Remove interruptions: no blocking modals for non-critical work; preserve context.",
+        "detectorCount": 0
+      },
+      {
+        "slug": "law-of-proximity",
+        "title": "Law of Proximity",
+        "url": "https://lawsofux.com/law-of-proximity/",
+        "behavior": "Spacing must express grouping; keep related controls close and unrelated ones apart.",
+        "detectorCount": 0
+      },
+      {
+        "slug": "law-of-pragnanz",
+        "title": "Law of Prägnanz",
+        "url": "https://lawsofux.com/law-of-pr%C3%A4gnanz/",
+        "behavior": "Prefer simple, recognizable iconography and uncluttered forms.",
+        "detectorCount": 1
+      },
+      {
+        "slug": "law-of-similarity",
+        "title": "Law of Similarity",
+        "url": "https://lawsofux.com/law-of-similarity/",
+        "behavior": "Shared component variants keep similar actions visually and behaviorally alike.",
+        "detectorCount": 1
+      },
+      {
+        "slug": "law-of-uniform-connectedness",
+        "title": "Law of Uniform Connectedness",
+        "url": "https://lawsofux.com/law-of-uniform-connectedness/",
+        "behavior": "Use lines, shared containers, or explicit connectors; never rely on color alone.",
+        "detectorCount": 0
+      },
+      {
+        "slug": "occams-razor",
+        "title": "Occam's Razor",
+        "url": "https://lawsofux.com/occams-razor/",
+        "behavior": "Remove controls, fields, and steps that do not earn their place.",
+        "detectorCount": 0
+      },
+      {
+        "slug": "paradox-of-the-active-user",
+        "title": "Paradox of the Active User",
+        "url": "https://lawsofux.com/paradox-of-the-active-user/",
+        "behavior": "Support immediate use: skippable onboarding, sensible starting points, no manual walls.",
+        "detectorCount": 1
+      },
+      {
+        "slug": "pareto-principle",
+        "title": "Pareto Principle",
+        "url": "https://lawsofux.com/pareto-principle/",
+        "behavior": "Surface the most-used actions, filters, and views as quick actions.",
+        "detectorCount": 1
+      },
+      {
+        "slug": "serial-position-effect",
+        "title": "Serial Position Effect",
+        "url": "https://lawsofux.com/serial-position-effect/",
+        "behavior": "Put important destinations first and last in navigation.",
+        "detectorCount": 1
+      }
+    ]
+  },
+  "catalog": {
+    "laws": [
+      {
+        "slug": "aesthetic-usability-effect",
+        "title": "Aesthetic-Usability Effect",
+        "url": "https://lawsofux.com/aesthetic-usability-effect/",
+        "category": "Theory",
+        "summary": "Users often perceive aesthetically pleasing design as design that's more usable.",
+        "behavior": "Tokenized theme and consistent components make the product feel coherent enough to trust."
+      },
+      {
+        "slug": "choice-overload",
+        "title": "Choice Overload",
+        "url": "https://lawsofux.com/choice-overload/",
+        "category": "Theory",
+        "summary": "People get overwhelmed when presented with a large number of options, often called paradox of choice.",
+        "behavior": "Reduce simultaneous options: filter/search controls, progressive disclosure, presets."
+      },
+      {
+        "slug": "chunking",
+        "title": "Chunking",
+        "url": "https://lawsofux.com/chunking/",
+        "category": "Psychology",
+        "summary": "Individual pieces of an information set are broken down and grouped into meaningful wholes.",
+        "behavior": "Group long content: fieldsets/sections, pagination, virtualized lists."
+      },
+      {
+        "slug": "cognitive-bias",
+        "title": "Cognitive Bias",
+        "url": "https://lawsofux.com/cognitive-bias/",
+        "category": "Psychology",
+        "summary": "Systematic errors of thinking or judgment that influence perception and decision-making.",
+        "behavior": "Audit defaults, anchoring, confirmation copy, and loss framing against real user decisions."
+      },
+      {
+        "slug": "cognitive-load",
+        "title": "Cognitive Load",
+        "url": "https://lawsofux.com/cognitive-load/",
+        "category": "Psychology",
+        "summary": "The amount of mental resources needed to understand and interact with an interface.",
+        "behavior": "Count decisions and fields per screen; move optional detail behind disclosure."
+      },
+      {
+        "slug": "doherty-threshold",
+        "title": "Doherty Threshold",
+        "url": "https://lawsofux.com/doherty-threshold/",
+        "category": "Theory",
+        "summary": "Productivity soars when a computer and its users interact at a pace (<400ms) that ensures neither waits on the other.",
+        "behavior": "Acknowledge interactions immediately: skeletons, spinners, optimistic updates, motion."
+      },
+      {
+        "slug": "fittss-law",
+        "title": "Fitts's Law",
+        "url": "https://lawsofux.com/fittss-law/",
+        "category": "Theory",
+        "summary": "The time to acquire a target is a function of the distance to and size of the target.",
+        "behavior": "Keep primary targets large, close, and pinned where the action lives."
+      },
+      {
+        "slug": "flow",
+        "title": "Flow",
+        "url": "https://lawsofux.com/flow/",
+        "category": "Psychology",
+        "summary": "A mental state of full immersion, energized focus, and enjoyment in an activity.",
+        "behavior": "Remove interruptions: no blocking modals for non-critical work; preserve context."
+      },
+      {
+        "slug": "goal-gradient-effect",
+        "title": "Goal-Gradient Effect",
+        "url": "https://lawsofux.com/goal-gradient-effect/",
+        "category": "Theory",
+        "summary": "The tendency to approach a goal increases with proximity to the goal.",
+        "behavior": "Show visible step/progress toward the goal in multi-step flows."
+      },
+      {
+        "slug": "hicks-law",
+        "title": "Hick's Law",
+        "url": "https://lawsofux.com/hicks-law/",
+        "category": "Theory",
+        "summary": "The time it takes to make a decision increases with the number and complexity of choices.",
+        "behavior": "Cut decisions per view: command palette, searchable selects, overflow menus."
+      },
+      {
+        "slug": "jakobs-law",
+        "title": "Jakob's Law",
+        "url": "https://lawsofux.com/jakobs-law/",
+        "category": "Theory",
+        "summary": "Users spend most of their time on other sites and prefer yours to work the same way as the sites they already know.",
+        "behavior": "Use learned interaction conventions: keyboard shortcuts, URL-backed view state, standard controls."
+      },
+      {
+        "slug": "law-of-common-region",
+        "title": "Law of Common Region",
+        "url": "https://lawsofux.com/law-of-common-region/",
+        "category": "Theory",
+        "summary": "Elements sharing an area with a clearly defined boundary are perceived as a group.",
+        "behavior": "Bound related content in a card, panel, or widget container."
+      },
+      {
+        "slug": "law-of-proximity",
+        "title": "Law of Proximity",
+        "url": "https://lawsofux.com/law-of-proximity/",
+        "category": "Theory",
+        "summary": "Objects that are near each other tend to be grouped together.",
+        "behavior": "Spacing must express grouping; keep related controls close and unrelated ones apart."
+      },
+      {
+        "slug": "law-of-pragnanz",
+        "title": "Law of Prägnanz",
+        "url": "https://lawsofux.com/law-of-pr%C3%A4gnanz/",
+        "category": "Theory",
+        "summary": "People perceive ambiguous or complex images in the simplest form possible, requiring the least cognitive effort.",
+        "behavior": "Prefer simple, recognizable iconography and uncluttered forms."
+      },
+      {
+        "slug": "law-of-similarity",
+        "title": "Law of Similarity",
+        "url": "https://lawsofux.com/law-of-similarity/",
+        "category": "Theory",
+        "summary": "Elements that look similar are perceived as a complete picture, shape, or group even when separated.",
+        "behavior": "Shared component variants keep similar actions visually and behaviorally alike."
+      },
+      {
+        "slug": "law-of-uniform-connectedness",
+        "title": "Law of Uniform Connectedness",
+        "url": "https://lawsofux.com/law-of-uniform-connectedness/",
+        "category": "Theory",
+        "summary": "Elements that are visually connected are perceived as more related than elements with no connection.",
+        "behavior": "Use lines, shared containers, or explicit connectors; never rely on color alone."
+      },
+      {
+        "slug": "mental-model",
+        "title": "Mental Model",
+        "url": "https://lawsofux.com/mental-model/",
+        "category": "Psychology",
+        "summary": "A compressed model based on what users believe they know about a system and how it works.",
+        "behavior": "Match expectation: confirm destructive actions, keep state transitions predictable."
+      },
+      {
+        "slug": "millers-law",
+        "title": "Miller's Law",
+        "url": "https://lawsofux.com/millers-law/",
+        "category": "Theory",
+        "summary": "The average person can keep only about seven (plus or minus two) items in working memory.",
+        "behavior": "Chunk navigation and content into a few meaningful groups (tabs, labelled nav sections)."
+      },
+      {
+        "slug": "occams-razor",
+        "title": "Occam's Razor",
+        "url": "https://lawsofux.com/occams-razor/",
+        "category": "Theory",
+        "summary": "Among competing explanations that predict equally well, prefer the one with the fewest assumptions.",
+        "behavior": "Remove controls, fields, and steps that do not earn their place."
+      },
+      {
+        "slug": "paradox-of-the-active-user",
+        "title": "Paradox of the Active User",
+        "url": "https://lawsofux.com/paradox-of-the-active-user/",
+        "category": "Theory",
+        "summary": "Users never read manuals but start using the software immediately.",
+        "behavior": "Support immediate use: skippable onboarding, sensible starting points, no manual walls."
+      },
+      {
+        "slug": "pareto-principle",
+        "title": "Pareto Principle",
+        "url": "https://lawsofux.com/pareto-principle/",
+        "category": "Theory",
+        "summary": "Roughly 80% of effects come from 20% of causes.",
+        "behavior": "Surface the most-used actions, filters, and views as quick actions."
+      },
+      {
+        "slug": "parkinsons-law",
+        "title": "Parkinson's Law",
+        "url": "https://lawsofux.com/parkinsons-law/",
+        "category": "Theory",
+        "summary": "Any task will inflate until all available time is spent.",
+        "behavior": "Absorb effort: autosave, debounce, smart defaults, no unnecessary waits."
+      },
+      {
+        "slug": "peak-end-rule",
+        "title": "Peak-End Rule",
+        "url": "https://lawsofux.com/peak-end-rule/",
+        "category": "Theory",
+        "summary": "People judge an experience largely by its peak and its end, not the sum of every moment.",
+        "behavior": "Design endings: toast confirmations, guided empty states, inline errors, undo."
+      },
+      {
+        "slug": "postels-law",
+        "title": "Postel's Law",
+        "url": "https://lawsofux.com/postels-law/",
+        "category": "Theory",
+        "summary": "Be liberal in what you accept and conservative in what you send.",
+        "behavior": "Normalize messy input on the way in; emit strict, predictable output."
+      },
+      {
+        "slug": "selective-attention",
+        "title": "Selective Attention",
+        "url": "https://lawsofux.com/selective-attention/",
+        "category": "Psychology",
+        "summary": "People focus attention on a subset of stimuli, usually those related to their goals.",
+        "behavior": "Guide focus: one primary action, visible focus states, no competing noise."
+      },
+      {
+        "slug": "serial-position-effect",
+        "title": "Serial Position Effect",
+        "url": "https://lawsofux.com/serial-position-effect/",
+        "category": "Theory",
+        "summary": "Users best remember the first and last items in a series.",
+        "behavior": "Put important destinations first and last in navigation."
+      },
+      {
+        "slug": "teslers-law",
+        "title": "Tesler's Law",
+        "url": "https://lawsofux.com/teslers-law/",
+        "category": "Theory",
+        "summary": "Every system has irreducible complexity; the question is who absorbs it.",
+        "behavior": "Move unavoidable complexity into smart widgets and defaults, not the user's head."
+      },
+      {
+        "slug": "von-restorff-effect",
+        "title": "Von Restorff Effect",
+        "url": "https://lawsofux.com/von-restorff-effect/",
+        "category": "Theory",
+        "summary": "When similar objects are present, the one that differs is most likely to be remembered.",
+        "behavior": "Make primary actions, status badges, and active navigation visually distinct."
+      },
+      {
+        "slug": "working-memory",
+        "title": "Working Memory",
+        "url": "https://lawsofux.com/working-memory/",
+        "category": "Psychology",
+        "summary": "A cognitive system temporarily holding and manipulating information needed for tasks.",
+        "behavior": "Offload memory: tooltips/help text, persisted preferences, visible context."
+      },
+      {
+        "slug": "zeigarnik-effect",
+        "title": "Zeigarnik Effect",
+        "url": "https://lawsofux.com/zeigarnik-effect/",
+        "category": "Theory",
+        "summary": "People remember uncompleted or interrupted tasks better than completed tasks.",
+        "behavior": "Surface unfinished work: onboarding checklists, progress bars, completion prompts."
+      }
+    ],
+    "behaviors": [
+      {
+        "id": "command-palette",
+        "law": "hicks-law",
+        "name": "Command palette / quick switcher"
+      },
+      {
+        "id": "typeahead-select",
+        "law": "hicks-law",
+        "name": "Searchable typeahead / combobox selects"
+      },
+      {
+        "id": "overflow-menu",
+        "law": "hicks-law",
+        "name": "Overflow menu for secondary actions"
+      },
+      {
+        "id": "progressive-disclosure",
+        "law": "choice-overload",
+        "name": "Progressive disclosure (accordion / collapsible / disclosure)"
+      },
+      {
+        "id": "visible-filter-controls",
+        "law": "choice-overload",
+        "name": "Visible filter / search controls to narrow options"
+      },
+      {
+        "id": "presets-templates",
+        "law": "choice-overload",
+        "name": "Presets / templates to avoid blank-page choice"
+      },
+      {
+        "id": "keyboard-shortcuts",
+        "law": "jakobs-law",
+        "name": "Keyboard shortcuts for core actions"
+      },
+      {
+        "id": "url-synced-state",
+        "law": "jakobs-law",
+        "name": "URL-synced view state (filters / paging survive back button)"
+      },
+      {
+        "id": "skeleton-loading",
+        "law": "doherty-threshold",
+        "name": "Skeleton loading placeholders"
+      },
+      {
+        "id": "loading-indicator",
+        "law": "doherty-threshold",
+        "name": "Spinner / loading / busy indicators for async work"
+      },
+      {
+        "id": "optimistic-ui",
+        "law": "doherty-threshold",
+        "name": "Optimistic or deferred UI updates"
+      },
+      {
+        "id": "motion-transitions",
+        "law": "doherty-threshold",
+        "name": "Motion / easing transitions with reduced-motion awareness"
+      },
+      {
+        "id": "grouped-navigation",
+        "law": "millers-law",
+        "name": "Navigation grouped into labelled sections"
+      },
+      {
+        "id": "tabbed-content",
+        "law": "millers-law",
+        "name": "Tabs / segmented views to chunk related content"
+      },
+      {
+        "id": "pagination-virtualization",
+        "law": "chunking",
+        "name": "Pagination or virtualized lists for long data sets"
+      },
+      {
+        "id": "form-sections",
+        "law": "chunking",
+        "name": "Forms chunked into fieldsets / labelled sections"
+      },
+      {
+        "id": "touch-sized-controls",
+        "law": "fittss-law",
+        "name": "Comfortable hit areas for interactive controls"
+      },
+      {
+        "id": "pinned-action-bar",
+        "law": "fittss-law",
+        "name": "Pinned / footer action bar for primary actions"
+      },
+      {
+        "id": "toast-feedback",
+        "law": "peak-end-rule",
+        "name": "Toast / snackbar confirmation for action outcomes"
+      },
+      {
+        "id": "empty-state",
+        "law": "peak-end-rule",
+        "name": "Guided empty states with a next action"
+      },
+      {
+        "id": "inline-validation",
+        "law": "peak-end-rule",
+        "name": "Inline field-level validation and error messages"
+      },
+      {
+        "id": "undo-action",
+        "law": "peak-end-rule",
+        "name": "Undo affordance for reversible actions"
+      },
+      {
+        "id": "onboarding-checklist",
+        "law": "zeigarnik-effect",
+        "name": "Onboarding checklist / product tour for unfinished setup"
+      },
+      {
+        "id": "progress-to-goal",
+        "law": "zeigarnik-effect",
+        "name": "Progress bars / rings toward completion"
+      },
+      {
+        "id": "multi-step-wizard",
+        "law": "goal-gradient-effect",
+        "name": "Multi-step wizard with visible step progress"
+      },
+      {
+        "id": "primary-cta-variant",
+        "law": "von-restorff-effect",
+        "name": "Distinct primary CTA variant in the component system"
+      },
+      {
+        "id": "status-badges",
+        "law": "von-restorff-effect",
+        "name": "Semantic status badges / pills"
+      },
+      {
+        "id": "active-nav-indicator",
+        "law": "von-restorff-effect",
+        "name": "Visually distinct active navigation item"
+      },
+      {
+        "id": "pinned-nav-extremes",
+        "law": "serial-position-effect",
+        "name": "Key destinations anchored at start/end of navigation"
+      },
+      {
+        "id": "input-normalization",
+        "law": "postels-law",
+        "name": "Lenient input normalization (trim / case-insensitive / parsing)"
+      },
+      {
+        "id": "smart-input-widgets",
+        "law": "teslers-law",
+        "name": "Smart input widgets (date pickers, sliders, switches, comboboxes)"
+      },
+      {
+        "id": "destructive-confirm",
+        "law": "mental-model",
+        "name": "Confirmation dialog for destructive actions"
+      },
+      {
+        "id": "quick-actions",
+        "law": "pareto-principle",
+        "name": "Quick actions for the most-used operations"
+      },
+      {
+        "id": "debounced-autosave",
+        "law": "parkinsons-law",
+        "name": "Debounced inputs or autosave to absorb effort"
+      },
+      {
+        "id": "tooltips-help",
+        "law": "working-memory",
+        "name": "Tooltips / help text for unfamiliar controls"
+      },
+      {
+        "id": "persisted-preferences",
+        "law": "working-memory",
+        "name": "Persisted UI preferences (local/session storage)"
+      },
+      {
+        "id": "focus-management",
+        "law": "selective-attention",
+        "name": "Explicit focus management and visible focus states"
+      },
+      {
+        "id": "skippable-onboarding",
+        "law": "paradox-of-the-active-user",
+        "name": "Skippable / dismissible onboarding and hints"
+      },
+      {
+        "id": "design-tokens",
+        "law": "aesthetic-usability-effect",
+        "name": "Design token / theme system"
+      },
+      {
+        "id": "icon-system",
+        "law": "law-of-pragnanz",
+        "name": "Consistent icon-system dependency"
+      },
+      {
+        "id": "card-containers",
+        "law": "law-of-common-region",
+        "name": "Bounded card / panel containers group related content"
+      },
+      {
+        "id": "shared-component-variants",
+        "law": "law-of-similarity",
+        "name": "Shared component variants (cva / styled / variants)"
+      }
+    ]
+  },
+  "repos": [
+    {
+      "repo": {
+        "slug": "grafana/grafana",
+        "name": "grafana",
+        "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
+        "stars": 78567,
+        "forks": 15098,
+        "license": "AGPL-3.0",
+        "language": "Go",
+        "homepage": "https://grafana.com",
+        "topics": [
+          "alerting",
+          "analytics",
+          "business-intelligence",
+          "dashboard",
+          "data-visualization",
+          "elasticsearch",
+          "go",
+          "grafana",
+          "hacktoberfest",
+          "influxdb",
+          "metrics",
+          "monitoring",
+          "mysql",
+          "postgres",
+          "prometheus"
+        ],
+        "pushedAt": "2026-12-16T13:12:05Z",
+        "htmlUrl": "https://github.com/grafana/grafana",
+        "why": [
+          "curated:observability dashboards"
+        ],
+        "synthetic": false
+      },
+      "tree": {
+        "fileCount": 26038,
+        "truncated": false
+      },
+      "ui": {
+        "frameworks": [
+          {
+            "name": "React",
+            "evidence": "react"
+          },
+          {
+            "name": "TypeScript",
+            "evidence": "packages/grafana-alerting/tsconfig.build.json"
+          }
+        ],
+        "uiLibraries": [],
+        "charts": [
+          {
+            "name": "D3.js",
+            "evidence": "dep: d3"
+          },
+          {
+            "name": "Visx",
+            "evidence": "dep: @visx/shape"
+          }
+        ],
+        "styling": [
+          {
+            "name": "Emotion",
+            "evidence": "@emotion/css"
+          },
+          {
+            "name": "Sass/SCSS",
+            "evidence": "public/sass/_angular.scss"
+          }
+        ],
+        "dataFetching": [
+          {
+            "name": "Redux Toolkit",
+            "evidence": "dep: @reduxjs/toolkit"
+          }
+        ],
+        "forms": [
+          {
+            "name": "React Hook Form",
+            "evidence": "dep: react-hook-form"
+          },
+          {
+            "name": "Zod (schema validation)",
+            "evidence": "dep: zod"
+          }
+        ],
+        "languages": [
+          {
+            "name": "Go",
+            "evidence": ".github/actions/run-compat-phase/action_test.go"
+          }
+        ],
+        "layoutHints": [
+          {
+            "name": "Left sidebar navigation",
+            "evidence": "packages/grafana-ui/src/components/Sidebar/Sidebar.story.tsx"
+          },
+          {
+            "name": "Top bar / header shell",
+            "evidence": "packages/grafana-flamegraph/src/FlameGraphHeader.tsx"
+          },
+          {
+            "name": "Settings pages",
+            "evidence": "public/app/features/admin/ldap/LdapSettingsPage.tsx"
+          },
+          {
+            "name": "Auth pages (login/signup)",
+            "evidence": "public/app/core/components/Login/LoginPage.tsx"
+          }
+        ],
+        "extensionMix": {
+          "toml": 7,
+          "browserslistrc": 1,
+          "md": 285,
+          "mk": 2,
+          "sh": 104,
+          "mod": 55,
+          "sum": 55,
+          "dockerignore": 1,
+          "editorconfig": 1,
+          "gitattributes": 2,
+          "yaml": 156,
+          "yml": 150,
+          "js": 83,
+          "json": 559,
+          "go": 7651,
+          "json5": 1,
+          "txt": 28,
+          "mts": 21,
+          "gitignore": 12,
+          "ignore": 2,
+          "madgerc": 1,
+          "nvmrc": 1,
+          "nxignore": 1,
+          "tmpl": 8,
+          "ini": 6,
+          "cue": 217,
+          "list": 26,
+          "ts": 5123,
+          "proto": 15,
+          "backup": 1,
+          "png": 74,
+          "mdx": 123,
+          "jsonnet": 1,
+          "conf": 22,
+          "crt": 1,
+          "sql": 257,
+          "pem": 1,
+          "ldif": 9,
+          "cfg": 1,
+          "cnf": 3,
+          "tpl": 2,
+          "env": 12,
+          "htpasswd": 1,
+          "template": 3,
+          "alloy": 7,
+          "gitkeep": 3,
+          "dockerfile": 2,
+          "libsonnet": 6,
+          "mjml": 16,
+          "css": 9,
+          "work": 1,
+          "rc": 1,
+          "tsx": 4974,
+          "snap": 71,
+          "arrow": 1,
+          "cjs": 22,
+          "npmignore": 1,
+          "html": 16,
+          "svg": 1728,
+          "ps1": 1,
+          "service": 2,
+          "wxs": 2,
+          "rtf": 2,
+          "bmp": 3,
+          "ico": 1,
+          "patch": 7,
+          "map": 1,
+          "nolint": 1,
+          "keep": 2,
+          "rb": 1,
+          "fga": 4,
+          "csv": 10,
+          "http": 9,
+          "hcl": 11,
+          "mustache": 2,
+          "s": 1,
+          "grammar": 1,
+          "gif": 3,
+          "eslintignore": 1,
+          "otf": 1,
+          "eot": 2,
+          "ttf": 2,
+          "woff": 2,
+          "woff2": 12,
+          "geojson": 4,
+          "jpg": 9,
+          "xml": 1,
+          "scss": 3,
+          "jshintrc": 1,
+          "mjs": 12,
+          "py": 1,
+          "deb": 1,
+          "rpm": 1
+        }
+      },
+      "api": {
+        "styles": [
+          {
+            "name": "REST",
+            "evidence": "packages/grafana-alerting/src/convert/api/client.ts"
+          },
+          {
+            "name": "gRPC / Protobuf",
+            "evidence": "apps/secret/consolidate/v1beta1/consolidate.proto"
+          }
+        ],
+        "auth": [
+          {
+            "name": "Auth/session layer (path evidence)",
+            "evidence": "apps/provisioning/pkg/apis/auth/access_checker.go"
+          }
+        ],
+        "realtime": [
+          {
+            "name": "WebSocket (Socket.IO)",
+            "evidence": "apps/live/pkg/app/websocket.go"
+          }
+        ],
+        "contracts": [
+          {
+            "name": "15 .proto files",
+            "evidence": "apps/secret/decrypt/v1beta1/decrypt.proto"
+          },
+          {
+            "name": "OpenAPI / Swagger",
+            "evidence": ".citools/src/swagger/go.mod"
+          }
+        ],
+        "validation": [
+          {
+            "name": "Zod",
+            "evidence": "dep: zod"
+          }
+        ],
+        "endpointHints": [
+          "packages/grafana-alerting/src/convert/api/client.ts",
+          "packages/grafana-alerting/src/convert/api/headers.ts",
+          "packages/grafana-alerting/src/convert/api/types.ts",
+          "packages/grafana-alerting/src/grafana/api/notifications/index.ts",
+          "packages/grafana-alerting/src/grafana/api/notifications/v1beta1/mocks/fakes/Receivers.ts"
+        ]
+      },
+      "org": {
+        "score": 95,
+        "breakdown": {
+          "layout": {
+            "score": 18,
+            "max": 20,
+            "evidence": [
+              ".citools/src/air/go.mod",
+              "apps/advisor/Makefile",
+              "e2e-playwright/test-plugins/grafana-extensionstest-app/components/ActionButton/ActionButton.tsx",
+              "go.mod"
+            ]
+          },
+          "tooling": {
+            "score": 18,
+            "max": 20,
+            "evidence": [
+              "pnpm-lock.yaml",
+              "pnpm-workspace.yaml",
+              ".editorconfig",
+              "e2e-playwright/test-plugins/grafana-extensionstest-app/tsconfig.json"
+            ]
+          },
+          "quality": {
+            "score": 25,
+            "max": 25,
+            "evidence": [
+              "6391 test files",
+              "e2e-playwright/plugin-catalog-suite/tests/docs.spec.ts",
+              "dep: @playwright/test",
+              "120 workflows, e.g. .github/workflows/actionlint-format.txt"
+            ]
+          },
+          "docs": {
+            "score": 19,
+            "max": 20,
+            "evidence": [
+              "README.md",
+              "README 3114 chars",
+              "5 README headings",
+              "docs/.gitignore",
+              "CONTRIBUTING.md",
+              ".changelog-archive/CHANGELOG.01.md",
+              "CODE_OF_CONDUCT.md"
+            ]
+          },
+          "hygiene": {
+            "score": 15,
+            "max": 15,
+            "evidence": [
+              ".github/license_finder.yaml",
+              ".gitignore",
+              ".github/ISSUE_TEMPLATE/0-bug-report.yaml",
+              "homepage: https://grafana.com",
+              "topics: alerting, analytics, business-intelligence, dashboard, data-visualization"
+            ]
+          }
+        },
+        "signals": [
+          "Monorepo (pnpm workspace)",
+          "Package manager: pnpm",
+          "Tests present (10+ files)",
+          "Highly organized (score ≥75)"
+        ],
+        "topLevel": [
+          ".changelog-archive",
+          ".citools",
+          ".claude",
+          ".github",
+          ".vim",
+          ".vscode",
+          ".zed",
+          "apps",
+          "conf",
+          "contribute",
+          "cue.mod",
+          "devenv",
+          "docs",
+          "e2e-playwright",
+          "emails",
+          "grafana-mixin",
+          "hack",
+          "kinds",
+          "local",
+          "packages",
+          "packaging",
+          "patches",
+          "pkg",
+          "public",
+          "scripts",
+          "tools"
+        ],
+        "maxDepth": 15,
+        "fileCount": 26038,
+        "packageManager": "pnpm",
+        "monorepo": {
+          "name": "pnpm workspace",
+          "evidence": "pnpm-workspace.yaml"
+        },
+        "ci": {
+          "workflows": 120,
+          "examples": [
+            ".github/workflows/actionlint-format.txt",
+            ".github/workflows/actionlint.yml",
+            ".github/workflows/add-to-whats-new.yml"
+          ]
+        },
+        "tests": {
+          "testFiles": 6391,
+          "hasTestDir": true,
+          "runner": "@playwright/test"
+        },
+        "docs": {
+          "readme": "README.md",
+          "readmeChars": 3114,
+          "readmeHeadings": 5
+        }
+      },
+      "behavior": {
+        "behaviors": [
+          {
+            "id": "command-palette",
+            "law": "hicks-law",
+            "name": "Command palette / quick switcher",
+            "evidence": "dep: kbar",
+            "kind": "dependency"
+          },
+          {
+            "id": "typeahead-select",
+            "law": "hicks-law",
+            "name": "Searchable typeahead / combobox selects",
+            "evidence": "dep: downshift",
+            "kind": "dependency"
+          },
+          {
+            "id": "overflow-menu",
+            "law": "hicks-law",
+            "name": "Overflow menu for secondary actions",
+            "evidence": "packages/grafana-flamegraph/src/FlameGraph/FlameGraphContextMenu.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "progressive-disclosure",
+            "law": "choice-overload",
+            "name": "Progressive disclosure (accordion / collapsible / disclosure)",
+            "evidence": "packages/grafana-ui/src/components/Segment/useExpandableLabel.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "visible-filter-controls",
+            "law": "choice-overload",
+            "name": "Visible filter / search controls to narrow options",
+            "evidence": "packages/grafana-ui/src/components/Table/TableNG/Filter/DateRangeFilter.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "keyboard-shortcuts",
+            "law": "jakobs-law",
+            "name": "Keyboard shortcuts for core actions",
+            "evidence": "dep: is-hotkey",
+            "kind": "dependency"
+          },
+          {
+            "id": "skeleton-loading",
+            "law": "doherty-threshold",
+            "name": "Skeleton loading placeholders",
+            "evidence": "dep: react-loading-skeleton",
+            "kind": "dependency"
+          },
+          {
+            "id": "loading-indicator",
+            "law": "doherty-threshold",
+            "name": "Spinner / loading / busy indicators for async work",
+            "evidence": "packages/grafana-data/src/utils/withLoadingIndicator.ts",
+            "kind": "path"
+          },
+          {
+            "id": "motion-transitions",
+            "law": "doherty-threshold",
+            "name": "Motion / easing transitions with reduced-motion awareness",
+            "evidence": "dep: react-transition-group",
+            "kind": "dependency"
+          },
+          {
+            "id": "tabbed-content",
+            "law": "millers-law",
+            "name": "Tabs / segmented views to chunk related content",
+            "evidence": "packages/grafana-ui/src/components/Tabs/Counter.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "pagination-virtualization",
+            "law": "chunking",
+            "name": "Pagination or virtualized lists for long data sets",
+            "evidence": "dep: @tanstack/react-virtual",
+            "kind": "dependency"
+          },
+          {
+            "id": "form-sections",
+            "law": "chunking",
+            "name": "Forms chunked into fieldsets / labelled sections",
+            "evidence": "packages/grafana-ui/src/components/Forms/FieldSet.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "pinned-action-bar",
+            "law": "fittss-law",
+            "name": "Pinned / footer action bar for primary actions",
+            "evidence": "public/app/features/home/FooterActions.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "toast-feedback",
+            "law": "peak-end-rule",
+            "name": "Toast / snackbar confirmation for action outcomes",
+            "evidence": "packages/grafana-ui/src/components/InlineToast/InlineToast.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "empty-state",
+            "law": "peak-end-rule",
+            "name": "Guided empty states with a next action",
+            "evidence": "packages/grafana-ui/src/components/EmptyState/EmptyState.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "inline-validation",
+            "law": "peak-end-rule",
+            "name": "Inline field-level validation and error messages",
+            "evidence": "packages/grafana-ui/src/components/FormField/FormField.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "onboarding-checklist",
+            "law": "zeigarnik-effect",
+            "name": "Onboarding checklist / product tour for unfinished setup",
+            "evidence": "public/app/features/alerting/unified/home/GettingStarted.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "multi-step-wizard",
+            "law": "goal-gradient-effect",
+            "name": "Multi-step wizard with visible step progress",
+            "evidence": "public/app/features/alerting/unified/components/import-to-gma/Wizard/NextButton.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "status-badges",
+            "law": "von-restorff-effect",
+            "name": "Semantic status badges / pills",
+            "evidence": "packages/grafana-alerting/src/grafana/matchers/components/MatcherBadge.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "smart-input-widgets",
+            "law": "teslers-law",
+            "name": "Smart input widgets (date pickers, sliders, switches, comboboxes)",
+            "evidence": "dep: react-calendar",
+            "kind": "dependency"
+          },
+          {
+            "id": "destructive-confirm",
+            "law": "mental-model",
+            "name": "Confirmation dialog for destructive actions",
+            "evidence": "packages/grafana-sql/src/components/ConfirmModal.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "debounced-autosave",
+            "law": "parkinsons-law",
+            "name": "Debounced inputs or autosave to absorb effort",
+            "evidence": "dep: debounce-promise",
+            "kind": "dependency"
+          },
+          {
+            "id": "tooltips-help",
+            "law": "working-memory",
+            "name": "Tooltips / help text for unfamiliar controls",
+            "evidence": "packages/grafana-flamegraph/src/FlameGraph/FlameGraphTooltip.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "focus-management",
+            "law": "selective-attention",
+            "name": "Explicit focus management and visible focus states",
+            "evidence": "dep: @react-aria/focus",
+            "kind": "dependency"
+          },
+          {
+            "id": "design-tokens",
+            "law": "aesthetic-usability-effect",
+            "name": "Design token / theme system",
+            "evidence": "packages/grafana-data/src/themes/breakpoints.ts",
+            "kind": "path"
+          },
+          {
+            "id": "card-containers",
+            "law": "law-of-common-region",
+            "name": "Bounded card / panel containers group related content",
+            "evidence": "packages/grafana-ui/src/components/Card/Card.tsx",
+            "kind": "path"
+          }
+        ],
+        "stats": {
+          "sourceFilesAnalyzed": 28,
+          "behaviorSourcePaths": 6559,
+          "filesRequested": 28,
+          "filesFetched": 28
+        }
+      }
+    },
+    {
+      "repo": {
+        "slug": "metabase/metabase",
+        "name": "metabase",
+        "description": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:",
+        "stars": 50967,
+        "forks": 7141,
+        "license": "NOASSERTION",
+        "language": "Clojure",
+        "homepage": "https://metabase.com",
+        "topics": [
+          "analytics",
+          "bi",
+          "business-intelligence",
+          "businessintelligence",
+          "clojure",
+          "dashboard",
+          "data",
+          "data-analysis",
+          "data-visualization",
+          "database",
+          "metabase",
+          "mysql",
+          "postgres",
+          "postgresql",
+          "reporting",
+          "slack",
+          "sql-editor",
+          "visualization"
+        ],
+        "pushedAt": "2026-12-16T13:19:29Z",
+        "htmlUrl": "https://github.com/metabase/metabase",
+        "why": [
+          "curated:BI / analytics dashboards"
+        ],
+        "synthetic": false
+      },
+      "tree": {
+        "fileCount": 24635,
+        "truncated": false
+      },
+      "ui": {
+        "frameworks": [
+          {
+            "name": "React",
+            "evidence": "react"
+          },
+          {
+            "name": "TypeScript",
+            "evidence": ".typedoc/tsconfig.eajs-docs.json"
+          }
+        ],
+        "uiLibraries": [
+          {
+            "name": "Mantine",
+            "evidence": "@mantine/core"
+          }
+        ],
+        "charts": [
+          {
+            "name": "ECharts",
+            "evidence": "dep: echarts"
+          },
+          {
+            "name": "D3.js",
+            "evidence": "dep: d3"
+          },
+          {
+            "name": "Visx",
+            "evidence": "dep: @visx/shape"
+          }
+        ],
+        "styling": [
+          {
+            "name": "CSS Modules",
+            "evidence": "enterprise/frontend/src/embedding-sdk-ee/metabot/MetabotQuestion.module.css"
+          }
+        ],
+        "dataFetching": [
+          {
+            "name": "Redux Toolkit",
+            "evidence": "dep: @reduxjs/toolkit"
+          }
+        ],
+        "forms": [
+          {
+            "name": "Formik",
+            "evidence": "dep: formik"
+          }
+        ],
+        "languages": [
+          {
+            "name": "Clojure",
+            "evidence": ".clj-kondo/macros/metabase/collections_rest/api_test.clj"
+          }
+        ],
+        "layoutHints": [
+          {
+            "name": "Left sidebar navigation",
+            "evidence": "enterprise/frontend/src/embedding-sdk-ee/metabot/SidebarHeader.tsx"
+          },
+          {
+            "name": "Top bar / header shell",
+            "evidence": "enterprise/frontend/src/embedding-sdk-ee/metabot/SidebarHeader.tsx"
+          },
+          {
+            "name": "Dashboard route / page",
+            "evidence": "frontend/src/embedding-sdk-bundle/components/public/dashboard/index.ts"
+          },
+          {
+            "name": "Settings pages",
+            "evidence": "enterprise/frontend/src/metabase-enterprise/ai-controls/pages/MetabotUsageLimitsPage/GroupLimitsSettingsSection/index.ts"
+          },
+          {
+            "name": "Auth pages (login/signup)",
+            "evidence": "enterprise/frontend/src/embedding-sdk-ee/auth/index.ts"
+          }
+        ],
+        "extensionMix": {
+          "gitkeep": 3,
+          "md": 212,
+          "edn": 98,
+          "clj": 4727,
+          "yaml": 960,
+          "codespellignore": 1,
+          "codespellrc": 1,
+          "cjs": 5,
+          "json": 377,
+          "el": 1,
+          "dockerignore": 1,
+          "editorconfig": 1,
+          "example": 1,
+          "gitattributes": 1,
+          "gitconfig": 1,
+          "yml": 149,
+          "js": 167,
+          "sh": 40,
+          "ts": 6771,
+          "mjs": 45,
+          "gitignore": 7,
+          "png": 683,
+          "toml": 4,
+          "lycheeignore": 1,
+          "nvmrc": 1,
+          "prettierignore": 1,
+          "prettierrc": 1,
+          "tsx": 6142,
+          "css": 960,
+          "txt": 49,
+          "bb": 7,
+          "pem": 9,
+          "certs": 1,
+          "bash": 1,
+          "lock": 8,
+          "cljc": 371,
+          "cljs": 31,
+          "template": 2,
+          "sample": 1,
+          "flow": 5,
+          "sql": 255,
+          "html": 12,
+          "selmer": 37,
+          "mustache": 2,
+          "svg": 439,
+          "snap": 4,
+          "woff2": 52,
+          "py": 2,
+          "mdx": 49,
+          "lezer": 1,
+          "xml": 22,
+          "db": 4,
+          "nocommit": 1,
+          "pin": 1,
+          "fish": 2,
+          "bats": 1,
+          "ogg": 4,
+          "crt": 5,
+          "key": 6,
+          "conf": 2,
+          "mts": 1,
+          "patch": 10,
+          "properties": 4,
+          "ttf": 19,
+          "ico": 3,
+          "webmanifest": 1,
+          "sqlite": 1,
+          "hbs": 36,
+          "ldif": 3,
+          "csv": 6,
+          "jks": 1,
+          "pub": 3,
+          "csr": 1,
+          "p12": 2,
+          "cert": 2,
+          "br": 1,
+          "gz": 1,
+          "geojson": 1
+        }
+      },
+      "api": {
+        "styles": [
+          {
+            "name": "REST",
+            "evidence": "dev/src/dev/api/preview.clj"
+          }
+        ],
+        "auth": [
+          {
+            "name": "Stateless JWT (jsonwebtoken / jose)",
+            "evidence": "dep: jsonwebtoken"
+          }
+        ],
+        "realtime": [],
+        "contracts": [],
+        "validation": [
+          {
+            "name": "Yup",
+            "evidence": "dep: yup"
+          }
+        ],
+        "endpointHints": [
+          "dev/src/dev/api/preview.clj",
+          "dev/src/dev/api/prototype.clj",
+          "dev/src/dev/api/routes.clj",
+          "enterprise/backend/src/metabase_enterprise/advanced_config/api/logs.clj",
+          "enterprise/backend/src/metabase_enterprise/advanced_permissions/api/application.clj"
+        ]
+      },
+      "org": {
+        "score": 89,
+        "breakdown": {
+          "layout": {
+            "score": 14,
+            "max": 20,
+            "evidence": [
+              ".clj-kondo/src/hooks/clojure/core.clj",
+              "docs/embedding/sdk/snippets/quickstart-cli/components/metabase/analytics-page.tsx",
+              "package.json"
+            ]
+          },
+          "tooling": {
+            "score": 16,
+            "max": 20,
+            "evidence": [
+              "bin/embedding-sdk/templates/bun.lock",
+              ".editorconfig",
+              ".typedoc/tsconfig.eajs-docs.json",
+              ".env.example"
+            ]
+          },
+          "quality": {
+            "score": 25,
+            "max": 25,
+            "evidence": [
+              "3222 test files",
+              ".clj-kondo/macros/metabase/test/data/users.clj",
+              "dep: @testing-library/cypress",
+              "101 workflows, e.g. .github/workflows/ai-benchmark.yml"
+            ]
+          },
+          "docs": {
+            "score": 19,
+            "max": 20,
+            "evidence": [
+              "README.md",
+              "README 6006 chars",
+              "13 README headings",
+              "docs/CONTRIBUTING.md",
+              "docs/CONTRIBUTING.md",
+              "enterprise/frontend/src/custom-viz/CHANGELOG.md",
+              "SECURITY.md"
+            ]
+          },
+          "hygiene": {
+            "score": 15,
+            "max": 15,
+            "evidence": [
+              "LICENSE-AGPL.txt",
+              ".gitignore",
+              ".github/ISSUE_TEMPLATE.md",
+              "homepage: https://metabase.com",
+              "topics: analytics, bi, business-intelligence, businessintelligence, clojure"
+            ]
+          }
+        },
+        "signals": [
+          "Package manager: bun",
+          "Tests present (10+ files)",
+          "Highly organized (score ≥75)"
+        ],
+        "topLevel": [
+          ".babel_cache",
+          ".claude",
+          ".clj-kondo",
+          ".devcontainer",
+          ".github",
+          ".husky",
+          ".loki",
+          ".lsp",
+          ".lychee",
+          ".storybook",
+          ".typedoc",
+          ".vscode",
+          "bin",
+          "contracts",
+          "cross-version",
+          "dev",
+          "docs",
+          "e2e",
+          "enterprise",
+          "frontend",
+          "hooks",
+          "locales",
+          "mage",
+          "metaplow",
+          "modules",
+          "patches",
+          "release",
+          "resources",
+          "snowplow",
+          "src",
+          "test",
+          "test_config",
+          "test_modules",
+          "test_resources"
+        ],
+        "maxDepth": 13,
+        "fileCount": 24635,
+        "packageManager": "bun",
+        "monorepo": null,
+        "ci": {
+          "workflows": 101,
+          "examples": [
+            ".github/workflows/ai-benchmark.yml",
+            ".github/workflows/api-contracts.yml",
+            ".github/workflows/app-db.yml"
+          ]
+        },
+        "tests": {
+          "testFiles": 3222,
+          "hasTestDir": true,
+          "runner": "@testing-library/cypress"
+        },
+        "docs": {
+          "readme": "README.md",
+          "readmeChars": 6006,
+          "readmeHeadings": 13
+        }
+      },
+      "behavior": {
+        "behaviors": [
+          {
+            "id": "command-palette",
+            "law": "hicks-law",
+            "name": "Command palette / quick switcher",
+            "evidence": "dep: kbar",
+            "kind": "dependency"
+          },
+          {
+            "id": "typeahead-select",
+            "law": "hicks-law",
+            "name": "Searchable typeahead / combobox selects",
+            "evidence": "enterprise/frontend/src/metabase-enterprise/data-apps/data-studio/pages/DataAppPermissionsPage/AddDataAppGroupsModal/AddDataAppsGroupsCombobox.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "overflow-menu",
+            "law": "hicks-law",
+            "name": "Overflow menu for secondary actions",
+            "evidence": "enterprise/frontend/src/metabase-enterprise/data-apps/data-studio/components/DataAppMoreMenu/DataAppMoreMenu.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "progressive-disclosure",
+            "law": "choice-overload",
+            "name": "Progressive disclosure (accordion / collapsible / disclosure)",
+            "evidence": "frontend/src/metabase/common/components/AccordionList/AccordionList.module.css",
+            "kind": "path"
+          },
+          {
+            "id": "visible-filter-controls",
+            "law": "choice-overload",
+            "name": "Visible filter / search controls to narrow options",
+            "evidence": "enterprise/frontend/src/metabase-enterprise/caching/components/StrategyEditorForQuestionsAndDashboards/CachingPoliciesFilters.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "keyboard-shortcuts",
+            "law": "jakobs-law",
+            "name": "Keyboard shortcuts for core actions",
+            "evidence": "dep: tinykeys",
+            "kind": "dependency"
+          },
+          {
+            "id": "skeleton-loading",
+            "law": "doherty-threshold",
+            "name": "Skeleton loading placeholders",
+            "evidence": "frontend/src/metabase/common/collections/components/CompactPinnedItemCard/CompactPinnedItemCardSkeleton.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "loading-indicator",
+            "law": "doherty-threshold",
+            "name": "Spinner / loading / busy indicators for async work",
+            "evidence": "enterprise/frontend/src/embedding/data-picker/DataSelectorLoading/DataSelectorLoading.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "motion-transitions",
+            "law": "doherty-threshold",
+            "name": "Motion / easing transitions with reduced-motion awareness",
+            "evidence": "dep: react-transition-group",
+            "kind": "dependency"
+          },
+          {
+            "id": "tabbed-content",
+            "law": "millers-law",
+            "name": "Tabs / segmented views to chunk related content",
+            "evidence": "frontend/src/metabase/common/components/Tab/TabContext.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "pagination-virtualization",
+            "law": "chunking",
+            "name": "Pagination or virtualized lists for long data sets",
+            "evidence": "dep: @tanstack/react-table",
+            "kind": "dependency"
+          },
+          {
+            "id": "form-sections",
+            "law": "chunking",
+            "name": "Forms chunked into fieldsets / labelled sections",
+            "evidence": "enterprise/frontend/src/metabase-enterprise/ai-controls/pages/MetabotUsageLimitsPage/GeneralLimitsSettingsSection.module.css",
+            "kind": "path"
+          },
+          {
+            "id": "pinned-action-bar",
+            "law": "fittss-law",
+            "name": "Pinned / footer action bar for primary actions",
+            "evidence": "frontend/src/metabase/common/components/FormFooter/FormFooter.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "toast-feedback",
+            "law": "peak-end-rule",
+            "name": "Toast / snackbar confirmation for action outcomes",
+            "evidence": "enterprise/frontend/src/metabase-enterprise/custom_viz/utils/unavailable-toast.ts",
+            "kind": "path"
+          },
+          {
+            "id": "empty-state",
+            "law": "peak-end-rule",
+            "name": "Guided empty states with a next action",
+            "evidence": "enterprise/frontend/src/embedding-sdk-ee/metabot/MetabotQuestionEmptyState.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "inline-validation",
+            "law": "peak-end-rule",
+            "name": "Inline field-level validation and error messages",
+            "evidence": "frontend/src/metabase/actions/components/ActionFormFieldWidget/ActionFormFieldWidget.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "undo-action",
+            "law": "peak-end-rule",
+            "name": "Undo affordance for reversible actions",
+            "evidence": "dep: redux-undo",
+            "kind": "dependency"
+          },
+          {
+            "id": "onboarding-checklist",
+            "law": "zeigarnik-effect",
+            "name": "Onboarding checklist / product tour for unfinished setup",
+            "evidence": "enterprise/frontend/src/metabase-enterprise/tenants/components/CreateTenantsOnboardingStep/CreateTenantsOnboardingStep.module.css",
+            "kind": "path"
+          },
+          {
+            "id": "progress-to-goal",
+            "law": "zeigarnik-effect",
+            "name": "Progress bars / rings toward completion",
+            "evidence": "frontend/src/metabase/ui/components/feedback/Progress/Progress.config.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "multi-step-wizard",
+            "law": "goal-gradient-effect",
+            "name": "Multi-step wizard with visible step progress",
+            "evidence": "frontend/src/embedding-sdk-bundle/components/private/util/MultiStepPopover/MultiStepPopover.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "status-badges",
+            "law": "von-restorff-effect",
+            "name": "Semantic status badges / pills",
+            "evidence": "enterprise/frontend/src/metabase-enterprise/permission_preview/components/AttributeChip.module.css",
+            "kind": "path"
+          },
+          {
+            "id": "smart-input-widgets",
+            "law": "teslers-law",
+            "name": "Smart input widgets (date pickers, sliders, switches, comboboxes)",
+            "evidence": "dep: @mantine/dates",
+            "kind": "dependency"
+          },
+          {
+            "id": "destructive-confirm",
+            "law": "mental-model",
+            "name": "Confirmation dialog for destructive actions",
+            "evidence": "enterprise/frontend/src/metabase-enterprise/monitor/content-diagnostics/components/ContentDiagnosticsBulkActionsBar/use-bulk-trash-confirmation.ts",
+            "kind": "path"
+          },
+          {
+            "id": "debounced-autosave",
+            "law": "parkinsons-law",
+            "name": "Debounced inputs or autosave to absorb effort",
+            "evidence": "dep: lodash.debounce",
+            "kind": "dependency"
+          },
+          {
+            "id": "tooltips-help",
+            "law": "working-memory",
+            "name": "Tooltips / help text for unfamiliar controls",
+            "evidence": "enterprise/frontend/src/metabase-enterprise/ai-controls/pages/MetabotUsageLimitsPage/GroupLimitsSettingsSection/GroupLimitsTab/AllUsersHigherAccessTooltipIcon.module.css",
+            "kind": "path"
+          },
+          {
+            "id": "focus-management",
+            "law": "selective-attention",
+            "name": "Explicit focus management and visible focus states",
+            "evidence": "enterprise/frontend/src/metabase-enterprise/security_center/advisories/NotificationChannelConfigModal/EmailChannelCard/EmailChannelCard.tsx -> autoFocus",
+            "kind": "source"
+          },
+          {
+            "id": "design-tokens",
+            "law": "aesthetic-usability-effect",
+            "name": "Design token / theme system",
+            "evidence": "frontend/src/embedding-sdk-bundle/lib/theme/color-tuple.ts",
+            "kind": "path"
+          },
+          {
+            "id": "card-containers",
+            "law": "law-of-common-region",
+            "name": "Bounded card / panel containers group related content",
+            "evidence": "frontend/src/metabase/admin/settings/components/widgets/CurrencyFormattingSection.tsx",
+            "kind": "path"
+          }
+        ],
+        "stats": {
+          "sourceFilesAnalyzed": 28,
+          "behaviorSourcePaths": 10190,
+          "filesRequested": 28,
+          "filesFetched": 28
+        }
+      }
+    },
+    {
+      "repo": {
+        "slug": "apache/superset",
+        "name": "superset",
+        "description": "Apache Superset is a Data Visualization and Data Exploration Platform",
+        "stars": 75966,
+        "forks": 18707,
+        "license": "Apache-2.0",
+        "language": "Python",
+        "homepage": "https://superset.apache.org/",
+        "topics": [
+          "analytics",
+          "apache",
+          "apache-superset",
+          "asf",
+          "bi",
+          "business-analytics",
+          "business-intelligence",
+          "data-analysis",
+          "data-analytics",
+          "data-engineering",
+          "data-science",
+          "data-visualization",
+          "data-viz",
+          "flask",
+          "python",
+          "react",
+          "sql-editor",
+          "superset"
+        ],
+        "pushedAt": "2026-12-16T11:58:21Z",
+        "htmlUrl": "https://github.com/apache/superset",
+        "why": [
+          "curated:BI dashboards"
+        ],
+        "synthetic": false
+      },
+      "tree": {
+        "fileCount": 12517,
+        "truncated": false
+      },
+      "ui": {
+        "frameworks": [
+          {
+            "name": "React",
+            "evidence": "react"
+          },
+          {
+            "name": "TypeScript",
+            "evidence": "superset-embedded-sdk/tsconfig.json"
+          },
+          {
+            "name": "Flask",
+            "evidence": "keyword: flask"
+          }
+        ],
+        "uiLibraries": [
+          {
+            "name": "Ant Design",
+            "evidence": "antd"
+          }
+        ],
+        "charts": [
+          {
+            "name": "ECharts",
+            "evidence": "dep: echarts"
+          },
+          {
+            "name": "Visx",
+            "evidence": "dep: @visx/axis"
+          }
+        ],
+        "styling": [
+          {
+            "name": "Emotion",
+            "evidence": "@emotion/cache"
+          }
+        ],
+        "dataFetching": [
+          {
+            "name": "Redux Toolkit",
+            "evidence": "dep: @reduxjs/toolkit"
+          }
+        ],
+        "forms": [],
+        "languages": [
+          {
+            "name": "Python",
+            "evidence": "RELEASING/changelog.py"
+          }
+        ],
+        "layoutHints": [
+          {
+            "name": "Left sidebar navigation",
+            "evidence": "superset-frontend/src/dashboard/components/nativeFilters/FiltersConfigModal/ConfigModalSidebar/ConfigModalSidebar.tsx"
+          },
+          {
+            "name": "Top bar / header shell",
+            "evidence": "superset-frontend/packages/superset-ui-chart-controls/src/components/ControlHeader.tsx"
+          },
+          {
+            "name": "Dashboard route / page",
+            "evidence": "superset-frontend/packages/superset-core/src/dashboard/index.ts"
+          },
+          {
+            "name": "Settings pages",
+            "evidence": "superset-frontend/src/dashboard/components/nativeFilters/FilterBar/FilterBarSettings/index.tsx"
+          },
+          {
+            "name": "Auth pages (login/signup)",
+            "evidence": "superset-frontend/packages/superset-core/src/authentication/index.ts"
+          }
+        ],
+        "extensionMix": {
+          "yaml": 45,
+          "md": 135,
+          "json": 97,
+          "yml": 73,
+          "coveragerc": 1,
+          "mdc": 1,
+          "sh": 54,
+          "dockerignore": 2,
+          "editorconfig": 1,
+          "example": 3,
+          "flaskenv": 1,
+          "gitattributes": 2,
+          "mjs": 4,
+          "js": 45,
+          "gitignore": 7,
+          "gitmodules": 1,
+          "pylintrc": 1,
+          "rdf": 1,
+          "txt": 12,
+          "in": 4,
+          "py": 3514,
+          "j2": 11,
+          "gif": 18,
+          "png": 489,
+          "jpg": 104,
+          "env": 2,
+          "conf": 1,
+          "template": 2,
+          "dockerfile": 1,
+          "helmignore": 1,
+          "lock": 1,
+          "gotmpl": 1,
+          "tpl": 1,
+          "toml": 4,
+          "ini": 2,
+          "puml": 2,
+          "svg": 62,
+          "npmrc": 3,
+          "nvmrc": 4,
+          "ts": 2615,
+          "html": 11,
+          "jsx": 1,
+          "tsx": 2051,
+          "css": 4,
+          "stylelintignore": 1,
+          "mts": 1,
+          "erb": 16,
+          "snap": 3,
+          "ipynb": 1,
+          "geojson": 202,
+          "pug": 3,
+          "mako": 1,
+          "gitkeep": 2,
+          "po": 30,
+          "cfg": 1,
+          "pot": 1
+        }
+      },
+      "api": {
+        "styles": [
+          {
+            "name": "REST",
+            "evidence": "superset-frontend/packages/superset-ui-core/src/query/api/legacy/getDatasourceMetadata.ts"
+          }
+        ],
+        "auth": [
+          {
+            "name": "Stateless JWT (jsonwebtoken / jose)",
+            "evidence": "dep: jsonwebtoken"
+          }
+        ],
+        "realtime": [
+          {
+            "name": "WebSocket (Socket.IO)",
+            "evidence": "docker/entrypoints/run-websocket.sh"
+          }
+        ],
+        "contracts": [
+          {
+            "name": "OpenAPI / Swagger",
+            "evidence": ".github/workflows/check-openapi-spec-drift.yml"
+          }
+        ],
+        "validation": [
+          {
+            "name": "Pydantic",
+            "evidence": "keyword: pydantic"
+          }
+        ],
+        "endpointHints": [
+          "superset-frontend/packages/superset-ui-core/src/query/api/legacy/getDatasourceMetadata.ts",
+          "superset-frontend/packages/superset-ui-core/src/query/api/legacy/getFormData.ts",
+          "superset-frontend/packages/superset-ui-core/src/query/api/legacy/index.ts",
+          "superset-frontend/packages/superset-ui-core/src/query/api/legacy/types.ts",
+          "superset-frontend/packages/superset-ui-core/src/query/api/types.ts"
+        ]
+      },
+      "org": {
+        "score": 92,
+        "breakdown": {
+          "layout": {
+            "score": 18,
+            "max": 20,
+            "evidence": [
+              "docs/src/components/BlurredSection.tsx",
+              "superset-frontend/packages/generator-superset/.gitattributes",
+              "docs/components/chart-components/bar-chart.md",
+              "pyproject.toml"
+            ]
+          },
+          "tooling": {
+            "score": 14,
+            "max": 20,
+            "evidence": [
+              ".github/tools/claude-code/package-lock.json",
+              ".editorconfig",
+              "docs/tsconfig.json"
+            ]
+          },
+          "quality": {
+            "score": 25,
+            "max": 25,
+            "evidence": [
+              "2581 test files",
+              "helm/superset/tests/checksum_test.yaml",
+              "dep: @playwright/test",
+              "60 workflows, e.g. .github/workflows/asf-allowlist-check.yml"
+            ]
+          },
+          "docs": {
+            "score": 20,
+            "max": 20,
+            "evidence": [
+              "README.md",
+              "README 23859 chars",
+              "9 README headings",
+              "docs/.claude/instructions.md",
+              "CONTRIBUTING.md",
+              "CHANGELOG.md",
+              "CODE_OF_CONDUCT.md",
+              "SECURITY-INSIGHTS.yml"
+            ]
+          },
+          "hygiene": {
+            "score": 15,
+            "max": 15,
+            "evidence": [
+              "LICENSE.txt",
+              ".gitignore",
+              ".github/ISSUE_TEMPLATE/bug-report.yml",
+              "homepage: https://superset.apache.org/",
+              "topics: analytics, apache, apache-superset, asf, bi"
+            ]
+          }
+        },
+        "signals": [
+          "Package manager: npm",
+          "Tests present (10+ files)",
+          "Highly organized (score ≥75)"
+        ],
+        "topLevel": [
+          ".claude",
+          ".cursor",
+          ".devcontainer",
+          ".github",
+          "ASF",
+          "CHANGELOG",
+          "RELEASING",
+          "RESOURCES",
+          "docker",
+          "docs",
+          "examples",
+          "helm",
+          "requirements",
+          "scripts",
+          "superset",
+          "superset-core",
+          "superset-embedded-sdk",
+          "superset-extensions-cli",
+          "superset-frontend",
+          "superset-websocket",
+          "tests"
+        ],
+        "maxDepth": 10,
+        "fileCount": 12517,
+        "packageManager": "npm",
+        "monorepo": null,
+        "ci": {
+          "workflows": 60,
+          "examples": [
+            ".github/workflows/asf-allowlist-check.yml",
+            ".github/workflows/backfill-translations.yml",
+            ".github/workflows/bashlib.sh"
+          ]
+        },
+        "tests": {
+          "testFiles": 2581,
+          "hasTestDir": true,
+          "runner": "@playwright/test"
+        },
+        "docs": {
+          "readme": "README.md",
+          "readmeChars": 23859,
+          "readmeHeadings": 9
+        }
+      },
+      "behavior": {
+        "behaviors": [
+          {
+            "id": "typeahead-select",
+            "law": "hicks-law",
+            "name": "Searchable typeahead / combobox selects",
+            "evidence": "superset-frontend/packages/superset-ui-core/src/components/AutoComplete/index.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "overflow-menu",
+            "law": "hicks-law",
+            "name": "Overflow menu for secondary actions",
+            "evidence": "superset-frontend/packages/superset-ui-chart-controls/src/components/Dropdown.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "progressive-disclosure",
+            "law": "choice-overload",
+            "name": "Progressive disclosure (accordion / collapsible / disclosure)",
+            "evidence": "superset-frontend/src/components/Modal/CollapsibleModalSection.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "visible-filter-controls",
+            "law": "choice-overload",
+            "name": "Visible filter / search controls to narrow options",
+            "evidence": "superset-frontend/plugins/plugin-chart-ag-grid-table/src/AgGridTable/components/Filter.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "keyboard-shortcuts",
+            "law": "jakobs-law",
+            "name": "Keyboard shortcuts for core actions",
+            "evidence": "dep: mousetrap",
+            "kind": "dependency"
+          },
+          {
+            "id": "url-synced-state",
+            "law": "jakobs-law",
+            "name": "URL-synced view state (filters / paging survive back button)",
+            "evidence": "superset-frontend/src/explore/components/controls/FilterControl/AdhocFilterEditPopoverSimpleTabContent/useAdvancedDataTypes.ts -> queryParams",
+            "kind": "source"
+          },
+          {
+            "id": "skeleton-loading",
+            "law": "doherty-threshold",
+            "name": "Skeleton loading placeholders",
+            "evidence": "superset-frontend/packages/superset-ui-core/src/components/Skeleton/index.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "loading-indicator",
+            "law": "doherty-threshold",
+            "name": "Spinner / loading / busy indicators for async work",
+            "evidence": "superset-frontend/packages/superset-ui-core/src/components/Loading/index.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "tabbed-content",
+            "law": "millers-law",
+            "name": "Tabs / segmented views to chunk related content",
+            "evidence": "superset-frontend/packages/superset-ui-core/src/components/Tabs/Tabs.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "pagination-virtualization",
+            "law": "chunking",
+            "name": "Pagination or virtualized lists for long data sets",
+            "evidence": "dep: react-window",
+            "kind": "dependency"
+          },
+          {
+            "id": "form-sections",
+            "law": "chunking",
+            "name": "Forms chunked into fieldsets / labelled sections",
+            "evidence": "superset-frontend/src/components/Datasource/components/Fieldset/index.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "pinned-action-bar",
+            "law": "fittss-law",
+            "name": "Pinned / footer action bar for primary actions",
+            "evidence": "superset-frontend/src/dashboard/components/nativeFilters/ConfigModal/ModalFooter.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "toast-feedback",
+            "law": "peak-end-rule",
+            "name": "Toast / snackbar confirmation for action outcomes",
+            "evidence": "superset-frontend/src/components/MessageToasts/Toast.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "empty-state",
+            "law": "peak-end-rule",
+            "name": "Guided empty states with a next action",
+            "evidence": "superset-frontend/packages/superset-ui-core/src/chart/components/NoResultsComponent.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "inline-validation",
+            "law": "peak-end-rule",
+            "name": "Inline field-level validation and error messages",
+            "evidence": "superset-frontend/src/components/Modal/ModalFormField.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "undo-action",
+            "law": "peak-end-rule",
+            "name": "Undo affordance for reversible actions",
+            "evidence": "dep: redux-undo",
+            "kind": "dependency"
+          },
+          {
+            "id": "progress-to-goal",
+            "law": "zeigarnik-effect",
+            "name": "Progress bars / rings toward completion",
+            "evidence": "superset-frontend/packages/superset-ui-core/src/components/Progress/index.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "status-badges",
+            "law": "von-restorff-effect",
+            "name": "Semantic status badges / pills",
+            "evidence": "superset-frontend/packages/superset-ui-core/src/components/Badge/index.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "input-normalization",
+            "law": "postels-law",
+            "name": "Lenient input normalization (trim / case-insensitive / parsing)",
+            "evidence": "superset-frontend/src/features/databases/DatabaseModal/DatabaseConnectionForm/EmbeddedCredentialsField.tsx -> .trim()",
+            "kind": "source"
+          },
+          {
+            "id": "smart-input-widgets",
+            "law": "teslers-law",
+            "name": "Smart input widgets (date pickers, sliders, switches, comboboxes)",
+            "evidence": "superset-frontend/packages/superset-ui-core/src/components/ColorPicker/index.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "destructive-confirm",
+            "law": "mental-model",
+            "name": "Confirmation dialog for destructive actions",
+            "evidence": "superset-frontend/packages/superset-ui-core/src/components/ConfirmModal/index.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "debounced-autosave",
+            "law": "parkinsons-law",
+            "name": "Debounced inputs or autosave to absorb effort",
+            "evidence": "superset-frontend/src/explore/components/controls/FilterControl/AdhocFilterEditPopoverSimpleTabContent/useAdvancedDataTypes.ts -> debounce",
+            "kind": "source"
+          },
+          {
+            "id": "tooltips-help",
+            "law": "working-memory",
+            "name": "Tooltips / help text for unfamiliar controls",
+            "evidence": "superset-frontend/packages/superset-core/src/components/Tooltip/index.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "focus-management",
+            "law": "selective-attention",
+            "name": "Explicit focus management and visible focus states",
+            "evidence": "superset-frontend/src/explore/components/controls/FilterControl/AdhocFilterEditPopoverSimpleTabContent/index.tsx -> autoFocus",
+            "kind": "source"
+          },
+          {
+            "id": "design-tokens",
+            "law": "aesthetic-usability-effect",
+            "name": "Design token / theme system",
+            "evidence": "superset-frontend/packages/superset-core/src/theme/GlobalStyles.tsx",
+            "kind": "path"
+          },
+          {
+            "id": "card-containers",
+            "law": "law-of-common-region",
+            "name": "Bounded card / panel containers group related content",
+            "evidence": "superset-frontend/packages/superset-ui-core/src/components/Card/index.tsx",
+            "kind": "path"
+          }
+        ],
+        "stats": {
+          "sourceFilesAnalyzed": 28,
+          "behaviorSourcePaths": 2644,
+          "filesRequested": 28,
+          "filesFetched": 28
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "note": "SYNTHETIC fixture for the UI behavior pipeline (--offline mode and tests). Not a real repository; never cite its frequencies as evidence.",
+  "meta": {
+    "slug": "corbi-fixture/sample-behavior-dashboard",
+    "name": "sample-behavior-dashboard",
+    "description": "Synthetic dashboard fixture with representative UI behavior source snippets.",
+    "stars": 0,
+    "forks": 0,
+    "license": "MIT",
+    "language": "TypeScript",
+    "homepage": "https://example.invalid",
+    "topics": ["dashboard", "admin"],
+    "pushedAt": "2026-01-01T00:00:00Z",
+    "htmlUrl": null
+  },
+  "manifests": {
+    "package.json": {
+      "name": "sample-behavior-dashboard",
+      "private": true,
+      "dependencies": {
+        "react": "^19.0.0",
+        "react-dom": "^19.0.0",
+        "cmdk": "^1.0.0",
+        "react-loading-skeleton": "^3.5.0",
+        "sonner": "^1.7.0",
+        "react-hook-form": "^7.0.0",
+        "zod": "^3.0.0",
+        "@radix-ui/react-accordion": "^1.2.0",
+        "@tanstack/react-table": "^8.20.0",
+        "react-joyride": "^2.9.0",
+        "lucide-react": "^0.460.0",
+        "framer-motion": "^11.0.0",
+        "class-variance-authority": "^0.7.0"
+      }
+    }
+  },
+  "readme": "# Sample Behavior Dashboard\n\nSynthetic README for offline behavior pipeline runs and tests.\n",
+  "paths": [
+    "README.md",
+    "package.json",
+    "tsconfig.json",
+    "src/components/command/CommandPalette.tsx",
+    "src/components/feedback/SkeletonTable.tsx",
+    "src/components/feedback/ToastProvider.tsx",
+    "src/components/forms/FormField.tsx",
+    "src/components/navigation/Sidebar.tsx",
+    "src/components/onboarding/OnboardingChecklist.tsx",
+    "src/components/buttons/PrimaryButton.tsx",
+    "src/components/empty/EmptyState.tsx",
+    "src/components/ui/button.tsx",
+    "src/theme/tokens.css",
+    "e2e/shortcuts.spec.ts",
+    "testdata/stepper/Wizard.tsx",
+    "docs/empty-state.mdx"
+  ],
+  "sources": {
+    "src/components/command/CommandPalette.tsx": "export function CommandPalette() {\n  return (\n    <CommandDialog>\n      <CommandInput placeholder=\"Search commands\" />\n    </CommandDialog>\n  );\n}\n",
+    "src/components/feedback/SkeletonTable.tsx": "export const SkeletonTable = () => <Skeleton className=\"animate-pulse h-6 w-full\" />;\n",
+    "src/components/feedback/ToastProvider.tsx": "import { Toaster, toast } from \"sonner\";\nexport const notifySaved = () => toast(\"Saved\");\nexport const ToastHost = () => <Toaster richColors />;\n",
+    "src/components/forms/FormField.tsx": "export function FormField({ errorMessage }) {\n  const normalized = errorMessage.trim().toLowerCase();\n  return <p role=\"alert\" aria-invalid={Boolean(normalized)}>{errorMessage}</p>;\n}\n",
+    "src/components/navigation/Sidebar.tsx": "export function Sidebar({ active }) {\n  const [collapsed] = useLocalStorage(\"sidebar-collapsed\", false);\n  return (\n    <SidebarSection>\n      <NavGroup>\n        <a aria-current={active ? \"page\" : undefined} href=\"/\">Dashboards</a>\n      </NavGroup>\n    </SidebarSection>\n  );\n}\n",
+    "src/components/onboarding/OnboardingChecklist.tsx": "export function OnboardingChecklist() {\n  return (\n    <section>\n      <h2>Getting started</h2>\n      <ChecklistItem label=\"Connect a data source\" />\n      <button>SkipForNow</button>\n    </section>\n  );\n}\n",
+    "src/components/buttons/PrimaryButton.tsx": "export const PrimaryButton = () => <Button variant=\"primary\">Save</Button>;\n",
+    "src/components/empty/EmptyState.tsx": "export function EmptyState() {\n  return <EmptyState title=\"No dashboards yet\" actionLabel=\"Create dashboard\" />;\n}\n",
+    "src/components/ui/button.tsx": "export const buttonVariants = cva(\"inline-flex items-center\", {\n  variants: {\n    variant: {\n      default: \"bg-primary text-white\",\n      outline: \"border\",\n    },\n  },\n});\n",
+    "src/theme/tokens.css": ":root {\n  --color-primary: #2255ff;\n  --color-surface: #ffffff;\n}\n",
+    "e2e/shortcuts.spec.ts": "test(\"shortcut\", async () => { useHotkeys(\"k\", open); });\n",
+    "testdata/stepper/Wizard.tsx": "export const Wizard = () => <Stepper currentStep={2} />;\n",
+    "docs/empty-state.mdx": "EmptyState component docs.\n"
+  }
+}

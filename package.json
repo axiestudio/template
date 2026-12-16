@@ -1,0 +1,15 @@
+{
+  "name": "corbi",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lint": "oxlint",
+    "lint:fix": "oxlint --fix",
+    "test:lint": "node --test \"tools/oxlint/tests/*.test.mjs\"",
+    "check:structure": "node tools/check-structure.mjs",
+    "check": "npm run check:structure && npm run lint && npm run test:lint"
+  },
+  "devDependencies": {
+    "oxlint": "^1.98.0"
+  }
+}

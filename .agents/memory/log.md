@@ -52,3 +52,9 @@ Newest at the bottom. One entry per session: `## YYYY-MM-DD — <topic>`.
   `.env` as-is after being warned (both Databento keys, admin password,
   BetterAuth secret are now in public history — rotate if needed).
 - Docs: `docs/2026-12-16-github-publish-wrapup/`.
+
+- Push complete: commit `2970334` (566 files, imports 884,775 lines) pushed to
+  `origin main` of public `axiestudio/template`; `.env`, 228 `data/gold/raw/`
+  chunks, `manifest.json`, archive and exports are on GitHub (verified via
+  raw.githubusercontent.com HTTP 200). Follow-up commit added sierrachart
+  context edit. Local tree clean.

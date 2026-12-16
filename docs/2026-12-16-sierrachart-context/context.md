@@ -116,6 +116,36 @@ account every exchange shows `[ ! ] [Todo]` for both — nothing is active yet.
 - Requires email verification to activate; paid usage time stacks on top of
   the 21 trial days.
 
+## Can the data be pulled without the Sierra Chart app?
+
+**No — not for CME/EUREX/NASDAQ/CBOE/US-equity data.** From the live docs:
+
+- Data is received and stored only by the SC desktop app (Windows 64-bit; Mac/Linux
+  via Wine/Crossover + Zip Installer). Local files are `.scid` intraday binary
+  (`doc/IntradayDataFileFormat.html`), daily files, and market depth files
+  (`doc/MarketDepthDataFileFormat.html`); the app can also export ASCII.
+- SC has a **DTC Protocol Server** (open protocol, TCP/WebSocket, binary/JSON) but
+  `doc/DTCServer.php` → Restrictions says: "It is not possible to access real-time or
+  historical data from the CME Group of exchanges, EUREX, NASDAQ, CBOE, US equities
+  data originating from UTP or CTA, from the DTC Protocol server. Requests are
+  rejected in these cases." Connections are also limited to the local machine, and
+  the Historical Price Data Server only serves data already downloaded by the app
+  (one request per connection, port 11098).
+- Denali real-time data requires one of the **Integrated** packages (10/11/12,
+  from 36 USD/mo) + exchange fees; Base packages (26/36 USD) cannot use Denali.
+  Non-professional CME fees (USD/mo): CME/CBOT/COMEX/NYMEX top-of-book 2.00,
+  with market depth 13.50, full CME group with depth 40.50; professional/no-trading-
+  account full CME group 145.00. EUREX EOBI 25, NASDAQ TotalView 17,
+  US Equities Consolidated Tape 10, CFE top-of-book 10 / depth 12.
+  Non-professional fees need a verified funded futures trading account.
+- Trial data (delayed, restricted `_Free_Trial_Symbols`) is useless as a data source.
+
+**Practical ways to get data without SC's UI**: run SC on a Windows VM/Wine as a
+collector and read `.scid` files (documented binary format) with your own code; DTC
+server only works for non-restricted feeds (Forex/CFD, crypto, market statistics).
+For API-first CME/gold data the project already uses **Databento**
+(`docs/2026-12-16-gold-data-download/`).
+
 ## Practical takeaways
 
 - The account is 1 day old on a 22-day free trial; it has 0 service balance and

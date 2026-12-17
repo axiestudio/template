@@ -924,63 +924,25 @@ def add_digits(font, F):
     q.sk([("M", 0, a), ("L", 520, a)])
     q.finalize()
 
-    # 3 — cubic skeleton with a mid nub
-    def ops_three(cx, a_):
-        p0 = (round(cx - 165), round(CH * 0.82))
-        p1 = (round(cx + 200), round(CH * 0.74))
-        pn = (round(cx - 40), round(CH * 0.51))
-        p2 = (round(cx + 205), round(CH * 0.30))
-        p3 = (round(cx - 185), round(CH * 0.16))
-        ops = [("M", p0[0], p0[1])]
-        ops.append(
-            (
-                "C",
-                round(cx - 150),
-                round(CH * 0.99),
-                round(cx + 190),
-                round(CH * 0.99),
-                p1[0],
-                p1[1],
-            )
-        )
-        ops.append(
-            (
-                "C",
-                round(cx + 200),
-                round(CH * 0.63),
-                round(cx + 130),
-                round(CH * 0.55),
-                pn[0],
-                pn[1],
-            )
-        )
-        ops.append(
-            (
-                "C",
-                round(cx + 130),
-                round(CH * 0.47),
-                round(cx + 220),
-                round(CH * 0.40),
-                p2[0],
-                p2[1],
-            )
-        )
-        ops.append(
-            (
-                "C",
-                round(cx + 195),
-                round(CH * 0.18),
-                round(cx - 130),
-                round(CH * 0.10),
-                p3[0],
-                p3[1],
-            )
-        )
-        return [ops]
-
+    # 3 — two stacked right bowls joined by a middle tongue
     q = g("3", 520)
-    for ops in ops_three(260.0, a):
-        q.sk(ops)
+    cx = 260.0
+    rx = cx - a
+    y_mid = CH / 2.0
+    top = CH + OV - a
+    bot = -OV + a
+    cy_t = (top + y_mid) / 2.0
+    ry_t = (top - y_mid) / 2.0
+    cy_l = (y_mid + bot) / 2.0
+    ry_l = (y_mid - bot) / 2.0
+    x0, y0 = pt(cx, cy_t, rx, ry_t, 170)
+    upper = [("M", x0, y0)]
+    arc_to(upper, cx, cy_t, rx, ry_t, 170, -90)
+    upper.append(("L", cx - 74.0, y_mid))
+    q.sk(upper)
+    lower = [("M", cx, y_mid)]
+    arc_to(lower, cx, cy_l, rx, ry_l, 90, -170)
+    q.sk(lower)
     q.finalize()
 
     # 4

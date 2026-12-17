@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Corbi Grotesk — digits specimen</title>
+    <style>
+      @font-face { font-family: "Corbi Grotesk"; font-weight: 400; font-display: block; src: url("../../app/frontend/public/fonts/CorbiGrotesk-Regular.woff2") format("woff2"); }
+      @font-face { font-family: "Corbi Grotesk"; font-weight: 500; font-display: block; src: url("../../app/frontend/public/fonts/CorbiGrotesk-Medium.woff2") format("woff2"); }
+      @font-face { font-family: "Corbi Grotesk"; font-weight: 600; font-display: block; src: url("../../app/frontend/public/fonts/CorbiGrotesk-SemiBold.woff2") format("woff2"); }
+      @font-face { font-family: "Corbi Grotesk"; font-weight: 700; font-display: block; src: url("../../app/frontend/public/fonts/CorbiGrotesk-Bold.woff2") format("woff2"); }
+      * { box-sizing: border-box; }
+      body { margin: 0; padding: 28px 32px 40px; background: #000; color: #ededed; font-family: "Corbi Grotesk", system-ui, sans-serif; }
+      h1 { font-size: 20px; font-weight: 600; margin: 0 0 4px; }
+      p { margin: 0 0 18px; font-size: 12px; color: #a1a1a1; }
+      section { border-top: 1px solid #1f1f1f; padding: 14px 0 18px; }
+      .label { font-size: 12px; font-weight: 500; color: #a1a1a1; margin-bottom: 10px; }
+      .cells { display: flex; gap: 0; flex-wrap: nowrap; }
+      .cell { position: relative; width: 132px; height: 220px; border: 1px dashed #2e2e2e; margin-right: -1px; }
+      .cell span { position: absolute; inset: 0; font-size: 220px; line-height: 220px; text-align: center; }
+      .cell::before, .cell::after { content: ""; position: absolute; left: 0; right: 0; height: 1px; pointer-events: none; }
+      .cell::before { top: 10%; background: rgba(255, 178, 36, 0.35); }
+      .cell::after { top: 80%; background: rgba(0, 112, 243, 0.6); }
+      .cells .cell:last-child::after { box-shadow: 0 43px 0 rgba(229, 72, 77, 0.4); }
+      .big { font-size: 132px; line-height: 1; letter-spacing: 0; white-space: nowrap; }
+      .data { font-size: 44px; line-height: 1.25; white-space: nowrap; color: #ededed; }
+      .data em { font-style: normal; color: #45a557; }
+      .data b { font-weight: inherit; color: #e5484d; }
+    </style>
+  </head>
+  <body>
+    <h1>Corbi Grotesk — digits specimen</h1>
+    <p>Dashed box = advance width (600/1000 em). Amber = cap height (700), blue = baseline, red = descender. Ink must stay inside the box.</p>
+    <div id="out"></div>
+    <script>
+      const weights = [["400", "Regular"], ["500", "Medium"], ["600", "SemiBold"], ["700", "Bold"]];
+      const out = document.getElementById("out");
+      for (const [w, name] of weights) {
+        const section = document.createElement("section");
+        section.style.fontWeight = w;
+        section.innerHTML = `
+          <div class="label">${w} ${name}</div>
+          <div class="cells">${[..."0123456789"].map((d) => `<div class="cell"><span>${d}</span></div>`).join("")}</div>
+          <div class="big" style="margin-top:18px">0123456789</div>
+          <div class="data">$1,234.56 <em>+0.50%</em> <b>-2.82</b> 0.1234 00:15 1H 4H 1D 1W</div>`;
+        out.appendChild(section);
+      }
+    </script>
+  </body>
+</html>

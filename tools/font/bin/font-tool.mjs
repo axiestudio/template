@@ -9,6 +9,7 @@ const fontDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..")
 const repoRoot = path.resolve(fontDir, "..", "..");
 const localBinDir = path.join(fontDir, ".bin");
 const generator = path.join(fontDir, "generate_corbi_grotesk.py");
+const validator = path.join(fontDir, "validate_corbi_grotesk.py");
 const fontsDir = path.join(repoRoot, "app", "frontend", "public", "fonts");
 const WEIGHTS = ["Regular", "Medium", "SemiBold", "Bold"];
 const FONTFORGE_RELEASE = "https://github.com/fontforge/fontforge/releases/tag/20230101";
@@ -30,6 +31,9 @@ Commands:
                             and extracts without admin. Other OS: manual instructions.
   generate [outDir]         Run the generator with ffpython (default outDir:
                             app/frontend/public/fonts)
+  validate [outDir]         Metric + coverage check of the generated fonts
+                            (advance-box containment, tabular digits, contours);
+                            exits 1 on any violation
   run -- <args...>          Passthrough to the FontForge CLI (fontforge)
   python -- <args...>       Passthrough to FontForge's Python (ffpython)
 
@@ -348,6 +352,20 @@ async function main() {
     );
     if (!existsSync(generator)) throw new Error(`Generator missing: ${generator}`);
     const argv = [generator];
+    if (args.outDir) argv.push(args.outDir);
+    const result = spawnSync(ffpython, argv, { stdio: "inherit" });
+    if (result.error) throw result.error;
+    return exitStatus(result);
+  }
+
+  if (args.command === "validate") {
+    const ffpython = requireBinary(
+      resolveAll().ffpython,
+      "ffpython",
+      "Install FontForge (asks permission first): node tools/font/bin/font-tool.mjs install",
+    );
+    if (!existsSync(validator)) throw new Error(`Validator missing: ${validator}`);
+    const argv = [validator];
     if (args.outDir) argv.push(args.outDir);
     const result = spawnSync(ffpython, argv, { stdio: "inherit" });
     if (result.error) throw result.error;

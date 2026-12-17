@@ -34,7 +34,22 @@ human can verify it in the source repo in seconds.
 | UI-behavior pipeline | `bin/run-ui-behavior-pipeline.mjs` | Laws of UX behavior frequencies → `reports/*-ui-behavior-benchmark.*` |
 | Lint policy (centralized) | `../docs/lint-policy.md`, `oxlint/`, `check-structure.mjs` | `npm run check` gate: no comments/fallbacks/compat, shadcn+Stealth only, no `apps/` |
 | Browser | `browser/bin/corbi-browser.mjs` | agent-browser: Obscura headless / Chrome headed+headless; reuse one session/tab |
+| Font creator | `font/bin/font-tool.mjs` | [FontForge](https://github.com/fontforge/fontforge) wrapper: check/install (permission-gated) + Corbi Grotesk generator (`generate`) |
+| SVG tool | `svg/bin/svg-tool.mjs` | [Inkscape](https://gitlab.com/inkscape/inkscape) wrapper (downloads: https://inkscape.org/): check/install (permission-gated), PNG export, plain-SVG optimize, CLI passthrough |
 | Rename | `rename/bin/rename.mjs` | Rebrand corbi → new name across `.agents/` |
+
+### Binary tools — installs are permission-gated
+
+`tools/browser`, `tools/font` and `tools/svg` shell out to local binaries.
+Each has `check` (locate + version, `--strict` fails when unusable) and
+`install`. **`install` asks the human first**: without `--yes` it prints the
+plan and exits 2 (or prompts on a TTY). Never run `install --yes` without
+explicit human approval. Binaries live in each tool's gitignored `.bin/`
+(`tools/browser/.bin/`, `tools/font/.bin/`, `tools/svg/.bin/`) and never
+need admin rights on Windows (portable archives).
+
+- `tools/font/bin/font-tool.mjs` — FontForge (https://github.com/fontforge/fontforge)
+- `tools/svg/bin/svg-tool.mjs` — Inkscape (https://gitlab.com/inkscape/inkscape, https://inkscape.org/)
 
 ## Why (Jakob's Law)
 

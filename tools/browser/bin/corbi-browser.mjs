@@ -144,7 +144,7 @@ function exitStatus(result) {
 }
 
 function resolveAll(args) {
-  const env = { ...process.env };
+  const env = process.env;
   if (args.chromePath) env.CHROME_PATH = args.chromePath;
   if (args.obscuraPath) env.OBSCURA_PATH = args.obscuraPath;
   if (args.cdpUrl) env.OBSCURA_CDP_URL = args.cdpUrl;

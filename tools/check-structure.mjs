@@ -12,6 +12,7 @@ function walk(directory) {
   for (const entry of readdirSync(directory, { withFileTypes: true })) {
     if (!entry.isDirectory()) continue;
     if (SKIP_DIRS.has(entry.name)) continue;
+    if (entry.name.startsWith(".")) continue;
     const full = join(directory, entry.name);
     if (entry.name.toLowerCase() === BANNED_DIRECTORY) {
       found.push(relative(root, full).replaceAll("\\", "/"));

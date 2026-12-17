@@ -32,7 +32,7 @@ The `app/` three-layer split is a deliberate Corbi deviation from the top-repo n
 | `app/backend/` | API transport only |
 | `app/domain/` | Business logic core, framework-free |
 | `.agents/skills/` | Custom skills (see Skills) |
-| `tools/` | Research pipelines, browser tool, rename tool, lint plugin |
+| `tools/` | Research pipelines, browser / font / SVG tools, rename tool, lint plugin |
 | `docs/` | Lint policy, brand kit (pending), archived initiatives |
 | `.github/` | CI workflow, templates, ownership |
 
@@ -74,7 +74,13 @@ Custom skills only — nothing installed.
 | UI-behavior pipeline | Laws of UX behavior frequencies → `tools/reports/` |
 | Lint gate | `docs/lint-policy.md` enforced by oxlint; `npm run check` |
 | `tools/browser/` | agent-browser: Obscura headless, Chrome headed/headless |
+| `tools/font/` | Font creator — [FontForge](https://github.com/fontforge/fontforge) wrapper + typeface generator |
+| `tools/svg/` | SVG tool — [Inkscape](https://gitlab.com/inkscape/inkscape) wrapper (downloads: https://inkscape.org/) |
 | `tools/rename/` | Rebrand `corbi` → new name across `.agents/` |
+
+`tools/browser`, `tools/font` and `tools/svg` install their binaries with
+`install`, which **asks the human first** (`--yes` only after the human
+agrees); binaries land in each tool's gitignored `.bin/`, never system-wide.
 
 ## Get started
 
@@ -85,6 +91,8 @@ node tools/bin/run-ui-behavior-pipeline.mjs --limit 10
 npm --prefix tools/browser install              # browser tool (one-time)
 node tools/browser/bin/corbi-browser.mjs check --strict
 node tools/browser/bin/corbi-browser.mjs snapshot https://example.com
+node tools/font/bin/font-tool.mjs check --strict   # FontForge + typeface generator
+node tools/svg/bin/svg-tool.mjs check --strict     # Inkscape SVG tool
 ```
 
 ## Documentation

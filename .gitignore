@@ -5,6 +5,9 @@ node_modules/
 # Local tool setup / outputs
 tools/browser/.bin/
 tools/browser/artifacts/
+tools/font/.bin/
+tools/svg/.bin/
+tools/svg/artifacts/
 tools/.cache/
 
 # Build output

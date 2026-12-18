@@ -81,6 +81,8 @@ Custom skills only — never install external skill packs into this repo.
 | `tools/browser/` | agent-browser wrapper. `headless` = Obscura (or `--engine chrome` headless), `headed` = Chrome. Doctor: `node tools/browser/bin/corbi-browser.mjs check --strict`; commands: `snapshot`, `text`, `outline`, `screenshot`, `pdf`, `run -- …`, `close`, `cleanup`. RULE: reuse the one canonical session/tab — navigate it, never respawn per command; idle timeout + `cleanup` sweep staleness; missing pieces install only via `install` after asking the user |
 | `tools/font/` | Font creator: FontForge wrapper + typeface generator. Doctor: `node tools/font/bin/font-tool.mjs check --strict`; commands: `install` (asks the human first), `generate [outDir]`, `run -- …`, `python -- …`; upstream https://github.com/fontforge/fontforge. Binary lives in gitignored `tools/font/.bin/` |
 | `tools/svg/` | SVG tool: Inkscape wrapper. Doctor: `node tools/svg/bin/svg-tool.mjs check --strict`; commands: `install` (asks the human first), `export in.svg [out]` (PNG), `optimize in.svg [out]`, `run -- …`; upstream (GitLab) https://gitlab.com/inkscape/inkscape, downloads https://inkscape.org/. Binary lives in gitignored `tools/svg/.bin/` |
+| `tools/motion/` | 3D + animation + physics studio (zero-dep): `mesh-tool.mjs` (models → GLB/OBJ/STL/PNG/GIF), `anim-tool.mjs` (scenes → animated SVG/GIF/sprite), `physics-tool.mjs` (2D solver + install-gated Rapier/Box2D/MuJoCo bridges), `motion-viewer.mjs` (`docs/showcase/motion-toolkit.html`). Doctor: `check --strict`; tests: `node --test tools/motion/tests/*.test.mjs`; outputs `docs/showcase/assets/` |
+| `tools/toonz/` | OpenToonz bridge (`opentoonz/opentoonz`): `check --strict`, `install` (asks the human first), `inspect scene.tnz [--json]`, `render` via `tcomposer`, `run`/`gui` passthrough; binary in gitignored `tools/toonz/.bin/` |
 | `tools/rename/` | Rebrand `corbi` → new project name across `.agents/` (dry-run default, `--yes` to apply, swap `--from`/`--to` to reverse). Template-reuse step |
 
 ## Standing rules (non-negotiable)
@@ -90,8 +92,10 @@ Custom skills only — never install external skill packs into this repo.
   main agent integrates and re-verifies.
 - **No git commands** — only if the user explicitly allows *and*
   commands it in that request. No exceptions, no "just status".
-- **Binary tools ask first.** `tools/browser`, `tools/font` and `tools/svg`
-  shell out to local binaries in gitignored `.bin/` folders. Each has
+- **Binary tools ask first.** `tools/browser`, `tools/font`, `tools/svg` and
+  `tools/toonz` shell out to local binaries in gitignored `.bin/` folders
+  (`tools/motion/bin/physics-tool.mjs install --engine rapier|box2d|mujoco`
+  is gated the same way). Each has
   `check` (locate + version) and `install`. **The agent must ask the human
   for permission before installing**: `install` only prints the plan and
   exits 2 unless the human agreed (then `--yes`, or confirm at the TTY

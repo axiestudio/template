@@ -36,17 +36,24 @@ human can verify it in the source repo in seconds.
 | Browser | `browser/bin/corbi-browser.mjs` | agent-browser: Obscura headless / Chrome headed+headless; reuse one session/tab |
 | Font creator | `font/bin/font-tool.mjs` | [FontForge](https://github.com/fontforge/fontforge) wrapper: check/install (permission-gated) + Corbi Grotesk generator (`generate`) |
 | SVG tool | `svg/bin/svg-tool.mjs` | [Inkscape](https://gitlab.com/inkscape/inkscape) wrapper (downloads: https://inkscape.org/): check/install (permission-gated), PNG export, plain-SVG optimize, CLI passthrough |
+| Motion 3D | `motion/bin/mesh-tool.mjs` | 3D design: op-graph models → GLB/OBJ/STL/mesh JSON + software-rendered PNG (2x SSAA, shadow map) + turntable GIF (`docs/showcase/assets/models/`) |
+| Motion anim | `motion/bin/anim-tool.mjs` | Animation: keyframe scenes (30 easings incl. spring) → animated SVG (SMIL), GIF, sprite sheet PNG + JSON (`docs/showcase/assets/anim/`) |
+| Motion physics | `motion/bin/physics-tool.mjs` | Physics: deterministic 2D impulse solver + install-gated bridges (Rapier, Box2D/planck, MuJoCo) → trajectory JSON, replay SVG/GIF (`docs/showcase/assets/physics/`) |
+| Motion viewer | `motion/bin/motion-viewer.mjs` | Self-contained showcase page (`docs/showcase/motion-toolkit.html`) with interactive 3D canvas |
+| OpenToonz bridge | `toonz/bin/toonz-tool.mjs` | [OpenToonz](https://github.com/opentoonz/opentoonz) wrapper: check/install (permission-gated), `inspect` TNZ scene XML, `render` via tcomposer, `run`/`gui` passthrough |
 | Rename | `rename/bin/rename.mjs` | Rebrand corbi → new name across `.agents/` |
 
 ### Binary tools — installs are permission-gated
 
-`tools/browser`, `tools/font` and `tools/svg` shell out to local binaries.
-Each has `check` (locate + version, `--strict` fails when unusable) and
-`install`. **`install` asks the human first**: without `--yes` it prints the
-plan and exits 2 (or prompts on a TTY). Never run `install --yes` without
+`tools/browser`, `tools/font`, `tools/svg` and `tools/toonz` shell out to local
+binaries (and `tools/motion/bin/physics-tool.mjs install` adds optional engine
+bridges). Each has `check` (locate + version, `--strict` fails when unusable)
+and `install`. **`install` asks the human first**: without `--yes` it prints
+the plan and exits 2 (or prompts on a TTY). Never run `install --yes` without
 explicit human approval. Binaries live in each tool's gitignored `.bin/`
-(`tools/browser/.bin/`, `tools/font/.bin/`, `tools/svg/.bin/`) and never
-need admin rights on Windows (portable archives).
+(`tools/browser/.bin/`, `tools/font/.bin/`, `tools/svg/.bin/`,
+`tools/toonz/.bin/`, `tools/motion/.bin/`) and never need admin rights on
+Windows (portable archives).
 
 - `tools/font/bin/font-tool.mjs` — FontForge (https://github.com/fontforge/fontforge)
 - `tools/svg/bin/svg-tool.mjs` — Inkscape (https://gitlab.com/inkscape/inkscape, https://inkscape.org/)

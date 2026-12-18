@@ -1,0 +1,10 @@
+{
+  "name": "torus-knot",
+  "title": "Trefoil torus knot",
+  "kind": "parametric curve tube",
+  "params": { "p": 2, "q": 3 },
+  "color": "#0070F3",
+  "ops": [
+    { "op": "torusKnot", "scale": 0.86, "tube": 0.21, "p": "$p", "q": "$q", "segments": 180, "tubular": 18, "color": "#0070F3" }
+  ]
+}

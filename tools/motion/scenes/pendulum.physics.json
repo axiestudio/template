@@ -1,0 +1,83 @@
+{
+ "name": "pendulum",
+ "title": "Distance joints swing",
+ "kind": "constraints + gravity",
+ "width": 640,
+ "height": 400,
+ "fps": 30,
+ "duration": 4.0,
+ "gravity": [
+  0,
+  9.8
+ ],
+ "worldScale": 46,
+ "origin": [
+  320,
+  168
+ ],
+ "background": "#07090D",
+ "bodies": [
+  {
+   "id": "hanger",
+   "shape": "box",
+   "w": 11,
+   "h": 0.2,
+   "x": 0,
+   "y": -3.44,
+   "static": true,
+   "color": "#1B1F27"
+  },
+  {
+   "id": "pivot-1",
+   "shape": "circle",
+   "r": 0.16,
+   "x": -3.0,
+   "y": -3.2,
+   "static": true,
+   "color": "#EDEDED"
+  },
+  {
+   "id": "pendulum-1",
+   "shape": "circle",
+   "r": 0.46,
+   "x": -0.5568,
+   "y": -2.3107,
+   "restitution": 0.45,
+   "friction": 0.2,
+   "color": "#0070F3"
+  },
+  {
+   "id": "pivot-2",
+   "shape": "circle",
+   "r": 0.16,
+   "x": 2.4,
+   "y": -3.2,
+   "static": true,
+   "color": "#EDEDED"
+  },
+  {
+   "id": "pendulum-2",
+   "shape": "circle",
+   "r": 0.46,
+   "x": 0.3716,
+   "y": -2.6565,
+   "restitution": 0.45,
+   "friction": 0.2,
+   "color": "#52A8FF"
+  }
+ ],
+ "joints": [
+  {
+   "type": "distance",
+   "a": "pivot-1",
+   "b": "pendulum-1",
+   "length": 2.6
+  },
+  {
+   "type": "distance",
+   "a": "pivot-2",
+   "b": "pendulum-2",
+   "length": 2.1
+  }
+ ]
+}

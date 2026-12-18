@@ -1,0 +1,13 @@
+{
+  "name": "gear",
+  "title": "Parametric spur gear",
+  "kind": "mechanical part",
+  "params": { "teeth": 16 },
+  "color": "#0070F3",
+  "ops": [
+    { "op": "gear", "teeth": "$teeth", "rOuter": 2.18, "rRoot": 1.74, "depth": 0.52, "toothRatio": 0.52, "translate": [0, 0, 0], "color": "#0070F3", "smooth": false },
+    { "op": "cylinder", "radius": 0.7, "height": 0.98, "segments": 40, "translate": [0, -0.23, 0], "color": "#0E141D", "smooth": true },
+    { "op": "torus", "radius": 0.7, "tube": 0.075, "segments": 48, "tubular": 14, "translate": [0, 0.54, 0], "color": "#52A8FF" },
+    { "op": "ring", "count": 6, "radius": 1.18, "rotateChild": false, "translate": [0, 0.54, 0], "child": { "op": "cylinder", "radius": 0.17, "height": 0.15, "segments": 20, "color": "#EDEDED", "smooth": true } }
+  ]
+}

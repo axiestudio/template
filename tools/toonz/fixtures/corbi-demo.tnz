@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<scene fps="24" width="1920" height="1080" frameCount="72">
+  <columns>
+    <column name="bg" level="bg" from="1" to="48" step="1"/>
+    <column name="mark" level="mark" from="1" to="72" step="1"/>
+  </columns>
+  <levels>
+    <level name="bg" path="+drawings/bg..png" frames="48"/>
+    <level name="mark" path="+drawings/mark..png" frames="72"/>
+  </levels>
+</scene>

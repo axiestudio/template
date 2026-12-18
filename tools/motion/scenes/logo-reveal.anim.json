@@ -1,0 +1,364 @@
+{
+ "name": "logo-reveal",
+ "title": "Corbi mark assembly",
+ "kind": "brand intro",
+ "width": 640,
+ "height": 400,
+ "fps": 30,
+ "duration": 2.6,
+ "background": "#07090D",
+ "layers": [
+  {
+   "type": "circle",
+   "r": 150,
+   "fill": "#0A1626",
+   "x": 320,
+   "y": 214,
+   "keyframes": [
+    {
+     "t": 0,
+     "x": 320,
+     "y": 214,
+     "sx": 0.35,
+     "sy": 0.35,
+     "opacity": 0,
+     "ease": "linear"
+    },
+    {
+     "t": 1.0,
+     "x": 320,
+     "y": 214,
+     "sx": 1,
+     "sy": 1,
+     "opacity": 1,
+     "ease": "cubicOut"
+    }
+   ]
+  },
+  {
+   "type": "circle",
+   "r": 196,
+   "stroke": "#14324F",
+   "strokeWidth": 2,
+   "x": 320,
+   "y": 214,
+   "keyframes": [
+    {
+     "t": 0.1,
+     "x": 320,
+     "y": 214,
+     "sx": 0.5,
+     "sy": 0.5,
+     "opacity": 0,
+     "ease": "linear"
+    },
+    {
+     "t": 1.2,
+     "x": 320,
+     "y": 214,
+     "sx": 1,
+     "sy": 1,
+     "opacity": 0.9,
+     "ease": "backOut"
+    }
+   ]
+  },
+  {
+   "type": "rect",
+   "w": 430,
+   "h": 6,
+   "rx": 3,
+   "fill": "#1D222B",
+   "x": 320,
+   "y": 352,
+   "keyframes": [
+    {
+     "t": 0,
+     "x": 320,
+     "y": 352,
+     "sx": 0.2,
+     "sy": 1,
+     "opacity": 0,
+     "ease": "linear"
+    },
+    {
+     "t": 0.7,
+     "x": 320,
+     "y": 352,
+     "sx": 1,
+     "sy": 1,
+     "opacity": 1,
+     "ease": "cubicOut"
+    }
+   ]
+  },
+  {
+   "type": "rect",
+   "w": 64,
+   "h": 120,
+   "rx": 18,
+   "fill": "#3291FF",
+   "x": 226,
+   "y": 284,
+   "keyframes": [
+    {
+     "t": 0,
+     "x": 226,
+     "y": 374,
+     "sx": 1,
+     "sy": 0.4,
+     "opacity": 0,
+     "ease": "linear"
+    },
+    {
+     "t": 0.55,
+     "x": 226,
+     "y": 284,
+     "sx": 1,
+     "sy": 1,
+     "opacity": 1,
+     "ease": "spring",
+     "easeParams": {
+      "stiffness": 190,
+      "damping": 15,
+      "mass": 1
+     }
+    }
+   ]
+  },
+  {
+   "type": "rect",
+   "w": 64,
+   "h": 200,
+   "rx": 18,
+   "fill": "#0070F3",
+   "x": 320,
+   "y": 244,
+   "keyframes": [
+    {
+     "t": 0,
+     "x": 320,
+     "y": 334,
+     "sx": 1,
+     "sy": 0.4,
+     "opacity": 0,
+     "ease": "linear"
+    },
+    {
+     "t": 0.67,
+     "x": 320,
+     "y": 244,
+     "sx": 1,
+     "sy": 1,
+     "opacity": 1,
+     "ease": "spring",
+     "easeParams": {
+      "stiffness": 190,
+      "damping": 15,
+      "mass": 1
+     }
+    }
+   ]
+  },
+  {
+   "type": "rect",
+   "w": 64,
+   "h": 262,
+   "rx": 18,
+   "fill": "#52A8FF",
+   "x": 414,
+   "y": 213,
+   "keyframes": [
+    {
+     "t": 0,
+     "x": 414,
+     "y": 303,
+     "sx": 1,
+     "sy": 0.4,
+     "opacity": 0,
+     "ease": "linear"
+    },
+    {
+     "t": 0.79,
+     "x": 414,
+     "y": 213,
+     "sx": 1,
+     "sy": 1,
+     "opacity": 1,
+     "ease": "spring",
+     "easeParams": {
+      "stiffness": 190,
+      "damping": 15,
+      "mass": 1
+     }
+    }
+   ]
+  },
+  {
+   "type": "rect",
+   "w": 14,
+   "h": 40,
+   "rx": 7,
+   "fill": "#EDEDED",
+   "x": 320,
+   "y": 114,
+   "keyframes": [
+    {
+     "t": 0.25,
+     "x": 320,
+     "y": 44,
+     "sx": 1,
+     "sy": 1,
+     "opacity": 0,
+     "ease": "linear"
+    },
+    {
+     "t": 1.0999999999999999,
+     "x": 320,
+     "y": 114,
+     "sx": 1,
+     "sy": 1,
+     "opacity": 1,
+     "ease": "bounceOut"
+    }
+   ]
+  },
+  {
+   "type": "rect",
+   "w": 14,
+   "h": 40,
+   "rx": 7,
+   "fill": "#EDEDED",
+   "x": 414,
+   "y": 52,
+   "keyframes": [
+    {
+     "t": 0.37,
+     "x": 414,
+     "y": -18,
+     "sx": 1,
+     "sy": 1,
+     "opacity": 0,
+     "ease": "linear"
+    },
+    {
+     "t": 1.22,
+     "x": 414,
+     "y": 52,
+     "sx": 1,
+     "sy": 1,
+     "opacity": 1,
+     "ease": "bounceOut"
+    }
+   ]
+  },
+  {
+   "type": "circle",
+   "r": 6,
+   "fill": "#52A8FF",
+   "x": 414,
+   "y": 30,
+   "keyframes": [
+    {
+     "t": 1.12,
+     "x": 414,
+     "y": 30,
+     "sx": 0,
+     "sy": 0,
+     "opacity": 0,
+     "ease": "linear"
+    },
+    {
+     "t": 1.62,
+     "x": 414,
+     "y": 30,
+     "sx": 1,
+     "sy": 1,
+     "opacity": 1,
+     "ease": "backOut"
+    }
+   ]
+  },
+  {
+   "type": "circle",
+   "r": 4,
+   "fill": "#52A8FF",
+   "x": 468,
+   "y": 62,
+   "keyframes": [
+    {
+     "t": 1.26,
+     "x": 468,
+     "y": 62,
+     "sx": 0,
+     "sy": 0,
+     "opacity": 0,
+     "ease": "linear"
+    },
+    {
+     "t": 1.76,
+     "x": 468,
+     "y": 62,
+     "sx": 1,
+     "sy": 1,
+     "opacity": 1,
+     "ease": "backOut"
+    }
+   ]
+  },
+  {
+   "type": "circle",
+   "r": 4.5,
+   "fill": "#52A8FF",
+   "x": 360,
+   "y": 26,
+   "keyframes": [
+    {
+     "t": 1.2,
+     "x": 360,
+     "y": 26,
+     "sx": 0,
+     "sy": 0,
+     "opacity": 0,
+     "ease": "linear"
+    },
+    {
+     "t": 1.7,
+     "x": 360,
+     "y": 26,
+     "sx": 1,
+     "sy": 1,
+     "opacity": 1,
+     "ease": "backOut"
+    }
+   ]
+  },
+  {
+   "type": "circle",
+   "r": 3,
+   "fill": "#52A8FF",
+   "x": 486,
+   "y": 96,
+   "keyframes": [
+    {
+     "t": 1.36,
+     "x": 486,
+     "y": 96,
+     "sx": 0,
+     "sy": 0,
+     "opacity": 0,
+     "ease": "linear"
+    },
+    {
+     "t": 1.86,
+     "x": 486,
+     "y": 96,
+     "sx": 1,
+     "sy": 1,
+     "opacity": 1,
+     "ease": "backOut"
+    }
+   ]
+  }
+ ]
+}
